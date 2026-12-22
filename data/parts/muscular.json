@@ -1,0 +1,4790 @@
+[
+ {
+  "id": "frontalis-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Frontalis muscle",
+  "cs": "čelní sval",
+  "csAlt": [
+   "čelní bříško týločelního svalu"
+  ],
+  "la": "Musculus frontalis",
+  "laAlt": [
+   "Musculus epicranius (část)",
+   "Venter frontalis musculi occipitofrontalis"
+  ],
+  "paired": true,
+  "fn": "Zvedá obočí a vodorovně vraští čelo.",
+  "origin": "šlašitá přilba (galea aponeurotica)",
+  "insertion": "kůže obočí a kořene nosu",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "occipitalis-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Occipitalis muscle",
+  "cs": "týlní sval",
+  "csAlt": [
+   "týlní bříško týločelního svalu"
+  ],
+  "la": "Musculus occipitalis",
+  "laAlt": [
+   "Musculus epicranius (část)",
+   "Venter occipitalis musculi occipitofrontalis"
+  ],
+  "paired": true,
+  "fn": "Napíná šlašitou přilbu a táhne kůži hlavy dozadu.",
+  "origin": "nejvyšší šíjová čára kosti týlní (linea nuchalis suprema) a okolí bradavkového výběžku",
+  "insertion": "šlašitá přilba (galea aponeurotica)",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "temporoparietalis-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Temporoparietalis muscle",
+  "cs": "spánkotemenní sval",
+  "csAlt": [],
+  "la": "Musculus temporoparietalis",
+  "laAlt": [
+   "Musculus epicranius (část)"
+  ],
+  "paired": true,
+  "fn": "Napíná kůži v oblasti spánku; u člověka je slabý a nestálý.",
+  "origin": "povázka v oblasti spánku nad boltcem",
+  "insertion": "boční okraj šlašité přilby (galea aponeurotica)",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs",
+   "origin"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "orbicularis-oculi-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Orbicularis oculi muscle",
+  "cs": "kruhový sval oční",
+  "csAlt": [
+   "kruhový oční sval"
+  ],
+  "la": "Musculus orbicularis oculi",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zavírá a svírá oční štěrbinu, chrání oko a pomáhá roztírat a odvádět slzy.",
+  "origin": "očnicová část od vnitřního okraje očnice, víčková část od vnitřního víčkového vazu (ligamentum palpebrale mediale)",
+  "insertion": "kůže a vazivo kolem očnice, víčková část u zevního koutku oka",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "corrugator-supercilii",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Corrugator supercilii",
+  "cs": "svrašťovač obočí",
+  "csAlt": [],
+  "la": "Musculus corrugator supercilii",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Stahuje obočí ke středu a tvoří svislé vrásky mezi obočím (mračení).",
+  "origin": "vnitřní konec nadočnicového oblouku kosti čelní",
+  "insertion": "kůže střední části obočí",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "procerus-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Procerus muscle",
+  "cs": null,
+  "csAlt": [],
+  "la": "Musculus procerus",
+  "laAlt": [
+   "Musculus depressor glabellae"
+  ],
+  "paired": true,
+  "fn": "Táhne kůži mezi obočím dolů a tvoří příčné vrásky na kořeni nosu.",
+  "origin": "nosní kost a horní část nosní chrupavky",
+  "insertion": "kůže mezi obočím (glabella)",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "nasalis-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Nasalis muscle",
+  "cs": "nosní sval",
+  "csAlt": [],
+  "la": "Musculus nasalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zužuje a rozšiřuje nosní dírky.",
+  "origin": "horní čelist nad řezákem a špičákem",
+  "insertion": "hřbet nosu a nosní křídlo",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "depressor-septi-nasi",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Depressor septi nasi",
+  "cs": "stahovač nosní přepážky",
+  "csAlt": [],
+  "la": "Musculus depressor septi nasi",
+  "laAlt": [
+   "Musculus depressor septi"
+  ],
+  "paired": true,
+  "fn": "Táhne nosní přepážku dolů.",
+  "origin": "horní čelist nad středním řezákem",
+  "insertion": "chrupavčitá část nosní přepážky",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "levator-nasolabialis",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Levator nasolabialis",
+  "cs": "zdvihač horního rtu a nosního křídla",
+  "csAlt": [],
+  "la": "Musculus levator nasolabialis",
+  "laAlt": [
+   "Musculus levator labii superioris alaeque nasi"
+  ],
+  "paired": true,
+  "fn": "Zvedá horní ret a rozšiřuje nosní dírku.",
+  "origin": "čelní výběžek horní čelisti",
+  "insertion": "nosní křídlo a horní ret",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "levator-labii-superioris",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Levator labii superioris",
+  "cs": "zdvihač horního rtu",
+  "csAlt": [
+   "zvedač horního rtu"
+  ],
+  "la": "Musculus levator labii superioris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá horní ret.",
+  "origin": "dolní okraj očnice (horní čelist a kost lícní)",
+  "insertion": "horní ret",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "levator-anguli-oris",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Levator anguli oris",
+  "cs": "zdvihač ústního koutku",
+  "csAlt": [
+   "zvedač ústního koutku",
+   "špičákový sval"
+  ],
+  "la": "Musculus levator anguli oris",
+  "laAlt": [
+   "Musculus caninus"
+  ],
+  "paired": true,
+  "fn": "Zvedá ústní koutek.",
+  "origin": "jamka na přední ploše horní čelisti (fossa canina)",
+  "insertion": "ústní koutek",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "zygomaticus-major-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Zygomaticus major muscle",
+  "cs": "velký sval lícní",
+  "csAlt": [
+   "velký lícní sval",
+   "velký sval jařmový"
+  ],
+  "la": "Musculus zygomaticus major",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne ústní koutek nahoru a zevně – hlavní sval úsměvu.",
+  "origin": "kost lícní",
+  "insertion": "ústní koutek",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "zygomaticus-minor-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Zygomaticus minor muscle",
+  "cs": "malý sval lícní",
+  "csAlt": [
+   "malý lícní sval",
+   "malý sval jařmový"
+  ],
+  "la": "Musculus zygomaticus minor",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá horní ret a táhne jej zevně.",
+  "origin": "kost lícní",
+  "insertion": "horní ret",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "risorius-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Risorius muscle",
+  "cs": "smíchový sval",
+  "csAlt": [
+   "smíškový sval"
+  ],
+  "la": "Musculus risorius",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne ústní koutek do strany při smíchu.",
+  "origin": "povázka příušní žlázy a zevního žvýkacího svalu",
+  "insertion": "ústní koutek",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "bucinator",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Bucinator",
+  "cs": "tvářový sval",
+  "csAlt": [
+   "trubačský sval"
+  ],
+  "la": "Musculus buccinator",
+  "laAlt": [
+   "Musculus bucinator"
+  ],
+  "paired": true,
+  "fn": "Přitlačuje tvář k zubům, pomáhá při žvýkání, sání a foukání.",
+  "origin": "zubní výběžky horní a dolní čelisti u stoliček a vazivový pruh mezi čelistí a křídlovým výběžkem (raphe pterygomandibularis)",
+  "insertion": "ústní koutek, vlákna přecházejí do kruhového svalu ústního",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "orbicularis-oris-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Orbicularis oris muscle",
+  "cs": "kruhový sval ústní",
+  "csAlt": [
+   "kruhový ústní sval"
+  ],
+  "la": "Musculus orbicularis oris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zavírá ústa, svírá a špulí rty; je důležitý pro řeč a příjem potravy.",
+  "origin": "vlákna okolních mimických svalů, zejména v ústním koutku",
+  "insertion": "kůže a sliznice rtů",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "depressor-anguli-oris",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Depressor anguli oris",
+  "cs": "stahovač ústního koutku",
+  "csAlt": [],
+  "la": "Musculus depressor anguli oris",
+  "laAlt": [
+   "Musculus triangularis"
+  ],
+  "paired": true,
+  "fn": "Táhne ústní koutek dolů (smutný výraz).",
+  "origin": "dolní okraj dolní čelisti",
+  "insertion": "ústní koutek",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "depressor-labii-inferioris",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Depressor labii inferioris",
+  "cs": "stahovač dolního rtu",
+  "csAlt": [],
+  "la": "Musculus depressor labii inferioris",
+  "laAlt": [
+   "Musculus quadratus labii inferioris"
+  ],
+  "paired": true,
+  "fn": "Táhne dolní ret dolů.",
+  "origin": "dolní čelist mezi střední čárou a bradovým otvorem",
+  "insertion": "dolní ret",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "mentalis-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Mentalis muscle",
+  "cs": "bradový sval",
+  "csAlt": [],
+  "la": "Musculus mentalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá kůži brady a vysunuje dolní ret.",
+  "origin": "dolní čelist pod dolními řezáky",
+  "insertion": "kůže brady",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "temporalis-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Temporalis muscle",
+  "cs": "spánkový sval",
+  "csAlt": [],
+  "la": "Musculus temporalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje dolní čelist při skusu, zadní vlákna ji táhnou dozadu.",
+  "origin": "spánková jáma (fossa temporalis) a spánková povázka",
+  "insertion": "korunový výběžek dolní čelisti (processus coronoideus)",
+  "innervation": "nervus mandibularis (V3) – nervi temporales profundi",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "masseter-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Masseter muscle",
+  "cs": "zevní žvýkací sval",
+  "csAlt": [
+   "žvýkací sval",
+   "zevní žvýkač"
+  ],
+  "la": "Musculus masseter",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Silně přitahuje dolní čelist k horní při žvýkání.",
+  "origin": "jařmový oblouk (povrchová a hluboká část)",
+  "insertion": "zevní plocha úhlu a ramene dolní čelisti (tuberositas masseterica)",
+  "innervation": "nervus mandibularis (V3) – nervus massetericus",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "medial-pterygoid-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Medial pterygoid muscle",
+  "cs": "vnitřní sval křídlový",
+  "csAlt": [
+   "vnitřní křídlový sval"
+  ],
+  "la": "Musculus pterygoideus medialis",
+  "laAlt": [
+   "Musculus pterygoideus internus"
+  ],
+  "paired": true,
+  "fn": "Přitahuje dolní čelist a pomáhá při jejím předsunutí a pohybu do stran.",
+  "origin": "jáma křídlového výběžku kosti klínové (fossa pterygoidea) a hrbol horní čelisti",
+  "insertion": "vnitřní plocha úhlu dolní čelisti (tuberositas pterygoidea)",
+  "innervation": "nervus mandibularis (V3) – nervus pterygoideus medialis",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lateral-pterygoid-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Lateral pterygoid muscle",
+  "cs": "zevní sval křídlový",
+  "csAlt": [
+   "zevní křídlový sval"
+  ],
+  "la": "Musculus pterygoideus lateralis",
+  "laAlt": [
+   "Musculus pterygoideus externus"
+  ],
+  "paired": true,
+  "fn": "Předsunuje dolní čelist, pomáhá otevírat ústa a posouvá čelist do strany.",
+  "origin": "horní hlava od velkého křídla kosti klínové, dolní hlava od zevní ploténky křídlového výběžku",
+  "insertion": "krček dolní čelisti (fovea pterygoidea) a kloubní disk čelistního kloubu",
+  "innervation": "nervus mandibularis (V3) – nervus pterygoideus lateralis",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "levator-palpebrae-superioris",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Levator palpebrae superioris",
+  "cs": "zdvihač horního víčka",
+  "csAlt": [
+   "zvedač horního víčka"
+  ],
+  "la": "Musculus levator palpebrae superioris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá horní víčko, a otevírá tak oko.",
+  "origin": "malé křídlo kosti klínové nad zrakovým kanálem",
+  "insertion": "horní víčko (kůže a víčková ploténka)",
+  "innervation": "nervus oculomotorius (III)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-rectus-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Superior rectus muscle",
+  "cs": "horní přímý sval oční",
+  "csAlt": [
+   "horní přímý sval"
+  ],
+  "la": "Musculus rectus superior",
+  "laAlt": [
+   "Musculus rectus superior bulbi oculi"
+  ],
+  "paired": true,
+  "fn": "Otáčí oko nahoru a mírně dovnitř.",
+  "origin": "společný šlachový prstenec v hrotu očnice (anulus tendineus communis)",
+  "insertion": "horní plocha oční koule – bělima před rovníkem",
+  "innervation": "nervus oculomotorius (III)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-rectus-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Inferior rectus muscle",
+  "cs": "dolní přímý sval oční",
+  "csAlt": [
+   "dolní přímý sval"
+  ],
+  "la": "Musculus rectus inferior",
+  "laAlt": [
+   "Musculus rectus inferior bulbi oculi"
+  ],
+  "paired": true,
+  "fn": "Otáčí oko dolů a mírně dovnitř.",
+  "origin": "společný šlachový prstenec v hrotu očnice (anulus tendineus communis)",
+  "insertion": "dolní plocha oční koule – bělima před rovníkem",
+  "innervation": "nervus oculomotorius (III)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "medial-rectus-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Medial rectus muscle",
+  "cs": "vnitřní přímý sval oční",
+  "csAlt": [
+   "vnitřní přímý sval"
+  ],
+  "la": "Musculus rectus medialis",
+  "laAlt": [
+   "Musculus rectus medialis bulbi oculi"
+  ],
+  "paired": true,
+  "fn": "Otáčí oko dovnitř, k nosu.",
+  "origin": "společný šlachový prstenec v hrotu očnice (anulus tendineus communis)",
+  "insertion": "vnitřní plocha oční koule – bělima před rovníkem",
+  "innervation": "nervus oculomotorius (III)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lateral-rectus-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Lateral rectus muscle",
+  "cs": "zevní přímý sval oční",
+  "csAlt": [
+   "zevní přímý sval"
+  ],
+  "la": "Musculus rectus lateralis bulbi oculi",
+  "laAlt": [
+   "Musculus rectus lateralis"
+  ],
+  "paired": true,
+  "fn": "Otáčí oko zevně, od nosu.",
+  "origin": "společný šlachový prstenec v hrotu očnice (anulus tendineus communis)",
+  "insertion": "zevní plocha oční koule – bělima před rovníkem",
+  "innervation": "nervus abducens (VI)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-oblique-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Superior oblique muscle",
+  "cs": "horní šikmý sval oční",
+  "csAlt": [
+   "horní šikmý sval"
+  ],
+  "la": "Musculus obliquus superior bulbi oculi",
+  "laAlt": [
+   "Musculus obliquus superior"
+  ],
+  "paired": true,
+  "fn": "Stáčí oko dovnitř a otáčí je dolů a zevně.",
+  "origin": "tělo kosti klínové u zrakového kanálu; šlacha se ohýbá přes vazivovou kladku (trochlea) při vnitřním okraji očnice",
+  "insertion": "horní zevní plocha oční koule – bělima za rovníkem",
+  "innervation": "nervus trochlearis (IV)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-oblique-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Inferior oblique muscle",
+  "cs": "dolní šikmý sval oční",
+  "csAlt": [
+   "dolní šikmý sval"
+  ],
+  "la": "Musculus obliquus inferior bulbi oculi",
+  "laAlt": [
+   "Musculus obliquus inferior"
+  ],
+  "paired": true,
+  "fn": "Stáčí oko zevně a otáčí je nahoru a zevně.",
+  "origin": "vnitřní část spodiny očnice (horní čelist)",
+  "insertion": "zevní plocha oční koule – bělima za rovníkem",
+  "innervation": "nervus oculomotorius (III)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "genioglossus-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Genioglossus muscle",
+  "cs": "bradojazykový sval",
+  "csAlt": [],
+  "la": "Musculus genioglossus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vysunuje jazyk a táhne jej dopředu; brání jeho zapadnutí.",
+  "origin": "vnitřní bradový trn dolní čelisti (spina mentalis)",
+  "insertion": "jazyk po celé délce a tělo jazylky",
+  "innervation": "nervus hypoglossus (XII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "hyoglossus-muscle",
+  "system": "muscular",
+  "group": "hlava",
+  "tissue": "muscle",
+  "en": "Hyoglossus muscle",
+  "cs": "jazylkojazykový sval",
+  "csAlt": [],
+  "la": "Musculus hyoglossus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne jazyk dolů a dozadu.",
+  "origin": "velký roh a tělo jazylky",
+  "insertion": "okraj jazyka",
+  "innervation": "nervus hypoglossus (XII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "platysma",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Platysma",
+  "cs": "podkožní sval krční",
+  "csAlt": [
+   "podkožní krční sval",
+   "platysma"
+  ],
+  "la": "Platysma",
+  "laAlt": [
+   "Musculus platysma"
+  ],
+  "paired": true,
+  "fn": "Napíná kůži krku a táhne ústní koutek dolů.",
+  "origin": "podkoží horní části hrudníku pod kostí klíční",
+  "insertion": "dolní okraj dolní čelisti a kůže dolní části obličeje",
+  "innervation": "nervus facialis (VII) – ramus colli",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sternocleidomastoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Sternocleidomastoid muscle",
+  "cs": "zdvihač hlavy",
+  "csAlt": [
+   "kývač hlavy"
+  ],
+  "la": "Musculus sternocleidomastoideus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Při jednostranném stahu uklání hlavu na svou stranu a otáčí ji na opačnou, oboustranně zvedá obličej a předsunuje hlavu. Je i pomocným vdechovým svalem.",
+  "origin": "rukojeť hrudní kosti a vnitřní třetina kosti klíční",
+  "insertion": "bradavkový výběžek kosti spánkové (processus mastoideus) a horní šíjová čára kosti týlní",
+  "innervation": "nervus accessorius (XI) a větve plexus cervicalis (C2–C3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "digastric-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Digastric muscle",
+  "cs": "dvojbříškový sval",
+  "csAlt": [
+   "dvojbříškatý sval"
+  ],
+  "la": "Musculus digastricus",
+  "laAlt": [
+   "Musculus biventer mandibulae"
+  ],
+  "paired": true,
+  "fn": "Zvedá jazylku při polykání; při fixované jazylce pomáhá otevírat ústa.",
+  "origin": "zadní bříško od zářezu u bradavkového výběžku kosti spánkové (incisura mastoidea), přední bříško od vnitřní plochy brady (fossa digastrica)",
+  "insertion": "obě bříška se spojují vmezeřenou šlachou připojenou k jazylce",
+  "innervation": "přední bříško nervus mylohyoideus (z V3), zadní bříško nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "stylohyoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Stylohyoid muscle",
+  "cs": "bodcojazylkový sval",
+  "csAlt": [],
+  "la": "Musculus stylohyoideus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne jazylku nahoru a dozadu při polykání.",
+  "origin": "bodcovitý výběžek kosti spánkové (processus styloideus)",
+  "insertion": "tělo jazylky u velkého rohu",
+  "innervation": "nervus facialis (VII)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "mylohyoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Mylohyoid muscle",
+  "cs": "čelistojazylkový sval",
+  "csAlt": [
+   "čelistně-jazylkový sval"
+  ],
+  "la": "Musculus mylohyoideus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Tvoří svalové dno ústní dutiny, zvedá jazylku a jazyk při polykání.",
+  "origin": "vnitřní plocha dolní čelisti (linea mylohyoidea)",
+  "insertion": "tělo jazylky a střední vazivový pruh (raphe)",
+  "innervation": "nervus mylohyoideus (z nervus mandibularis, V3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "geniohyoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Geniohyoid muscle",
+  "cs": "bradojazylkový sval",
+  "csAlt": [],
+  "la": "Musculus geniohyoideus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne jazylku dopředu a nahoru, pomáhá otevírat ústa.",
+  "origin": "vnitřní bradový trn dolní čelisti (spina mentalis)",
+  "insertion": "tělo jazylky",
+  "innervation": "vlákna C1 vedená v nervus hypoglossus",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "sternohyoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Sternohyoid muscle",
+  "cs": "hrudojazylkový sval",
+  "csAlt": [
+   "jazylkohrudní sval"
+  ],
+  "la": "Musculus sternohyoideus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne jazylku dolů a fixuje ji.",
+  "origin": "zadní plocha rukojeti hrudní kosti a vnitřní konec kosti klíční",
+  "insertion": "tělo jazylky",
+  "innervation": "ansa cervicalis (C1–C3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sternothyroid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Sternothyroid muscle",
+  "cs": "hrudoštítný sval",
+  "csAlt": [],
+  "la": "Musculus sternothyreoideus",
+  "laAlt": [
+   "Musculus sternothyroideus"
+  ],
+  "paired": true,
+  "fn": "Táhne štítnou chrupavku a hrtan dolů.",
+  "origin": "zadní plocha rukojeti hrudní kosti a chrupavka 1. žebra",
+  "insertion": "šikmá čára štítné chrupavky (linea obliqua)",
+  "innervation": "ansa cervicalis (C1–C3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "thyrohyoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Thyrohyoid muscle",
+  "cs": "štítojazylkový sval",
+  "csAlt": [],
+  "la": "Musculus thyreohyoideus",
+  "laAlt": [
+   "Musculus thyrohyoideus"
+  ],
+  "paired": true,
+  "fn": "Přitahuje jazylku a hrtan k sobě; při polykání zvedá hrtan.",
+  "origin": "šikmá čára štítné chrupavky (linea obliqua)",
+  "insertion": "tělo a velký roh jazylky",
+  "innervation": "vlákna C1 vedená v nervus hypoglossus",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "omohyoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Omohyoid muscle",
+  "cs": "lopatkojazylkový sval",
+  "csAlt": [],
+  "la": "Musculus omohyoideus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne jazylku dolů a napíná krční povázku.",
+  "origin": "horní okraj lopatky (dolní bříško)",
+  "insertion": "tělo jazylky (horní bříško); obě bříška spojuje vmezeřená šlacha",
+  "innervation": "ansa cervicalis (C1–C3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "scalenus-anterior-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Scalenus anterior muscle",
+  "cs": "přední sval kloněný",
+  "csAlt": [
+   "přední kloněný sval"
+  ],
+  "la": "Musculus scalenus anterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Uklání krční páteř a zvedá 1. žebro při vdechu.",
+  "origin": "příčné výběžky 3.–6. krčního obratle",
+  "insertion": "1. žebro (tuberculum musculi scaleni anterioris)",
+  "innervation": "přední větve krčních míšních nervů (C4–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "scalenus-medius-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Scalenus medius muscle",
+  "cs": "střední sval kloněný",
+  "csAlt": [
+   "střední kloněný sval"
+  ],
+  "la": "Musculus scalenus medius",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Uklání krční páteř a zvedá 1. žebro při vdechu.",
+  "origin": "příčné výběžky 2.–7. krčního obratle",
+  "insertion": "1. žebro za žlábkem podklíčkové tepny",
+  "innervation": "přední větve krčních míšních nervů (C3–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "scalenus-posterior-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Scalenus posterior muscle",
+  "cs": "zadní sval kloněný",
+  "csAlt": [
+   "zadní kloněný sval"
+  ],
+  "la": "Musculus scalenus posterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Uklání krční páteř a zvedá 2. žebro při vdechu.",
+  "origin": "příčné výběžky 5.–7. krčního obratle",
+  "insertion": "zevní plocha 2. žebra",
+  "innervation": "přední větve krčních míšních nervů (C6–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "longus-colli-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Longus colli muscle",
+  "cs": "dlouhý sval krční",
+  "csAlt": [
+   "dlouhý krční sval"
+  ],
+  "la": "Musculus longus colli",
+  "laAlt": [
+   "Musculus longus cervicis"
+  ],
+  "paired": true,
+  "fn": "Předklání a uklání krční páteř.",
+  "origin": "těla dolních krčních a horních hrudních obratlů a příčné výběžky krčních obratlů",
+  "insertion": "přední oblouk nosiče (atlasu), těla a příčné výběžky krčních obratlů",
+  "innervation": "přední větve krčních míšních nervů (C2–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "longus-capitis-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Longus capitis muscle",
+  "cs": "dlouhý sval hlavy",
+  "csAlt": [
+   "dlouhý hlavový sval"
+  ],
+  "la": "Musculus longus capitis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Předklání hlavu.",
+  "origin": "příčné výběžky 3.–6. krčního obratle",
+  "insertion": "spodina kosti týlní před velkým týlním otvorem",
+  "innervation": "přední větve krčních míšních nervů (C1–C3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "rectus-anterior-capitis-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Rectus anterior capitis muscle",
+  "cs": "přední přímý sval hlavy",
+  "csAlt": [],
+  "la": "Musculus rectus capitis anterior",
+  "laAlt": [
+   "Musculus rectus anterior capitis"
+  ],
+  "paired": true,
+  "fn": "Pomáhá při předklonu hlavy a stabilizuje její spojení s páteří.",
+  "origin": "nosič (atlas) – massa lateralis a kořen příčného výběžku",
+  "insertion": "spodina kosti týlní před týlním kloubním hrbolem",
+  "innervation": "přední větve míšních nervů C1–C2",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "rectus-lateralis-capitis-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Rectus lateralis capitis muscle",
+  "cs": "postranní přímý sval hlavy",
+  "csAlt": [
+   "boční přímý sval hlavy"
+  ],
+  "la": "Musculus rectus capitis lateralis",
+  "laAlt": [
+   "Musculus rectus lateralis capitis"
+  ],
+  "paired": true,
+  "fn": "Uklání hlavu na svou stranu a stabilizuje ji.",
+  "origin": "příčný výběžek nosiče (atlasu)",
+  "insertion": "hrdelní výběžek kosti týlní (processus jugularis)",
+  "innervation": "přední větve míšních nervů C1–C2",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-pharyngeal-constrictor",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Superior pharyngeal constrictor",
+  "cs": "horní svěrač hltanu",
+  "csAlt": [
+   "horní sval svírající hltan"
+  ],
+  "la": "Musculus constrictor pharyngis superior",
+  "laAlt": [
+   "Musculus constrictor superior pharyngis"
+  ],
+  "paired": true,
+  "fn": "Zužuje horní část hltanu při polykání.",
+  "origin": "křídlový výběžek kosti klínové, raphe pterygomandibularis a dolní čelist",
+  "insertion": "zadní vazivový pruh hltanu (raphe pharyngis)",
+  "innervation": "plexus pharyngeus (nervus vagus, X)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "middle-pharyngeal-constrictor",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Middle pharyngeal constrictor",
+  "cs": "střední svěrač hltanu",
+  "csAlt": [
+   "střední sval svírající hltan"
+  ],
+  "la": "Musculus constrictor pharyngis medius",
+  "laAlt": [
+   "Musculus constrictor medius pharyngis"
+  ],
+  "paired": true,
+  "fn": "Zužuje střední část hltanu při polykání.",
+  "origin": "velký a malý roh jazylky",
+  "insertion": "zadní vazivový pruh hltanu (raphe pharyngis)",
+  "innervation": "plexus pharyngeus (nervus vagus, X)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-pharyngeal-constrictor",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Inferior pharyngeal constrictor",
+  "cs": "dolní svěrač hltanu",
+  "csAlt": [
+   "dolní sval svírající hltan"
+  ],
+  "la": "Musculus constrictor pharyngis inferior",
+  "laAlt": [
+   "Musculus constrictor inferior pharyngis"
+  ],
+  "paired": true,
+  "fn": "Zužuje dolní část hltanu a posouvá sousto do jícnu.",
+  "origin": "štítná a prstencová chrupavka hrtanu",
+  "insertion": "zadní vazivový pruh hltanu (raphe pharyngis)",
+  "innervation": "plexus pharyngeus (nervus vagus, X)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "stylopharyngeus-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Stylopharyngeus muscle",
+  "cs": "bodcohltanový sval",
+  "csAlt": [],
+  "la": "Musculus stylopharyngeus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá hltan a hrtan při polykání.",
+  "origin": "bodcovitý výběžek kosti spánkové (processus styloideus)",
+  "insertion": "stěna hltanu a štítná chrupavka",
+  "innervation": "nervus glossopharyngeus (IX)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "palatopharyngeus-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Palatopharyngeus muscle",
+  "cs": "patrohltanový sval",
+  "csAlt": [],
+  "la": "Musculus palatopharyngeus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá hltan a táhne měkké patro dolů; podmiňuje zadní patrový oblouk.",
+  "origin": "měkké patro (aponeurosis palatina) a tvrdé patro",
+  "insertion": "stěna hltanu a štítná chrupavka",
+  "innervation": "plexus pharyngeus (nervus vagus, X)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "cricothyroid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Cricothyroid muscle",
+  "cs": "prstencoštítný sval",
+  "csAlt": [],
+  "la": "Musculus cricothyreoideus",
+  "laAlt": [
+   "Musculus cricothyroideus"
+  ],
+  "paired": true,
+  "fn": "Napíná hlasové vazy, a zvyšuje tak výšku hlasu.",
+  "origin": "přední oblouk prstencové chrupavky (přímá a šikmá část)",
+  "insertion": "dolní okraj a dolní roh štítné chrupavky",
+  "innervation": "nervus laryngeus superior – ramus externus (z nervus vagus, X)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "thyro-arytenoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Thyro-arytenoid muscle",
+  "cs": "štítohlasivkový sval",
+  "csAlt": [],
+  "la": "Musculus thyreoarytenoideus",
+  "laAlt": [
+   "Musculus thyroarytenoideus"
+  ],
+  "paired": true,
+  "fn": "Zkracuje a uvolňuje hlasové vazy, pomáhá uzavírat hlasovou štěrbinu.",
+  "origin": "vnitřní plocha štítné chrupavky",
+  "insertion": "hlasivková chrupavka, část vláken příklopka hrtanová",
+  "innervation": "nervus laryngeus recurrens (z nervus vagus, X)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "crico-arytenoid-muscles",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Crico-arytenoid muscles",
+  "cs": "prstencohlasivkové svaly",
+  "csAlt": [],
+  "la": "Musculi cricoarytenoidei",
+  "laAlt": [
+   "Musculus cricoarytenoideus posterior",
+   "Musculus cricoarytenoideus lateralis"
+  ],
+  "paired": true,
+  "fn": "Zadní sval rozevírá hlasovou štěrbinu (jako jediný), postranní sval ji uzavírá.",
+  "origin": "prstencová chrupavka – zadní sval od její ploténky, postranní sval od oblouku",
+  "insertion": "svalový výběžek hlasivkové chrupavky (processus muscularis)",
+  "innervation": "nervus laryngeus recurrens (z nervus vagus, X)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "arytenoid-muscle",
+  "system": "muscular",
+  "group": "krk",
+  "tissue": "muscle",
+  "en": "Arytenoid muscle",
+  "cs": null,
+  "csAlt": [],
+  "la": "Musculus arytenoideus",
+  "laAlt": [
+   "Musculus arytenoideus transversus",
+   "Musculus arytenoideus obliquus"
+  ],
+  "paired": false,
+  "fn": "Přibližuje hlasivkové chrupavky k sobě a uzavírá zadní část hlasové štěrbiny; část vláken zužuje vchod do hrtanu.",
+  "origin": "hlasivková chrupavka jedné strany",
+  "insertion": "hlasivková chrupavka druhé strany, část vláken okraj příklopky hrtanové",
+  "innervation": "nervus laryngeus recurrens (z nervus vagus, X)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "la"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "trapezius-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Trapezius muscle",
+  "cs": "trapézový sval",
+  "csAlt": [
+   "trapéz",
+   "sval trapézový"
+  ],
+  "la": "Musculus trapezius",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Horní vlákna zvedají rameno, střední přitahují lopatku k páteři, dolní ji táhnou dolů. Otáčí lopatku při zvedání paže nad vodorovnou rovinu.",
+  "origin": "horní šíjová čára a zevní týlní hrbol kosti týlní, šíjový vaz (ligamentum nuchae), trnové výběžky 7. krčního a všech hrudních obratlů",
+  "insertion": "zevní třetina kosti klíční, nadpažek (acromion) a hřeben lopatky",
+  "innervation": "nervus accessorius (XI) a větve plexus cervicalis (C3–C4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "latissimus-dorsi-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Latissimus dorsi muscle",
+  "cs": "široký sval zádový",
+  "csAlt": [
+   "široký zádový sval"
+  ],
+  "la": "Musculus latissimus dorsi",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Připažuje, zapažuje a otáčí paži dovnitř; při fixované paži přitahuje trup (šplh).",
+  "origin": "trnové výběžky dolních hrudních a bederních obratlů, hrudnobederní povázka, kost křížová, hřeben kosti kyčelní a dolní 3–4 žebra",
+  "insertion": "hrana malého hrbolku kosti pažní (crista tuberculi minoris)",
+  "innervation": "nervus thoracodorsalis (C6–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "levator-scapulae",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Levator scapulae",
+  "cs": "zdvihač lopatky",
+  "csAlt": [
+   "zvedač lopatky"
+  ],
+  "la": "Musculus levator scapulae",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá lopatku a naklání ji, uklání krční páteř.",
+  "origin": "příčné výběžky 1.–4. krčního obratle",
+  "insertion": "horní úhel lopatky (angulus superior)",
+  "innervation": "nervus dorsalis scapulae (C5) a větve C3–C4",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "rhomboid-minor-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Rhomboid minor muscle",
+  "cs": "malý sval rombický",
+  "csAlt": [
+   "malý rombický sval"
+  ],
+  "la": "Musculus rhomboideus minor",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje lopatku k páteři a zvedá ji.",
+  "origin": "trnové výběžky 6. a 7. krčního obratle",
+  "insertion": "vnitřní okraj lopatky v úrovni jejího hřebene",
+  "innervation": "nervus dorsalis scapulae (C4–C5)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "rhomboid-major-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Rhomboid major muscle",
+  "cs": "velký sval rombický",
+  "csAlt": [
+   "velký rombický sval"
+  ],
+  "la": "Musculus rhomboideus major",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje lopatku k páteři a zvedá ji.",
+  "origin": "trnové výběžky 1.–4. hrudního obratle",
+  "insertion": "vnitřní okraj lopatky pod jejím hřebenem",
+  "innervation": "nervus dorsalis scapulae (C4–C5)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "serratus-posterior-superior-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Serratus posterior superior muscle",
+  "cs": "horní zadní pilovitý sval",
+  "csAlt": [
+   "zadní pilovitý sval horní"
+  ],
+  "la": "Musculus serratus posterior superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá horní žebra – pomocný vdechový sval.",
+  "origin": "trnové výběžky 6. krčního až 2. hrudního obratle",
+  "insertion": "2.–5. žebro",
+  "innervation": "nervi intercostales (Th2–Th5)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "serratus-posterior-inferior-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Serratus posterior inferior muscle",
+  "cs": "dolní zadní pilovitý sval",
+  "csAlt": [
+   "zadní pilovitý sval dolní"
+  ],
+  "la": "Musculus serratus posterior inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne dolní žebra dolů a fixuje je.",
+  "origin": "trnové výběžky 11. hrudního až 2. bederního obratle",
+  "insertion": "9.–12. žebro",
+  "innervation": "nervi intercostales (Th9–Th11) a nervus subcostalis (Th12)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "splenius-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Splenius muscle",
+  "cs": "řemenový sval",
+  "csAlt": [
+   "řemenový sval hlavy a krku"
+  ],
+  "la": "Musculus splenius",
+  "laAlt": [
+   "Musculus splenius capitis",
+   "Musculus splenius cervicis",
+   "Musculus splenius colli"
+  ],
+  "paired": true,
+  "fn": "Zaklání hlavu a krk, jednostranně je uklání a otáčí na svou stranu.",
+  "origin": "šíjový vaz (ligamentum nuchae) a trnové výběžky 3. krčního až 6. hrudního obratle",
+  "insertion": "bradavkový výběžek kosti spánkové a horní šíjová čára (hlavová část), příčné výběžky horních krčních obratlů (krční část)",
+  "innervation": "zadní větve krčních míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": true
+ },
+ {
+  "id": "iliocostalis-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Iliocostalis muscle",
+  "cs": "kyčložeberní sval",
+  "csAlt": [
+   "vzpřimovač trupu (část)"
+  ],
+  "la": "Musculus iliocostalis",
+  "laAlt": [
+   "Musculus erector spinae (část)"
+  ],
+  "paired": true,
+  "fn": "Vzpřimuje a zaklání páteř, jednostranně ji uklání. Je to zevní sloupec vzpřimovače trupu.",
+  "origin": "hřeben kosti kyčelní, kost křížová a žebra",
+  "insertion": "úhly žeber a příčné výběžky dolních krčních obratlů",
+  "innervation": "zadní větve míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "longissimus-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Longissimus muscle",
+  "cs": "nejdelší sval zádový",
+  "csAlt": [
+   "nejdelší zádový sval",
+   "vzpřimovač trupu (část)"
+  ],
+  "la": "Musculus longissimus",
+  "laAlt": [
+   "Musculus longissimus dorsi",
+   "Musculus erector spinae (část)"
+  ],
+  "paired": true,
+  "fn": "Vzpřimuje a zaklání páteř a hlavu, jednostranně je uklání. Je to střední sloupec vzpřimovače trupu.",
+  "origin": "kost křížová, hřeben kosti kyčelní, trnové výběžky bederních a příčné výběžky hrudních a krčních obratlů",
+  "insertion": "příčné výběžky bederních, hrudních a krčních obratlů, žebra a bradavkový výběžek kosti spánkové (hlavová část)",
+  "innervation": "zadní větve míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "spinalis-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Spinalis muscle",
+  "cs": "trnový sval",
+  "csAlt": [
+   "vzpřimovač trupu (část)"
+  ],
+  "la": "Musculus spinalis",
+  "laAlt": [
+   "Musculus erector spinae (část)"
+  ],
+  "paired": true,
+  "fn": "Vzpřimuje páteř. Je to vnitřní sloupec vzpřimovače trupu, uložený při trnových výběžcích.",
+  "origin": "trnové výběžky horních bederních, dolních hrudních a dolních krčních obratlů",
+  "insertion": "trnové výběžky horních hrudních a krčních obratlů, hlavová část kost týlní",
+  "innervation": "zadní větve míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "semispinalis-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Semispinalis muscle",
+  "cs": "polotrnový sval",
+  "csAlt": [],
+  "la": "Musculus semispinalis",
+  "laAlt": [
+   "Musculus semispinalis thoracis",
+   "Musculus semispinalis cervicis",
+   "Musculus semispinalis colli"
+  ],
+  "paired": true,
+  "fn": "Zaklání hrudní a krční páteř, jednostranně ji otáčí na opačnou stranu.",
+  "origin": "příčné výběžky hrudních obratlů",
+  "insertion": "trnové výběžky krčních a horních hrudních obratlů",
+  "innervation": "zadní větve míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "multifidus-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Multifidus muscle",
+  "cs": "rozeklaný sval",
+  "csAlt": [
+   "rozeklané svaly"
+  ],
+  "la": "Musculus multifidus",
+  "laAlt": [
+   "Musculi multifidi"
+  ],
+  "paired": true,
+  "fn": "Stabilizuje jednotlivé obratle, zaklání páteř a pomáhá ji otáčet na opačnou stranu.",
+  "origin": "kost křížová, příčné výběžky bederních a hrudních obratlů a kloubní výběžky krčních obratlů",
+  "insertion": "trnové výběžky obratlů o 2–4 obratle výše",
+  "innervation": "zadní větve míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "rotatores",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Rotatores",
+  "cs": "rotátory páteře",
+  "csAlt": [
+   "otáčeče páteře"
+  ],
+  "la": "Musculi rotatores",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčejí a stabilizují jednotlivé obratle; jsou to krátké hluboké svaly zad.",
+  "origin": "příčné výběžky obratlů",
+  "insertion": "oblouky a trnové výběžky nejbližších vyšších obratlů",
+  "innervation": "zadní větve míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "interspinales-muscles",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Interspinales muscles",
+  "cs": "mezitrnové svaly",
+  "csAlt": [],
+  "la": "Musculi interspinales",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Pomáhají při záklonu páteře a stabilizují sousední obratle.",
+  "origin": "trnové výběžky obratlů",
+  "insertion": "trnový výběžek sousedního vyššího obratle",
+  "innervation": "zadní větve míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lateral-intertransversarii-lumborum-muscles",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Lateral intertransversarii lumborum muscles",
+  "cs": "zevní mezipříčné svaly bederní",
+  "csAlt": [
+   "postranní mezipříčné svaly bederní"
+  ],
+  "la": "Musculi intertransversarii laterales lumborum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Pomáhají při úklonu bederní páteře a stabilizují sousední obratle.",
+  "origin": "příčné výběžky bederních obratlů",
+  "insertion": "příčný výběžek sousedního bederního obratle",
+  "innervation": "převážně přední větve bederních míšních nervů",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs",
+   "innervation"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "rectus-posterior-major-capitis-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Rectus posterior major capitis muscle",
+  "cs": "velký zadní přímý sval hlavy",
+  "csAlt": [],
+  "la": "Musculus rectus capitis posterior major",
+  "laAlt": [
+   "Musculus rectus posterior major capitis"
+  ],
+  "paired": true,
+  "fn": "Zaklání hlavu a otáčí ji na svou stranu.",
+  "origin": "trnový výběžek čepovce (axisu)",
+  "insertion": "dolní šíjová čára kosti týlní (linea nuchalis inferior)",
+  "innervation": "nervus suboccipitalis (C1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "rectus-posterior-minor-capitis-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Rectus posterior minor capitis muscle",
+  "cs": "malý zadní přímý sval hlavy",
+  "csAlt": [],
+  "la": "Musculus rectus capitis posterior minor",
+  "laAlt": [
+   "Musculus rectus posterior minor capitis"
+  ],
+  "paired": true,
+  "fn": "Pomáhá při záklonu hlavy a stabilizuje ji.",
+  "origin": "zadní hrbolek nosiče (atlasu)",
+  "insertion": "vnitřní část dolní šíjové čáry kosti týlní",
+  "innervation": "nervus suboccipitalis (C1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "obliquus-superior-capitis-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Obliquus superior capitis muscle",
+  "cs": "horní šikmý sval hlavy",
+  "csAlt": [],
+  "la": "Musculus obliquus capitis superior",
+  "laAlt": [
+   "Musculus obliquus superior capitis"
+  ],
+  "paired": true,
+  "fn": "Zaklání hlavu a uklání ji na svou stranu.",
+  "origin": "příčný výběžek nosiče (atlasu)",
+  "insertion": "kost týlní nad dolní šíjovou čárou",
+  "innervation": "nervus suboccipitalis (C1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "obliquus-inferior-capitis-muscle",
+  "system": "muscular",
+  "group": "zada",
+  "tissue": "muscle",
+  "en": "Obliquus inferior capitis muscle",
+  "cs": "dolní šikmý sval hlavy",
+  "csAlt": [],
+  "la": "Musculus obliquus capitis inferior",
+  "laAlt": [
+   "Musculus obliquus inferior capitis"
+  ],
+  "paired": true,
+  "fn": "Otáčí nosič (atlas) i s hlavou na svou stranu.",
+  "origin": "trnový výběžek čepovce (axisu)",
+  "insertion": "příčný výběžek nosiče (atlasu)",
+  "innervation": "nervus suboccipitalis (C1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pectoralis-major-muscle",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Pectoralis major muscle",
+  "cs": "velký sval prsní",
+  "csAlt": [
+   "velký prsní sval"
+  ],
+  "la": "Musculus pectoralis major",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Předpažuje, připažuje a otáčí paži dovnitř; při fixované paži pomáhá při vdechu.",
+  "origin": "vnitřní polovina kosti klíční (klíčková část), hrudní kost a chrupavky 1.–6. žebra (hrudní část), pochva přímého svalu břišního (břišní část)",
+  "insertion": "hrana velkého hrbolku kosti pažní (crista tuberculi majoris)",
+  "innervation": "nervus pectoralis medialis a lateralis (C5–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pectoralis-minor-muscle",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Pectoralis minor muscle",
+  "cs": "malý sval prsní",
+  "csAlt": [
+   "malý prsní sval"
+  ],
+  "la": "Musculus pectoralis minor",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne lopatku dopředu a dolů; při fixované lopatce pomáhá při vdechu.",
+  "origin": "3.–5. žebro",
+  "insertion": "zobcovitý výběžek lopatky (processus coracoideus)",
+  "innervation": "nervus pectoralis medialis (a lateralis) (C6–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "subclavius-muscle",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Subclavius muscle",
+  "cs": "podklíčkový sval",
+  "csAlt": [],
+  "la": "Musculus subclavius",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhne kost klíční dolů a stabilizuje ji v hrudněklíčním kloubu.",
+  "origin": "1. žebro a jeho chrupavka",
+  "insertion": "dolní plocha kosti klíční",
+  "innervation": "nervus subclavius (C5–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "serratus-anterior-muscle",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Serratus anterior muscle",
+  "cs": "přední pilovitý sval",
+  "csAlt": [
+   "pilovitý sval přední"
+  ],
+  "la": "Musculus serratus anterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Drží lopatku u hrudníku, táhne ji dopředu a otáčí ji při zvedání paže nad vodorovnou rovinu.",
+  "origin": "1.–9. žebro",
+  "insertion": "vnitřní okraj lopatky (margo medialis)",
+  "innervation": "nervus thoracicus longus (C5–C7)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "external-intercostal-muscles",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "External intercostal muscles",
+  "cs": "zevní mezižeberní svaly",
+  "csAlt": [
+   "zevní svaly mezižeberní"
+  ],
+  "la": "Musculi intercostales externi",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedají žebra – vdechové svaly.",
+  "origin": "dolní okraj vyššího žebra",
+  "insertion": "horní okraj nižšího žebra",
+  "innervation": "nervi intercostales (Th1–Th11)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "internal-intercostal-muscles",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Internal intercostal muscles",
+  "cs": "vnitřní mezižeberní svaly",
+  "csAlt": [
+   "vnitřní svaly mezižeberní"
+  ],
+  "la": "Musculi intercostales interni",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Táhnou žebra dolů – pomáhají hlavně při usilovném výdechu.",
+  "origin": "horní okraj nižšího žebra",
+  "insertion": "dolní okraj vyššího žebra",
+  "innervation": "nervi intercostales (Th1–Th11)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "innermost-intercostal-muscles",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Innermost intercostal muscles",
+  "cs": "nejvnitřnější mezižeberní svaly",
+  "csAlt": [],
+  "la": "Musculi intercostales intimi",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Pomáhají při usilovném výdechu; od vnitřních mezižeberních svalů je oddělují mezižeberní cévy a nervy.",
+  "origin": "horní okraj nižšího žebra",
+  "insertion": "dolní okraj vyššího žebra",
+  "innervation": "nervi intercostales (Th1–Th11)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "transversus-thoracis-muscle",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Transversus thoracis muscle",
+  "cs": "příčný sval hrudní",
+  "csAlt": [
+   "příčný hrudní sval"
+  ],
+  "la": "Musculus transversus thoracis",
+  "laAlt": [
+   "Musculus triangularis sterni"
+  ],
+  "paired": true,
+  "fn": "Táhne žeberní chrupavky dolů – pomáhá při výdechu.",
+  "origin": "zadní plocha dolní části těla hrudní kosti a mečovitého výběžku",
+  "insertion": "zadní plocha chrupavek 2.–6. žebra",
+  "innervation": "nervi intercostales (Th2–Th6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "levatores-costarum",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Levatores costarum",
+  "cs": "zdvihače žeber",
+  "csAlt": [
+   "zvedače žeber"
+  ],
+  "la": "Musculi levatores costarum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Pomáhají zvedat žebra a uklánět a otáčet páteř.",
+  "origin": "příčné výběžky 7. krčního a 1.–11. hrudního obratle",
+  "insertion": "nejbližší nebo druhé nižší žebro, mezi hrbolkem a úhlem",
+  "innervation": "zadní větve míšních nervů (C8–Th11)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "innervation"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "diaphragm",
+  "system": "muscular",
+  "group": "hrudnik",
+  "tissue": "muscle",
+  "en": "Diaphragm",
+  "cs": "bránice",
+  "csAlt": [],
+  "la": "Diaphragma",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Hlavní vdechový sval: při stahu klesá a zvětšuje hrudní dutinu. Odděluje hrudní dutinu od břišní a podílí se na břišním lisu.",
+  "origin": "část bederní (bederní obratle), žeberní (vnitřní plocha 7.–12. žebra a jejich chrupavek) a hrudní (mečovitý výběžek)",
+  "insertion": "šlašitý střed bránice (centrum tendineum)",
+  "innervation": "nervus phrenicus (C3–C5)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "rectus-abdominis-muscle",
+  "system": "muscular",
+  "group": "bricho",
+  "tissue": "muscle",
+  "en": "Rectus abdominis muscle",
+  "cs": "přímý sval břišní",
+  "csAlt": [
+   "přímý břišní sval"
+  ],
+  "la": "Musculus rectus abdominis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Předklání trup, zvedá pánev a účastní se břišního lisu a výdechu.",
+  "origin": "mečovitý výběžek a chrupavky 5.–7. žebra",
+  "insertion": "horní okraj kosti stydké mezi stydkým hrbolkem a stydkou sponou",
+  "innervation": "nervi intercostales a nervus subcostalis (Th7–Th12)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pyramidalis-muscle",
+  "system": "muscular",
+  "group": "bricho",
+  "tissue": "muscle",
+  "en": "Pyramidalis muscle",
+  "cs": "jehlancový sval",
+  "csAlt": [
+   "pyramidový sval"
+  ],
+  "la": "Musculus pyramidalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Napíná bílou čáru; je nestálý, u části lidí chybí.",
+  "origin": "kost stydká a stydká spona",
+  "insertion": "bílá čára (linea alba)",
+  "innervation": "nervus subcostalis (Th12)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "external-abdominal-oblique-muscle",
+  "system": "muscular",
+  "group": "bricho",
+  "tissue": "muscle",
+  "en": "External abdominal oblique muscle",
+  "cs": "zevní šikmý sval břišní",
+  "csAlt": [
+   "zevní šikmý břišní sval"
+  ],
+  "la": "Musculus obliquus abdominis externus",
+  "laAlt": [
+   "Musculus obliquus externus abdominis"
+  ],
+  "paired": true,
+  "fn": "Oboustranně předklání trup, jednostranně jej uklání na svou stranu a otáčí na opačnou. Účastní se břišního lisu.",
+  "origin": "zevní plocha 5.–12. žebra",
+  "insertion": "hřeben kosti kyčelní, tříselný vaz, kost stydká a aponeurózou bílá čára (linea alba)",
+  "innervation": "nervi intercostales a nervus subcostalis (Th7–Th12)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "internal-abdominal-oblique-muscle",
+  "system": "muscular",
+  "group": "bricho",
+  "tissue": "muscle",
+  "en": "Internal abdominal oblique muscle",
+  "cs": "vnitřní šikmý sval břišní",
+  "csAlt": [
+   "vnitřní šikmý břišní sval"
+  ],
+  "la": "Musculus obliquus abdominis internus",
+  "laAlt": [
+   "Musculus obliquus internus abdominis"
+  ],
+  "paired": true,
+  "fn": "Předklání trup, uklání jej a otáčí na svou stranu. Účastní se břišního lisu.",
+  "origin": "hrudnobederní povázka, hřeben kosti kyčelní a tříselný vaz",
+  "insertion": "10.–12. žebro a aponeurózou bílá čára (linea alba)",
+  "innervation": "nervi intercostales a nervus subcostalis (Th7–Th12), nervus iliohypogastricus a ilioinguinalis (L1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "transversus-abdominis-muscle",
+  "system": "muscular",
+  "group": "bricho",
+  "tissue": "muscle",
+  "en": "Transversus abdominis muscle",
+  "cs": "příčný sval břišní",
+  "csAlt": [
+   "příčný břišní sval"
+  ],
+  "la": "Musculus transversus abdominis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitlačuje břišní stěnu k útrobám (břišní lis), pomáhá při výdechu a stabilizuje trup.",
+  "origin": "vnitřní plocha chrupavek 7.–12. žebra, hrudnobederní povázka, hřeben kosti kyčelní a tříselný vaz",
+  "insertion": "aponeurózou bílá čára (linea alba) a kost stydká",
+  "innervation": "nervi intercostales a nervus subcostalis (Th7–Th12), nervus iliohypogastricus a ilioinguinalis (L1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "quadratus-lumborum-muscle",
+  "system": "muscular",
+  "group": "bricho",
+  "tissue": "muscle",
+  "en": "Quadratus lumborum muscle",
+  "cs": "čtyřhranný sval bederní",
+  "csAlt": [
+   "čtyřhranný bederní sval"
+  ],
+  "la": "Musculus quadratus lumborum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Uklání bederní páteř, oboustranně ji zaklání a fixuje 12. žebro.",
+  "origin": "hřeben kosti kyčelní",
+  "insertion": "12. žebro a příčné výběžky bederních obratlů",
+  "innervation": "nervus subcostalis (Th12) a větve plexus lumbalis (L1–L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "levator-ani",
+  "system": "muscular",
+  "group": "panevni-dno",
+  "tissue": "muscle",
+  "en": "Levator ani",
+  "cs": "zdvihač řitní",
+  "csAlt": [
+   "zdvihač řitě",
+   "zvedač řitního otvoru",
+   "zdvihač konečníku"
+  ],
+  "la": "Musculus levator ani",
+  "laAlt": [
+   "Musculus pubococcygeus (část)",
+   "Musculus puborectalis (část)",
+   "Musculus iliococcygeus (část)"
+  ],
+  "paired": true,
+  "fn": "Tvoří hlavní část pánevního dna, podpírá pánevní orgány a pomáhá udržet stolici a moč.",
+  "origin": "zadní plocha kosti stydké, šlašitý oblouk na povázce vnitřního ucpávače (arcus tendineus) a sedací trn",
+  "insertion": "řitní kanál, vazivový pruh mezi řití a kostrčí a kostrč",
+  "innervation": "přímé větve plexus sacralis (S3–S4) a nervus pudendus",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "coccygeus-muscle",
+  "system": "muscular",
+  "group": "panevni-dno",
+  "tissue": "muscle",
+  "en": "Coccygeus muscle",
+  "cs": "kostrční sval",
+  "csAlt": [],
+  "la": "Musculus coccygeus",
+  "laAlt": [
+   "Musculus ischiococcygeus"
+  ],
+  "paired": true,
+  "fn": "Doplňuje pánevní dno vzadu a podpírá pánevní orgány.",
+  "origin": "sedací trn (spina ischiadica)",
+  "insertion": "okraj kostrče a dolní části kosti křížové",
+  "innervation": "přímé větve plexus sacralis (S3–S4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "external-anal-sphincter",
+  "system": "muscular",
+  "group": "panevni-dno",
+  "tissue": "muscle",
+  "en": "External anal sphincter",
+  "cs": "zevní svěrač řitní",
+  "csAlt": [
+   "zevní řitní svěrač"
+  ],
+  "la": "Musculus sphincter ani externus",
+  "laAlt": [
+   "Musculus sphincter externus ani"
+  ],
+  "paired": true,
+  "fn": "Vůlí ovládaný svěrač, který uzavírá řitní otvor a udržuje stolici.",
+  "origin": "vazivový střed hráze (centrum perinei)",
+  "insertion": "prstenec kolem řitního kanálu, vzadu vazivo ke kostrči",
+  "innervation": "nervus pudendus (S2–S4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "deltoid-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Deltoid muscle",
+  "cs": "deltový sval",
+  "csAlt": [
+   "sval deltový"
+  ],
+  "la": "Musculus deltoideus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Upažuje paži do vodorovné roviny; přední vlákna předpažují, zadní zapažují. Překrývá ramenní kloub.",
+  "origin": "zevní třetina kosti klíční (klíčková část), nadpažek (acromion, nadpažková část) a hřeben lopatky (hřebenová část)",
+  "insertion": "drsnatina na zevní straně těla kosti pažní (tuberositas deltoidea)",
+  "innervation": "nervus axillaris (C5–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "supraspinatus-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Supraspinatus muscle",
+  "cs": "nadhřebenový sval",
+  "csAlt": [
+   "sval nadhřebenový"
+  ],
+  "la": "Musculus supraspinatus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zahajuje upažení a stabilizuje ramenní kloub; patří k rotátorové manžetě.",
+  "origin": "nadhřebenová jáma lopatky (fossa supraspinata)",
+  "insertion": "velký hrbolek kosti pažní (tuberculum majus)",
+  "innervation": "nervus suprascapularis (C4–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "infraspinatus-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Infraspinatus muscle",
+  "cs": "podhřebenový sval",
+  "csAlt": [
+   "sval podhřebenový"
+  ],
+  "la": "Musculus infraspinatus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí paži zevně a stabilizuje ramenní kloub; patří k rotátorové manžetě.",
+  "origin": "podhřebenová jáma lopatky (fossa infraspinata)",
+  "insertion": "velký hrbolek kosti pažní (tuberculum majus)",
+  "innervation": "nervus suprascapularis (C4–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "teres-minor-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Teres minor muscle",
+  "cs": "malý oblý sval",
+  "csAlt": [
+   "malý sval oblý"
+  ],
+  "la": "Musculus teres minor",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí paži zevně a stabilizuje ramenní kloub; patří k rotátorové manžetě.",
+  "origin": "zevní okraj lopatky (margo lateralis)",
+  "insertion": "velký hrbolek kosti pažní (tuberculum majus)",
+  "innervation": "nervus axillaris (C5–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "teres-major-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Teres major muscle",
+  "cs": "velký oblý sval",
+  "csAlt": [
+   "velký sval oblý"
+  ],
+  "la": "Musculus teres major",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Připažuje, zapažuje a otáčí paži dovnitř.",
+  "origin": "dolní úhel lopatky (angulus inferior)",
+  "insertion": "hrana malého hrbolku kosti pažní (crista tuberculi minoris)",
+  "innervation": "nervus subscapularis (C5–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "subscapularis-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Subscapularis muscle",
+  "cs": "podlopatkový sval",
+  "csAlt": [
+   "sval podlopatkový"
+  ],
+  "la": "Musculus subscapularis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí paži dovnitř a stabilizuje ramenní kloub; patří k rotátorové manžetě.",
+  "origin": "podlopatková jáma na přední (žeberní) ploše lopatky (fossa subscapularis)",
+  "insertion": "malý hrbolek kosti pažní (tuberculum minus)",
+  "innervation": "nervus subscapularis (C5–C7)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "coracobrachialis-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Coracobrachialis muscle",
+  "cs": "hákový sval",
+  "csAlt": [
+   "sval hákový"
+  ],
+  "la": "Musculus coracobrachialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Pomáhá při předpažení a připažení.",
+  "origin": "zobcovitý výběžek lopatky (processus coracoideus)",
+  "insertion": "vnitřní plocha těla kosti pažní přibližně v polovině délky",
+  "innervation": "nervus musculocutaneus (C5–C7)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": true
+ },
+ {
+  "id": "biceps-brachii-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Biceps brachii muscle",
+  "cs": "dvojhlavý sval pažní",
+  "csAlt": [
+   "biceps",
+   "dvouhlavý sval pažní"
+  ],
+  "la": "Musculus biceps brachii",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ohýbá loket a otáčí předloktí dlaní vzhůru (supinace), pomáhá při předpažení.",
+  "origin": "dlouhá hlava od hrbolku nad kloubní jamkou lopatky (tuberculum supraglenoidale), krátká hlava od zobcovitého výběžku lopatky (processus coracoideus)",
+  "insertion": "drsnatina kosti vřetenní (tuberositas radii) a povrchová povázka předloktí",
+  "innervation": "nervus musculocutaneus (C5–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "brachialis-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Brachialis muscle",
+  "cs": "hluboký sval pažní",
+  "csAlt": [
+   "pažní sval",
+   "sval pažní"
+  ],
+  "la": "Musculus brachialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hlavní ohybač lokte.",
+  "origin": "přední plocha dolní poloviny kosti pažní",
+  "insertion": "drsnatina kosti loketní (tuberositas ulnae)",
+  "innervation": "nervus musculocutaneus (C5–C6), malá část nervus radialis",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "triceps-brachii-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Triceps brachii muscle",
+  "cs": "trojhlavý sval pažní",
+  "csAlt": [
+   "triceps"
+  ],
+  "la": "Musculus triceps brachii",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Natahuje loket; dlouhá hlava pomáhá při zapažení a připažení.",
+  "origin": "dlouhá hlava od hrbolku pod kloubní jamkou lopatky (tuberculum infraglenoidale), zevní a vnitřní hlava od zadní plochy kosti pažní",
+  "insertion": "okovec kosti loketní (olecranon)",
+  "innervation": "nervus radialis (C6–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "anconeus-muscle",
+  "system": "muscular",
+  "group": "rameno-paze",
+  "tissue": "muscle",
+  "en": "Anconeus muscle",
+  "cs": "loketní sval",
+  "csAlt": [
+   "sval loketní"
+  ],
+  "la": "Musculus anconeus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Pomáhá při natažení lokte a zpevňuje loketní kloub.",
+  "origin": "zevní nadkloubek kosti pažní (epicondylus lateralis)",
+  "insertion": "okovec (olecranon) a zadní plocha kosti loketní",
+  "innervation": "nervus radialis (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pronator-teres",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Pronator teres",
+  "cs": "oblý pronátor",
+  "csAlt": [
+   "oblý sval přivracející",
+   "pronující sval oblý"
+  ],
+  "la": "Musculus pronator teres",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí předloktí dlaní dolů (pronace) a pomáhá ohýbat loket.",
+  "origin": "povrchová hlava od vnitřního nadkloubku kosti pažní (epicondylus medialis), hluboká hlava od korunového výběžku kosti loketní (processus coronoideus)",
+  "insertion": "zevní plocha kosti vřetenní přibližně v polovině délky",
+  "innervation": "nervus medianus (C6–C7)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-carpi-radialis",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Flexor carpi radialis",
+  "cs": "zevní ohybač zápěstí",
+  "csAlt": [
+   "vřetenní ohybač zápěstí"
+  ],
+  "la": "Musculus flexor carpi radialis",
+  "laAlt": [
+   "Musculus flexor radialis carpi"
+  ],
+  "paired": true,
+  "fn": "Ohýbá zápěstí a uklání ruku na palcovou stranu.",
+  "origin": "vnitřní nadkloubek kosti pažní (epicondylus medialis)",
+  "insertion": "báze 2. (a 3.) záprstní kosti",
+  "innervation": "nervus medianus (C6–C7)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "palmaris-longus-muscle",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Palmaris longus muscle",
+  "cs": "dlouhý sval dlaňový",
+  "csAlt": [
+   "dlouhý dlaňový sval"
+  ],
+  "la": "Musculus palmaris longus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Napíná dlaňovou aponeurózu a pomáhá ohýbat zápěstí; u části lidí chybí.",
+  "origin": "vnitřní nadkloubek kosti pažní (epicondylus medialis)",
+  "insertion": "dlaňová aponeuróza (aponeurosis palmaris)",
+  "innervation": "nervus medianus (C7–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-carpi-ulnaris",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Flexor carpi ulnaris",
+  "cs": "vnitřní ohybač zápěstí",
+  "csAlt": [
+   "loketní ohybač zápěstí"
+  ],
+  "la": "Musculus flexor carpi ulnaris",
+  "laAlt": [
+   "Musculus flexor ulnaris carpi"
+  ],
+  "paired": true,
+  "fn": "Ohýbá zápěstí a uklání ruku na malíkovou stranu.",
+  "origin": "pažní hlava od vnitřního nadkloubku kosti pažní (epicondylus medialis), loketní hlava od okovce a zadního okraje kosti loketní",
+  "insertion": "kost hrášková, dále vazy kost hákovitá a 5. záprstní kost",
+  "innervation": "nervus ulnaris (C7–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-digitorum-superficialis",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Flexor digitorum superficialis",
+  "cs": "povrchový ohybač prstů",
+  "csAlt": [
+   "povrchový ohybač prstů ruky"
+  ],
+  "la": "Musculus flexor digitorum superficialis",
+  "laAlt": [
+   "Musculus flexor superficialis digitorum",
+   "Musculus flexor digitorum sublimis"
+  ],
+  "paired": true,
+  "fn": "Ohýbá 2.–5. prst v prvním mezičlánkovém kloubu a pomáhá ohýbat zápěstí.",
+  "origin": "pažně-loketní hlava od vnitřního nadkloubku kosti pažní a korunového výběžku kosti loketní, vřetenní hlava od přední plochy kosti vřetenní",
+  "insertion": "střední články 2.–5. prstu (šlachy jsou rozštěpené)",
+  "innervation": "nervus medianus (C7–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-digitorum-profundus",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Flexor digitorum profundus",
+  "cs": "hluboký ohybač prstů",
+  "csAlt": [
+   "hluboký ohybač prstů ruky"
+  ],
+  "la": "Musculus flexor digitorum profundus",
+  "laAlt": [
+   "Musculus flexor profundus digitorum"
+  ],
+  "paired": true,
+  "fn": "Ohýbá 2.–5. prst až v posledním mezičlánkovém kloubu a pomáhá ohýbat zápěstí.",
+  "origin": "přední plocha kosti loketní a mezikostní membrána předloktí",
+  "insertion": "distální články 2.–5. prstu",
+  "innervation": "nervus medianus (2.–3. prst) a nervus ulnaris (4.–5. prst) (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-pollicis-longus",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Flexor pollicis longus",
+  "cs": "dlouhý ohybač palce ruky",
+  "csAlt": [
+   "dlouhý ohybač palce"
+  ],
+  "la": "Musculus flexor pollicis longus",
+  "laAlt": [
+   "Musculus flexor longus pollicis"
+  ],
+  "paired": true,
+  "fn": "Ohýbá palec ruky, zejména v mezičlánkovém kloubu.",
+  "origin": "přední plocha kosti vřetenní a mezikostní membrána předloktí",
+  "insertion": "distální článek palce ruky",
+  "innervation": "nervus medianus – nervus interosseus antebrachii anterior (C7–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pronator-quadratus",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Pronator quadratus",
+  "cs": "čtyřhranný pronátor",
+  "csAlt": [
+   "čtyřhranný sval přivracející"
+  ],
+  "la": "Musculus pronator quadratus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí předloktí dlaní dolů (pronace).",
+  "origin": "přední plocha dolní čtvrtiny kosti loketní",
+  "insertion": "přední plocha dolní čtvrtiny kosti vřetenní",
+  "innervation": "nervus medianus – nervus interosseus antebrachii anterior (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "brachioradialis-muscle",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Brachioradialis muscle",
+  "cs": "vřetenní sval",
+  "csAlt": [
+   "pažně-vřetenní sval"
+  ],
+  "la": "Musculus brachioradialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ohýbá loket, hlavně při středním postavení předloktí.",
+  "origin": "zevní hrana dolní části kosti pažní (nad zevním nadkloubkem)",
+  "insertion": "bodcovitý výběžek kosti vřetenní (processus styloideus radii)",
+  "innervation": "nervus radialis (C5–C6)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-carpi-radialis-longus",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Extensor carpi radialis longus",
+  "cs": "dlouhý zevní natahovač zápěstí",
+  "csAlt": [
+   "dlouhý vřetenní natahovač zápěstí"
+  ],
+  "la": "Musculus extensor carpi radialis longus",
+  "laAlt": [
+   "Musculus extensor radialis longus carpi"
+  ],
+  "paired": true,
+  "fn": "Natahuje zápěstí a uklání ruku na palcovou stranu.",
+  "origin": "zevní hrana kosti pažní nad zevním nadkloubkem",
+  "insertion": "báze 2. záprstní kosti",
+  "innervation": "nervus radialis (C6–C7)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-carpi-radialis-brevis",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Extensor carpi radialis brevis",
+  "cs": "krátký zevní natahovač zápěstí",
+  "csAlt": [
+   "krátký vřetenní natahovač zápěstí"
+  ],
+  "la": "Musculus extensor carpi radialis brevis",
+  "laAlt": [
+   "Musculus extensor radialis brevis carpi"
+  ],
+  "paired": true,
+  "fn": "Natahuje zápěstí a uklání ruku na palcovou stranu.",
+  "origin": "zevní nadkloubek kosti pažní (epicondylus lateralis)",
+  "insertion": "báze 3. záprstní kosti",
+  "innervation": "nervus radialis – ramus profundus (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-digitorum",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Extensor digitorum",
+  "cs": "natahovač prstů",
+  "csAlt": [
+   "natahovač prstů ruky"
+  ],
+  "la": "Musculus extensor digitorum",
+  "laAlt": [
+   "Musculus extensor digitorum communis"
+  ],
+  "paired": true,
+  "fn": "Natahuje 2.–5. prst a pomáhá natahovat zápěstí.",
+  "origin": "zevní nadkloubek kosti pažní (epicondylus lateralis)",
+  "insertion": "hřbetní aponeuróza 2.–5. prstu (střední a distální články)",
+  "innervation": "nervus radialis – ramus profundus (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-digiti-minimi",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Extensor digiti minimi",
+  "cs": "natahovač malíčku ruky",
+  "csAlt": [
+   "natahovač malíčku"
+  ],
+  "la": "Musculus extensor digiti minimi",
+  "laAlt": [
+   "Musculus extensor digiti quinti"
+  ],
+  "paired": true,
+  "fn": "Natahuje malíček ruky.",
+  "origin": "zevní nadkloubek kosti pažní (epicondylus lateralis)",
+  "insertion": "hřbetní aponeuróza malíčku ruky",
+  "innervation": "nervus radialis – ramus profundus (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "extensor-carpi-ulnaris",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Extensor carpi ulnaris",
+  "cs": "vnitřní natahovač zápěstí",
+  "csAlt": [
+   "loketní natahovač zápěstí"
+  ],
+  "la": "Musculus extensor carpi ulnaris",
+  "laAlt": [
+   "Musculus extensor ulnaris carpi"
+  ],
+  "paired": true,
+  "fn": "Natahuje zápěstí a uklání ruku na malíkovou stranu.",
+  "origin": "pažní hlava od zevního nadkloubku kosti pažní (epicondylus lateralis), loketní hlava od zadního okraje kosti loketní",
+  "insertion": "báze 5. záprstní kosti",
+  "innervation": "nervus radialis – ramus profundus (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "supinator",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Supinator",
+  "cs": "supinátor",
+  "csAlt": [
+   "odvracející sval"
+  ],
+  "la": "Musculus supinator",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí předloktí dlaní vzhůru (supinace).",
+  "origin": "zevní nadkloubek kosti pažní (epicondylus lateralis) a hrana kosti loketní (crista musculi supinatoris)",
+  "insertion": "horní třetina kosti vřetenní",
+  "innervation": "nervus radialis – ramus profundus (C6–C7)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "abductor-pollicis-longus",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Abductor pollicis longus",
+  "cs": "dlouhý odtahovač palce ruky",
+  "csAlt": [
+   "dlouhý odtahovač palce"
+  ],
+  "la": "Musculus abductor pollicis longus",
+  "laAlt": [
+   "Musculus abductor longus pollicis"
+  ],
+  "paired": true,
+  "fn": "Odtahuje palec ruky a uklání ruku na palcovou stranu.",
+  "origin": "zadní plocha kosti loketní a vřetenní a mezikostní membrána předloktí",
+  "insertion": "báze 1. záprstní kosti",
+  "innervation": "nervus radialis – ramus profundus (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-pollicis-brevis",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Extensor pollicis brevis",
+  "cs": "krátký natahovač palce ruky",
+  "csAlt": [
+   "krátký natahovač palce"
+  ],
+  "la": "Musculus extensor pollicis brevis",
+  "laAlt": [
+   "Musculus extensor brevis pollicis"
+  ],
+  "paired": true,
+  "fn": "Natahuje proximální článek palce ruky a pomáhá palec odtahovat.",
+  "origin": "zadní plocha kosti vřetenní a mezikostní membrána předloktí",
+  "insertion": "proximální článek palce ruky",
+  "innervation": "nervus radialis – ramus profundus (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "extensor-pollicis-longus",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Extensor pollicis longus",
+  "cs": "dlouhý natahovač palce ruky",
+  "csAlt": [
+   "dlouhý natahovač palce"
+  ],
+  "la": "Musculus extensor pollicis longus",
+  "laAlt": [
+   "Musculus extensor longus pollicis"
+  ],
+  "paired": true,
+  "fn": "Natahuje palec ruky ve všech kloubech.",
+  "origin": "zadní plocha kosti loketní a mezikostní membrána předloktí",
+  "insertion": "distální článek palce ruky",
+  "innervation": "nervus radialis – ramus profundus (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-indicis",
+  "system": "muscular",
+  "group": "predlokti",
+  "tissue": "muscle",
+  "en": "Extensor indicis",
+  "cs": "natahovač ukazováku",
+  "csAlt": [
+   "natahovač ukazováčku"
+  ],
+  "la": "Musculus extensor indicis",
+  "laAlt": [
+   "Musculus extensor indicis proprius"
+  ],
+  "paired": true,
+  "fn": "Samostatně natahuje ukazovák.",
+  "origin": "zadní plocha dolní části kosti loketní a mezikostní membrána předloktí",
+  "insertion": "hřbetní aponeuróza ukazováku",
+  "innervation": "nervus radialis – ramus profundus (C7–C8)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "abductor-pollicis-brevis",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Abductor pollicis brevis",
+  "cs": "krátký odtahovač palce ruky",
+  "csAlt": [
+   "krátký odtahovač palce"
+  ],
+  "la": "Musculus abductor pollicis brevis",
+  "laAlt": [
+   "Musculus abductor brevis pollicis"
+  ],
+  "paired": true,
+  "fn": "Odtahuje palec ruky; patří ke svalům palcového valu (thenar).",
+  "origin": "poutko ohybačů zápěstí, kost člunkovitá a kost mnohohranná větší",
+  "insertion": "proximální článek palce ruky",
+  "innervation": "nervus medianus (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-pollicis-brevis",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Flexor pollicis brevis",
+  "cs": "krátký ohybač palce ruky",
+  "csAlt": [
+   "krátký ohybač palce"
+  ],
+  "la": "Musculus flexor pollicis brevis",
+  "laAlt": [
+   "Musculus flexor brevis pollicis"
+  ],
+  "paired": true,
+  "fn": "Ohýbá palec ruky v základním kloubu; patří ke svalům palcového valu (thenar).",
+  "origin": "povrchová hlava od poutka ohybačů zápěstí, hluboká hlava od zápěstních kostí (kost mnohohranná větší a menší, kost hlavatá)",
+  "insertion": "proximální článek palce ruky",
+  "innervation": "povrchová hlava nervus medianus, hluboká hlava nervus ulnaris (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "opponens-pollicis-muscle",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Opponens pollicis muscle",
+  "cs": "oponující sval palce ruky",
+  "csAlt": [
+   "sval stavějící palec proti prstům"
+  ],
+  "la": "Musculus opponens pollicis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Staví palec proti ostatním prstům (opozice), a umožňuje tak úchop.",
+  "origin": "poutko ohybačů zápěstí a kost mnohohranná větší",
+  "insertion": "zevní okraj 1. záprstní kosti",
+  "innervation": "nervus medianus (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "adductor-pollicis",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Adductor pollicis",
+  "cs": "přitahovač palce ruky",
+  "csAlt": [
+   "přitahovač palce"
+  ],
+  "la": "Musculus adductor pollicis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje palec k ukazováku.",
+  "origin": "šikmá hlava od kosti hlavaté a báze 2. a 3. záprstní kosti, příčná hlava od přední plochy 3. záprstní kosti",
+  "insertion": "proximální článek palce ruky",
+  "innervation": "nervus ulnaris – ramus profundus (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "abductor-digiti-minimi-of-hand",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Abductor digiti minimi of hand",
+  "cs": "odtahovač malíčku ruky",
+  "csAlt": [],
+  "la": "Musculus abductor digiti minimi manus",
+  "laAlt": [
+   "Musculus abductor digiti minimi"
+  ],
+  "paired": true,
+  "fn": "Odtahuje malíček ruky; patří ke svalům malíkového valu (hypothenar).",
+  "origin": "kost hrášková",
+  "insertion": "proximální článek malíčku ruky",
+  "innervation": "nervus ulnaris – ramus profundus (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-digiti-minimi-of-hand",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Flexor digiti minimi of hand",
+  "cs": "krátký ohybač malíčku ruky",
+  "csAlt": [
+   "ohybač malíčku ruky"
+  ],
+  "la": "Musculus flexor digiti minimi manus",
+  "laAlt": [
+   "Musculus flexor digiti minimi brevis"
+  ],
+  "paired": true,
+  "fn": "Ohýbá malíček ruky v základním kloubu.",
+  "origin": "poutko ohybačů zápěstí a hák kosti hákovité (hamulus ossis hamati)",
+  "insertion": "proximální článek malíčku ruky",
+  "innervation": "nervus ulnaris – ramus profundus (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "opponens-digiti-minimi-muscle-of-hand",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Opponens digiti minimi muscle of hand",
+  "cs": "oponující sval malíčku ruky",
+  "csAlt": [],
+  "la": "Musculus opponens digiti minimi manus",
+  "laAlt": [
+   "Musculus opponens digiti minimi"
+  ],
+  "paired": true,
+  "fn": "Staví malíček proti palci a prohlubuje dlaň.",
+  "origin": "poutko ohybačů zápěstí a hák kosti hákovité (hamulus ossis hamati)",
+  "insertion": "vnitřní okraj 5. záprstní kosti",
+  "innervation": "nervus ulnaris – ramus profundus (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "lumbrical-muscles-of-hand",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Lumbrical muscles of hand",
+  "cs": "červovité svaly ruky",
+  "csAlt": [],
+  "la": "Musculi lumbricales manus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ohýbají 2.–5. prst v základních kloubech a natahují je v mezičlánkových.",
+  "origin": "šlachy hlubokého ohybače prstů",
+  "insertion": "hřbetní aponeuróza 2.–5. prstu",
+  "innervation": "1. a 2. sval nervus medianus, 3. a 4. sval nervus ulnaris (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "palmar-interossei-muscles",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Palmar interossei muscles",
+  "cs": "dlaňové mezikostní svaly",
+  "csAlt": [],
+  "la": "Musculi interossei palmares",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahují prsty k prostředníku.",
+  "origin": "2., 4. a 5. záprstní kost",
+  "insertion": "proximální články a hřbetní aponeuróza téhož prstu",
+  "innervation": "nervus ulnaris – ramus profundus (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "dorsal-interossei-muscles-of-hand",
+  "system": "muscular",
+  "group": "ruka",
+  "tissue": "muscle",
+  "en": "Dorsal interossei muscles of hand",
+  "cs": "hřbetní mezikostní svaly ruky",
+  "csAlt": [],
+  "la": "Musculi interossei dorsales manus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Roztahují prsty od prostředníku.",
+  "origin": "přivrácené strany sousedních záprstních kostí, vždy dvěma hlavami",
+  "insertion": "proximální články a hřbetní aponeuróza 2.–4. prstu",
+  "innervation": "nervus ulnaris – ramus profundus (C8–Th1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "psoas-major",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Psoas major",
+  "cs": "velký sval bederní",
+  "csAlt": [
+   "velký bederní sval",
+   "bedrokyčlostehenní sval (část)"
+  ],
+  "la": "Musculus psoas major",
+  "laAlt": [
+   "Musculus iliopsoas (část)"
+  ],
+  "paired": true,
+  "fn": "Spolu s kyčelním svalem je hlavním ohybačem kyčle; při fixované noze předklání trup.",
+  "origin": "těla 12. hrudního a 1.–5. bederního obratle, meziobratlové ploténky a příčné výběžky bederních obratlů",
+  "insertion": "malý chocholík kosti stehenní (trochanter minor)",
+  "innervation": "přímé větve plexus lumbalis (L1–L3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "iliacus-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Iliacus muscle",
+  "cs": "kyčelní sval",
+  "csAlt": [
+   "bedrokyčlostehenní sval (část)"
+  ],
+  "la": "Musculus iliacus",
+  "laAlt": [
+   "Musculus iliopsoas (část)"
+  ],
+  "paired": true,
+  "fn": "Spolu s velkým svalem bederním ohýbá kyčel.",
+  "origin": "jáma kosti kyčelní (fossa iliaca)",
+  "insertion": "malý chocholík kosti stehenní (trochanter minor)",
+  "innervation": "nervus femoralis (L2–L3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "gluteus-maximus-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Gluteus maximus muscle",
+  "cs": "velký sval hýžďový",
+  "csAlt": [
+   "velký hýžďový sval"
+  ],
+  "la": "Musculus gluteus maximus",
+  "laAlt": [
+   "Musculus glutaeus maximus"
+  ],
+  "paired": true,
+  "fn": "Natahuje kyčel a otáčí stehno zevně; je důležitý při vstávání a chůzi do schodů.",
+  "origin": "zadní část zevní plochy kosti kyčelní, kost křížová, kostrč a křížohrbolový vaz (ligamentum sacrotuberale)",
+  "insertion": "drsnatina kosti stehenní (tuberositas glutea) a iliotibiální trakt",
+  "innervation": "nervus gluteus inferior (L5–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "gluteus-medius-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Gluteus medius muscle",
+  "cs": "střední sval hýžďový",
+  "csAlt": [
+   "střední hýžďový sval"
+  ],
+  "la": "Musculus gluteus medius",
+  "laAlt": [
+   "Musculus glutaeus medius"
+  ],
+  "paired": true,
+  "fn": "Odtahuje stehno a drží pánev vodorovně při stoji na jedné noze a při chůzi.",
+  "origin": "zevní plocha lopaty kosti kyčelní",
+  "insertion": "velký chocholík kosti stehenní (trochanter major)",
+  "innervation": "nervus gluteus superior (L4–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "gluteus-minimus-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Gluteus minimus muscle",
+  "cs": "malý sval hýžďový",
+  "csAlt": [
+   "malý hýžďový sval"
+  ],
+  "la": "Musculus gluteus minimus",
+  "laAlt": [
+   "Musculus glutaeus minimus"
+  ],
+  "paired": true,
+  "fn": "Odtahuje stehno, otáčí je dovnitř a stabilizuje pánev při chůzi.",
+  "origin": "zevní plocha lopaty kosti kyčelní pod středním svalem hýžďovým",
+  "insertion": "velký chocholík kosti stehenní (trochanter major)",
+  "innervation": "nervus gluteus superior (L4–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "tensor-fasciae-latae",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Tensor fasciae latae",
+  "cs": "napínač stehenní povázky",
+  "csAlt": [
+   "napínač povázky stehenní"
+  ],
+  "la": "Musculus tensor fasciae latae",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Napíná stehenní povázku, pomáhá ohýbat kyčel a odtahovat stehno.",
+  "origin": "kost kyčelní u předního horního trnu (spina iliaca anterior superior)",
+  "insertion": "prostřednictvím iliotibiálního traktu zevní hrbol kosti holenní",
+  "innervation": "nervus gluteus superior (L4–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "piriformis-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Piriformis muscle",
+  "cs": "hruškovitý sval",
+  "csAlt": [
+   "sval hruškovitý"
+  ],
+  "la": "Musculus piriformis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí stehno zevně a pomáhá je odtahovat.",
+  "origin": "přední plocha kosti křížové",
+  "insertion": "velký chocholík kosti stehenní (trochanter major)",
+  "innervation": "přímé větve plexus sacralis (S1–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "obturator-internus",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Obturator internus",
+  "cs": "vnitřní ucpávač",
+  "csAlt": [
+   "vnitřní sval ucpávající"
+  ],
+  "la": "Musculus obturator internus",
+  "laAlt": [
+   "Musculus obturatorius internus"
+  ],
+  "paired": true,
+  "fn": "Otáčí stehno zevně.",
+  "origin": "vnitřní plocha vazivové ploténky ucpaného otvoru (membrana obturatoria) a její kostěný okraj",
+  "insertion": "jamka u velkého chocholíku kosti stehenní (fossa trochanterica)",
+  "innervation": "nervus musculi obturatorii interni (L5–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "superior-gemellus-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Superior gemellus muscle",
+  "cs": null,
+  "csAlt": [],
+  "la": "Musculus gemellus superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí stehno zevně společně s vnitřním ucpávačem.",
+  "origin": "sedací trn (spina ischiadica)",
+  "insertion": "jamka u velkého chocholíku kosti stehenní (fossa trochanterica)",
+  "innervation": "nervus musculi obturatorii interni (L5–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-gemellus-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Inferior gemellus muscle",
+  "cs": null,
+  "csAlt": [],
+  "la": "Musculus gemellus inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí stehno zevně společně s vnitřním ucpávačem.",
+  "origin": "sedací hrbol (tuber ischiadicum)",
+  "insertion": "jamka u velkého chocholíku kosti stehenní (fossa trochanterica)",
+  "innervation": "nervus musculi quadrati femoris (L4–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "quadratus-femoris-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Quadratus femoris muscle",
+  "cs": "čtyřhranný sval stehenní",
+  "csAlt": [
+   "čtyřhranný stehenní sval"
+  ],
+  "la": "Musculus quadratus femoris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Otáčí stehno zevně.",
+  "origin": "zevní okraj sedacího hrbolu (tuber ischiadicum)",
+  "insertion": "hrana mezi chocholíky na zadní straně kosti stehenní (crista intertrochanterica)",
+  "innervation": "nervus musculi quadrati femoris (L4–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "obturator-externus",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Obturator externus",
+  "cs": "zevní ucpávač",
+  "csAlt": [
+   "vnější ucpávač",
+   "zevní sval ucpávající"
+  ],
+  "la": "Musculus obturator externus",
+  "laAlt": [
+   "Musculus obturatorius externus"
+  ],
+  "paired": true,
+  "fn": "Otáčí stehno zevně a pomáhá je přitahovat.",
+  "origin": "zevní plocha vazivové ploténky ucpaného otvoru (membrana obturatoria) a její kostěný okraj",
+  "insertion": "jamka u velkého chocholíku kosti stehenní (fossa trochanterica)",
+  "innervation": "nervus obturatorius (L3–L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "sartorius-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Sartorius muscle",
+  "cs": "krejčovský sval",
+  "csAlt": [
+   "sval krejčovský"
+  ],
+  "la": "Musculus sartorius",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ohýbá kyčel i koleno a otáčí stehno zevně (sed se zkříženýma nohama). Je to nejdelší sval těla.",
+  "origin": "přední horní trn kyčelní (spina iliaca anterior superior)",
+  "insertion": "vnitřní plocha horní části kosti holenní (pes anserinus)",
+  "innervation": "nervus femoralis (L2–L3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "rectus-femoris-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Rectus femoris muscle",
+  "cs": "přímý sval stehenní",
+  "csAlt": [
+   "přímý stehenní sval",
+   "čtyřhlavý sval stehenní (část)"
+  ],
+  "la": "Musculus rectus femoris",
+  "laAlt": [
+   "Musculus quadriceps femoris (část)"
+  ],
+  "paired": true,
+  "fn": "Natahuje koleno a jako jediná hlava čtyřhlavého svalu stehenního také ohýbá kyčel.",
+  "origin": "přední dolní trn kyčelní (spina iliaca anterior inferior) a horní okraj jamky kyčelního kloubu",
+  "insertion": "přes čéšku a čéškový vaz (ligamentum patellae) drsnatina kosti holenní (tuberositas tibiae)",
+  "innervation": "nervus femoralis (L2–L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vastus-lateralis-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Vastus lateralis muscle",
+  "cs": "zevní široký sval stehenní",
+  "csAlt": [
+   "zevní hlava čtyřhlavého svalu stehenního",
+   "čtyřhlavý sval stehenní (část)"
+  ],
+  "la": "Musculus vastus lateralis",
+  "laAlt": [
+   "Musculus quadriceps femoris (část)"
+  ],
+  "paired": true,
+  "fn": "Natahuje koleno; je to největší hlava čtyřhlavého svalu stehenního.",
+  "origin": "velký chocholík a drsná čára kosti stehenní (linea aspera, zevní okraj)",
+  "insertion": "přes čéšku a čéškový vaz (ligamentum patellae) drsnatina kosti holenní (tuberositas tibiae)",
+  "innervation": "nervus femoralis (L2–L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vastus-medialis-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Vastus medialis muscle",
+  "cs": "vnitřní široký sval stehenní",
+  "csAlt": [
+   "vnitřní hlava čtyřhlavého svalu stehenního",
+   "čtyřhlavý sval stehenní (část)"
+  ],
+  "la": "Musculus vastus medialis",
+  "laAlt": [
+   "Musculus quadriceps femoris (část)"
+  ],
+  "paired": true,
+  "fn": "Natahuje koleno a stabilizuje čéšku.",
+  "origin": "drsná čára kosti stehenní (linea aspera, vnitřní okraj)",
+  "insertion": "přes čéšku a čéškový vaz (ligamentum patellae) drsnatina kosti holenní (tuberositas tibiae)",
+  "innervation": "nervus femoralis (L2–L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vastus-intermedius-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Vastus intermedius muscle",
+  "cs": "prostřední široký sval stehenní",
+  "csAlt": [
+   "střední hlava čtyřhlavého svalu stehenního",
+   "čtyřhlavý sval stehenní (část)"
+  ],
+  "la": "Musculus vastus intermedius",
+  "laAlt": [
+   "Musculus quadriceps femoris (část)"
+  ],
+  "paired": true,
+  "fn": "Natahuje koleno; leží pod přímým svalem stehenním.",
+  "origin": "přední a zevní plocha těla kosti stehenní",
+  "insertion": "přes čéšku a čéškový vaz (ligamentum patellae) drsnatina kosti holenní (tuberositas tibiae)",
+  "innervation": "nervus femoralis (L2–L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pectineus-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Pectineus muscle",
+  "cs": "hřebenový sval",
+  "csAlt": [
+   "sval hřebenový"
+  ],
+  "la": "Musculus pectineus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje stehno a pomáhá ohýbat kyčel.",
+  "origin": "hřeben kosti stydké (pecten ossis pubis)",
+  "insertion": "zadní plocha horní části kosti stehenní (linea pectinea)",
+  "innervation": "nervus femoralis (L2–L3), někdy i nervus obturatorius",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "gracilis-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Gracilis muscle",
+  "cs": "štíhlý sval",
+  "csAlt": [
+   "štíhlý sval stehenní"
+  ],
+  "la": "Musculus gracilis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje stehno, ohýbá koleno a otáčí bérec dovnitř.",
+  "origin": "dolní rameno kosti stydké",
+  "insertion": "vnitřní plocha horní části kosti holenní (pes anserinus)",
+  "innervation": "nervus obturatorius (L2–L3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "adductor-longus",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Adductor longus",
+  "cs": "dlouhý přitahovač",
+  "csAlt": [
+   "dlouhý přitahovač stehna"
+  ],
+  "la": "Musculus adductor longus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje stehno a pomáhá ohýbat kyčel.",
+  "origin": "kost stydká pod stydkým hrbolkem",
+  "insertion": "střední třetina drsné čáry kosti stehenní (linea aspera)",
+  "innervation": "nervus obturatorius (L2–L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "adductor-brevis",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Adductor brevis",
+  "cs": "krátký přitahovač",
+  "csAlt": [
+   "krátký přitahovač stehna"
+  ],
+  "la": "Musculus adductor brevis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje stehno a pomáhá ohýbat kyčel.",
+  "origin": "dolní rameno kosti stydké",
+  "insertion": "horní třetina drsné čáry kosti stehenní (linea aspera)",
+  "innervation": "nervus obturatorius (L2–L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "adductor-magnus",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Adductor magnus",
+  "cs": "velký přitahovač",
+  "csAlt": [
+   "velký přitahovač stehna"
+  ],
+  "la": "Musculus adductor magnus",
+  "laAlt": [
+   "Musculus adductor minimus (horní část)"
+  ],
+  "paired": true,
+  "fn": "Přitahuje stehno, zadní část také natahuje kyčel.",
+  "origin": "dolní rameno kosti stydké, rameno kosti sedací a sedací hrbol (tuber ischiadicum)",
+  "insertion": "drsná čára kosti stehenní (linea aspera) a hrbolek nad vnitřním hrbolem kosti stehenní (tuberculum adductorium)",
+  "innervation": "nervus obturatorius (L2–L4) a nervus ischiadicus – tibiální část (L4)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "biceps-femoris-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Biceps femoris muscle",
+  "cs": "dvojhlavý sval stehenní",
+  "csAlt": [
+   "dvouhlavý sval stehenní",
+   "biceps stehna"
+  ],
+  "la": "Musculus biceps femoris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ohýbá koleno a otáčí bérec zevně, dlouhá hlava natahuje kyčel.",
+  "origin": "dlouhá hlava od sedacího hrbolu (tuber ischiadicum), krátká hlava od drsné čáry kosti stehenní (linea aspera)",
+  "insertion": "hlavice kosti lýtkové (caput fibulae)",
+  "innervation": "dlouhá hlava nervus tibialis, krátká hlava nervus fibularis (peroneus) communis – obojí z nervus ischiadicus (L5–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "semitendinosus-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Semitendinosus muscle",
+  "cs": "pološlašitý sval",
+  "csAlt": [
+   "sval pološlašitý"
+  ],
+  "la": "Musculus semitendinosus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Natahuje kyčel, ohýbá koleno a otáčí bérec dovnitř.",
+  "origin": "sedací hrbol (tuber ischiadicum)",
+  "insertion": "vnitřní plocha horní části kosti holenní (pes anserinus)",
+  "innervation": "nervus tibialis z nervus ischiadicus (L5–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "semimembranosus-muscle",
+  "system": "muscular",
+  "group": "kycel-stehno",
+  "tissue": "muscle",
+  "en": "Semimembranosus muscle",
+  "cs": "poloblanitý sval",
+  "csAlt": [
+   "sval poloblanitý"
+  ],
+  "la": "Musculus semimembranosus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Natahuje kyčel, ohýbá koleno a otáčí bérec dovnitř.",
+  "origin": "sedací hrbol (tuber ischiadicum)",
+  "insertion": "zadní strana vnitřního hrbolu kosti holenní (condylus medialis)",
+  "innervation": "nervus tibialis z nervus ischiadicus (L5–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "tibialis-anterior-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Tibialis anterior muscle",
+  "cs": "přední sval holenní",
+  "csAlt": [
+   "přední holenní sval"
+  ],
+  "la": "Musculus tibialis anterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá špičku nohy (dorzální flexe) a zvedá vnitřní okraj nohy.",
+  "origin": "zevní hrbol a zevní plocha kosti holenní, mezikostní membrána bérce",
+  "insertion": "mediální klínovitá kost a báze 1. nártní kosti",
+  "innervation": "nervus fibularis (peroneus) profundus (L4–L5)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-digitorum-longus",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Extensor digitorum longus",
+  "cs": "dlouhý natahovač prstů nohy",
+  "csAlt": [
+   "dlouhý natahovač prstů"
+  ],
+  "la": "Musculus extensor digitorum longus",
+  "laAlt": [
+   "Musculus extensor longus digitorum"
+  ],
+  "paired": true,
+  "fn": "Natahuje 2.–5. prst nohy a zvedá špičku nohy.",
+  "origin": "zevní hrbol kosti holenní, přední okraj kosti lýtkové a mezikostní membrána bérce",
+  "insertion": "hřbetní aponeuróza 2.–5. prstu nohy (střední a distální články)",
+  "innervation": "nervus fibularis (peroneus) profundus (L5–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-hallucis-longus",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Extensor hallucis longus",
+  "cs": "dlouhý natahovač palce nohy",
+  "csAlt": [],
+  "la": "Musculus extensor hallucis longus",
+  "laAlt": [
+   "Musculus extensor longus hallucis"
+  ],
+  "paired": true,
+  "fn": "Natahuje palec nohy a zvedá špičku nohy.",
+  "origin": "vnitřní plocha kosti lýtkové a mezikostní membrána bérce",
+  "insertion": "distální článek palce nohy",
+  "innervation": "nervus fibularis (peroneus) profundus (L5–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fibularis-tertius-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Fibularis tertius muscle",
+  "cs": "třetí sval lýtkový",
+  "csAlt": [
+   "třetí lýtkový sval"
+  ],
+  "la": "Musculus fibularis tertius",
+  "laAlt": [
+   "Musculus peroneus tertius"
+  ],
+  "paired": true,
+  "fn": "Pomáhá zvedat špičku a zevní okraj nohy; u části lidí chybí.",
+  "origin": "dolní část přední plochy kosti lýtkové",
+  "insertion": "báze 5. nártní kosti",
+  "innervation": "nervus fibularis (peroneus) profundus (L5–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "fibularis-longus-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Fibularis longus muscle",
+  "cs": "dlouhý sval lýtkový",
+  "csAlt": [
+   "dlouhý lýtkový sval"
+  ],
+  "la": "Musculus fibularis longus",
+  "laAlt": [
+   "Musculus peroneus longus"
+  ],
+  "paired": true,
+  "fn": "Zvedá zevní okraj nohy, pomáhá ohýbat nohu směrem k chodidlu a udržuje příčnou klenbu.",
+  "origin": "hlavice a horní část zevní plochy kosti lýtkové",
+  "insertion": "báze 1. nártní kosti a mediální klínovitá kost (šlacha podbíhá chodidlo)",
+  "innervation": "nervus fibularis (peroneus) superficialis (L5–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fibularis-brevis-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Fibularis brevis muscle",
+  "cs": "krátký sval lýtkový",
+  "csAlt": [
+   "krátký lýtkový sval"
+  ],
+  "la": "Musculus fibularis brevis",
+  "laAlt": [
+   "Musculus peroneus brevis"
+  ],
+  "paired": true,
+  "fn": "Zvedá zevní okraj nohy a pomáhá ohýbat nohu směrem k chodidlu.",
+  "origin": "dolní část zevní plochy kosti lýtkové",
+  "insertion": "drsnatina 5. nártní kosti (tuberositas ossis metatarsi quinti)",
+  "innervation": "nervus fibularis (peroneus) superficialis (L5–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "gastrocnemius-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Gastrocnemius muscle",
+  "cs": "dvojhlavý sval lýtkový",
+  "csAlt": [
+   "dvouhlavý sval lýtkový",
+   "trojhlavý sval lýtkový (část)"
+  ],
+  "la": "Musculus gastrocnemius",
+  "laAlt": [
+   "Musculus triceps surae (část)"
+  ],
+  "paired": true,
+  "fn": "Zvedá patu (stoj na špičkách, odraz) a pomáhá ohýbat koleno.",
+  "origin": "vnitřní a zevní hlava nad stejnojmennými kloubními hrboly kosti stehenní",
+  "insertion": "Achillovou šlachou hrbol kosti patní (tuber calcanei)",
+  "innervation": "nervus tibialis (S1–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "soleus-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Soleus muscle",
+  "cs": "šikmý sval lýtkový",
+  "csAlt": [
+   "šikmý lýtkový sval",
+   "trojhlavý sval lýtkový (část)"
+  ],
+  "la": "Musculus soleus",
+  "laAlt": [
+   "Musculus triceps surae (část)"
+  ],
+  "paired": true,
+  "fn": "Zvedá patu a udržuje vzpřímený stoj; leží pod dvojhlavým svalem lýtkovým.",
+  "origin": "hlavice a zadní plocha kosti lýtkové, zadní plocha kosti holenní (linea musculi solei)",
+  "insertion": "Achillovou šlachou hrbol kosti patní (tuber calcanei)",
+  "innervation": "nervus tibialis (S1–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "plantaris-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Plantaris muscle",
+  "cs": "chodidlový sval",
+  "csAlt": [
+   "sval chodidlový"
+  ],
+  "la": "Musculus plantaris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Slabě pomáhá trojhlavému svalu lýtkovému; má velmi dlouhou tenkou šlachu a u části lidí chybí.",
+  "origin": "kost stehenní nad zevním kloubním hrbolem",
+  "insertion": "hrbol kosti patní (tuber calcanei) vedle Achillovy šlachy",
+  "innervation": "nervus tibialis (S1–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "popliteus-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Popliteus muscle",
+  "cs": "zákolenní sval",
+  "csAlt": [
+   "podkolenní sval"
+  ],
+  "la": "Musculus popliteus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Odemyká natažené koleno – otáčí bérec dovnitř a pomáhá při ohnutí.",
+  "origin": "zevní nadkloubek kosti stehenní (epicondylus lateralis)",
+  "insertion": "zadní plocha horní části kosti holenní",
+  "innervation": "nervus tibialis (L4–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "tibialis-posterior-muscle",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Tibialis posterior muscle",
+  "cs": "zadní sval holenní",
+  "csAlt": [
+   "zadní holenní sval"
+  ],
+  "la": "Musculus tibialis posterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zvedá vnitřní okraj nohy, ohýbá nohu směrem k chodidlu a udržuje podélnou klenbu.",
+  "origin": "zadní plocha kosti holenní a lýtkové, mezikostní membrána bérce",
+  "insertion": "drsnatina kosti loďkovité, klínovité kosti a báze 2.–4. nártní kosti",
+  "innervation": "nervus tibialis (L4–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-digitorum-longus",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Flexor digitorum longus",
+  "cs": "dlouhý ohybač prstů nohy",
+  "csAlt": [
+   "dlouhý ohybač prstů"
+  ],
+  "la": "Musculus flexor digitorum longus",
+  "laAlt": [
+   "Musculus flexor longus digitorum"
+  ],
+  "paired": true,
+  "fn": "Ohýbá 2.–5. prst nohy a pomáhá ohýbat nohu směrem k chodidlu.",
+  "origin": "zadní plocha kosti holenní",
+  "insertion": "distální články 2.–5. prstu nohy",
+  "innervation": "nervus tibialis (L5–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-hallucis-longus",
+  "system": "muscular",
+  "group": "berec",
+  "tissue": "muscle",
+  "en": "Flexor hallucis longus",
+  "cs": "dlouhý ohybač palce nohy",
+  "csAlt": [],
+  "la": "Musculus flexor hallucis longus",
+  "laAlt": [
+   "Musculus flexor longus hallucis"
+  ],
+  "paired": true,
+  "fn": "Ohýbá palec nohy, je důležitý při odrazu a podpírá podélnou klenbu.",
+  "origin": "zadní plocha kosti lýtkové a mezikostní membrána bérce",
+  "insertion": "distální článek palce nohy",
+  "innervation": "nervus tibialis (L5–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-digitorum-brevis",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Extensor digitorum brevis",
+  "cs": "krátký natahovač prstů nohy",
+  "csAlt": [
+   "krátký natahovač prstů"
+  ],
+  "la": "Musculus extensor digitorum brevis",
+  "laAlt": [
+   "Musculus extensor brevis digitorum"
+  ],
+  "paired": true,
+  "fn": "Pomáhá natahovat 2.–4. prst nohy.",
+  "origin": "horní plocha kosti patní",
+  "insertion": "šlachy dlouhého natahovače pro 2.–4. prst nohy",
+  "innervation": "nervus fibularis (peroneus) profundus (L5–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-hallucis-brevis",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Extensor hallucis brevis",
+  "cs": "krátký natahovač palce nohy",
+  "csAlt": [],
+  "la": "Musculus extensor hallucis brevis",
+  "laAlt": [
+   "Musculus extensor brevis hallucis"
+  ],
+  "paired": true,
+  "fn": "Pomáhá natahovat palec nohy.",
+  "origin": "horní plocha kosti patní",
+  "insertion": "proximální článek palce nohy",
+  "innervation": "nervus fibularis (peroneus) profundus (L5–S1)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "abductor-hallucis",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Abductor hallucis",
+  "cs": "odtahovač palce nohy",
+  "csAlt": [],
+  "la": "Musculus abductor hallucis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Odtahuje palec nohy od ostatních prstů a podpírá podélnou klenbu.",
+  "origin": "vnitřní výběžek hrbolu kosti patní (tuber calcanei)",
+  "insertion": "proximální článek palce nohy",
+  "innervation": "nervus plantaris medialis (S1–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "flexor-hallucis-brevis",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Flexor hallucis brevis",
+  "cs": "krátký ohybač palce nohy",
+  "csAlt": [],
+  "la": "Musculus flexor hallucis brevis",
+  "laAlt": [
+   "Musculus flexor brevis hallucis"
+  ],
+  "paired": true,
+  "fn": "Ohýbá palec nohy v základním kloubu.",
+  "origin": "klínovité kosti a kost krychlová",
+  "insertion": "vnitřní a zevní hlavou proximální článek palce nohy, prostřednictvím sezamských kůstek",
+  "innervation": "nervus plantaris medialis (S1–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "adductor-hallucis",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Adductor hallucis",
+  "cs": "přitahovač palce nohy",
+  "csAlt": [],
+  "la": "Musculus adductor hallucis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahuje palec nohy k ostatním prstům a udržuje příčnou klenbu.",
+  "origin": "šikmá hlava od báze 2.–4. nártní kosti, příčná hlava od kloubních pouzder základních kloubů 3.–5. prstu",
+  "insertion": "proximální článek palce nohy",
+  "innervation": "nervus plantaris lateralis (S2–S3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "abductor-digiti-minimi-of-foot",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Abductor digiti minimi of foot",
+  "cs": "odtahovač malíčku nohy",
+  "csAlt": [],
+  "la": "Musculus abductor digiti minimi pedis",
+  "laAlt": [
+   "Musculus abductor digiti minimi"
+  ],
+  "paired": true,
+  "fn": "Odtahuje malíček nohy a podpírá zevní okraj nohy.",
+  "origin": "hrbol kosti patní (tuber calcanei)",
+  "insertion": "proximální článek malíčku nohy",
+  "innervation": "nervus plantaris lateralis (S1–S3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "flexor-digiti-minimi-of-foot",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Flexor digiti minimi of foot",
+  "cs": "krátký ohybač malíčku nohy",
+  "csAlt": [
+   "ohybač malíčku nohy"
+  ],
+  "la": "Musculus flexor digiti minimi pedis",
+  "laAlt": [
+   "Musculus flexor digiti minimi brevis"
+  ],
+  "paired": true,
+  "fn": "Ohýbá malíček nohy v základním kloubu.",
+  "origin": "báze 5. nártní kosti",
+  "insertion": "proximální článek malíčku nohy",
+  "innervation": "nervus plantaris lateralis (S2–S3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "opponens-digiti-minimi-muscle-of-foot",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Opponens digiti minimi muscle of foot",
+  "cs": "oponující sval malíčku nohy",
+  "csAlt": [],
+  "la": "Musculus opponens digiti minimi pedis",
+  "laAlt": [
+   "Musculus opponens digiti minimi"
+  ],
+  "paired": true,
+  "fn": "Táhne 5. nártní kost dovnitř a směrem k chodidlu; je nestálý.",
+  "origin": "báze 5. nártní kosti a pochva šlachy dlouhého svalu lýtkového",
+  "insertion": "zevní okraj 5. nártní kosti",
+  "innervation": "nervus plantaris lateralis (S2–S3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs",
+   "la",
+   "origin"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "flexor-digitorum-brevis",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Flexor digitorum brevis",
+  "cs": "krátký ohybač prstů nohy",
+  "csAlt": [
+   "krátký ohybač prstů"
+  ],
+  "la": "Musculus flexor digitorum brevis",
+  "laAlt": [
+   "Musculus flexor brevis digitorum"
+  ],
+  "paired": true,
+  "fn": "Ohýbá 2.–5. prst nohy v prvním mezičlánkovém kloubu.",
+  "origin": "hrbol kosti patní (tuber calcanei) a chodidlová aponeuróza",
+  "insertion": "střední články 2.–5. prstu nohy",
+  "innervation": "nervus plantaris medialis (S1–S2)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "quadratus-plantae-muscle",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Quadratus plantae muscle",
+  "cs": "čtyřhranný sval chodidlový",
+  "csAlt": [
+   "čtyřhranný chodidlový sval"
+  ],
+  "la": "Musculus quadratus plantae",
+  "laAlt": [
+   "Musculus flexor accessorius"
+  ],
+  "paired": true,
+  "fn": "Vyrovnává tah dlouhého ohybače prstů nohy, a pomáhá tak ohýbat prsty.",
+  "origin": "dvěma hlavami dolní plocha kosti patní",
+  "insertion": "šlacha dlouhého ohybače prstů nohy",
+  "innervation": "nervus plantaris lateralis (S1–S3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lumbrical-muscles-of-foot",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Lumbrical muscles of foot",
+  "cs": "červovité svaly nohy",
+  "csAlt": [],
+  "la": "Musculi lumbricales pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ohýbají 2.–5. prst nohy v základních kloubech a pomáhají je natahovat v mezičlánkových.",
+  "origin": "šlachy dlouhého ohybače prstů nohy",
+  "insertion": "proximální články a hřbetní aponeuróza 2.–5. prstu nohy",
+  "innervation": "1. sval nervus plantaris medialis, 2.–4. sval nervus plantaris lateralis (S1–S3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "plantar-interossei-muscles",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Plantar interossei muscles",
+  "cs": "chodidlové mezikostní svaly",
+  "csAlt": [],
+  "la": "Musculi interossei plantares",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přitahují 3.–5. prst nohy ke 2. prstu.",
+  "origin": "3.–5. nártní kost",
+  "insertion": "proximální články 3.–5. prstu nohy",
+  "innervation": "nervus plantaris lateralis (S2–S3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "dorsal-interossei-muscles-of-foot",
+  "system": "muscular",
+  "group": "noha",
+  "tissue": "muscle",
+  "en": "Dorsal interossei muscles of foot",
+  "cs": "hřbetní mezikostní svaly nohy",
+  "csAlt": [],
+  "la": "Musculi interossei dorsales pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Roztahují prsty nohy od 2. prstu.",
+  "origin": "přivrácené strany sousedních nártních kostí, vždy dvěma hlavami",
+  "insertion": "proximální články 2.–4. prstu nohy",
+  "innervation": "nervus plantaris lateralis (S2–S3)",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "epicranial-aponeurosis",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Epicranial aponeurosis",
+  "cs": "šlašitá přilba",
+  "csAlt": [
+   "šlašitá přílba lebeční"
+  ],
+  "la": "Galea aponeurotica",
+  "laAlt": [
+   "Aponeurosis epicranialis"
+  ],
+  "paired": true,
+  "fn": "Plochá šlacha kryjící klenbu lební, spojuje čelní a týlní sval a je pevně srostlá s kůží hlavy.",
+  "origin": "vpředu navazuje na čelní sval, vzadu na týlní sval a kost týlní",
+  "insertion": "po stranách přechází do vaziva spánkové krajiny",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "thoracolumbar-fascia",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Thoracolumbar fascia",
+  "cs": "hrudnobederní povázka",
+  "csAlt": [
+   "bederně-hrudní povázka",
+   "torakolumbální fascie"
+  ],
+  "la": "Fascia thoracolumbalis",
+  "laAlt": [
+   "Fascia lumbodorsalis"
+  ],
+  "paired": true,
+  "fn": "Obaluje hluboké svaly zad a zpevňuje bederní krajinu; upínají se na ni svaly zad a břicha. Má přední, střední a zadní list.",
+  "origin": "trnové a příčné výběžky bederních obratlů, zadní list i trnové výběžky hrudních obratlů a kost křížová",
+  "insertion": "hřeben kosti kyčelní, 12. žebro a úhly žeber",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "linea-alba",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Linea alba",
+  "cs": "bílá čára",
+  "csAlt": [],
+  "la": "Linea alba",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Vazivový pruh ve střední čáře břicha, kde se spojují šlachy (aponeurózy) plochých břišních svalů obou stran.",
+  "origin": "mečovitý výběžek hrudní kosti",
+  "insertion": "stydká spona",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "inguinal-ligament",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Inguinal ligament",
+  "cs": "tříselný vaz",
+  "csAlt": [
+   "vaz tříselný",
+   "Poupartův vaz"
+  ],
+  "la": "Ligamentum inguinale",
+  "laAlt": [
+   "Ligamentum Pouparti",
+   "Arcus inguinalis"
+  ],
+  "paired": true,
+  "fn": "Zesílený dolní okraj aponeurózy zevního šikmého svalu břišního, tvoří hranici mezi břichem a stehnem. Pod ním procházejí na stehno cévy, nervy a ohybače kyčle.",
+  "origin": "přední horní trn kyčelní (spina iliaca anterior superior)",
+  "insertion": "stydký hrbolek (tuberculum pubicum)",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-retinaculum-of-wrist",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Extensor retinaculum of wrist",
+  "cs": "poutko natahovačů zápěstí",
+  "csAlt": [
+   "vazivový pruh natahovačů zápěstí"
+  ],
+  "la": "Retinaculum extensorium carpi",
+  "laAlt": [
+   "Retinaculum musculorum extensorum manus",
+   "Retinaculum extensorum"
+  ],
+  "paired": true,
+  "fn": "Přidržuje šlachy natahovačů u hřbetní strany zápěstí.",
+  "origin": "zevní okraj dolního konce kosti vřetenní",
+  "insertion": "kost trojhranná a kost hrášková",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": true
+ },
+ {
+  "id": "flexor-retinaculum-of-wrist",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Flexor retinaculum of wrist",
+  "cs": "poutko ohybačů zápěstí",
+  "csAlt": [
+   "příčný vaz zápěstní",
+   "vazivový pruh ohybačů zápěstí"
+  ],
+  "la": "Retinaculum flexorium carpi",
+  "laAlt": [
+   "Retinaculum musculorum flexorum manus",
+   "Ligamentum carpi transversum"
+  ],
+  "paired": true,
+  "fn": "Uzavírá zpředu karpální tunel, kterým procházejí šlachy ohybačů prstů a nervus medianus.",
+  "origin": "kost člunkovitá a kost mnohohranná větší",
+  "insertion": "kost hrášková a hák kosti hákovité (hamulus ossis hamati)",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": true
+ },
+ {
+  "id": "palmar-aponeurosis",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Palmar aponeurosis",
+  "cs": "dlaňová aponeuróza",
+  "csAlt": [
+   "dlaňová šlašitá blána",
+   "palmární aponeuróza"
+  ],
+  "la": "Aponeurosis palmaris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Tuhá vazivová ploténka pod kůží dlaně, chrání cévy, nervy a šlachy a zpevňuje úchop.",
+  "origin": "šlacha dlouhého svalu dlaňového a poutko ohybačů zápěstí",
+  "insertion": "čtyřmi pruhy k 2.–5. prstu",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "iliotibial-tract",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Iliotibial tract",
+  "cs": "iliotibiální trakt",
+  "csAlt": [
+   "kyčloholenní pruh",
+   "iliotibiální pás"
+  ],
+  "la": "Tractus iliotibialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zesílený zevní pruh stehenní povázky, zpevňuje koleno ze zevní strany a přenáší tah napínače stehenní povázky a velkého svalu hýžďového.",
+  "origin": "hřeben kosti kyčelní",
+  "insertion": "zevní hrbol kosti holenní",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "calcaneal-tendon",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Calcaneal tendon",
+  "cs": "Achillova šlacha",
+  "csAlt": [
+   "šlacha trojhlavého svalu lýtkového",
+   "patní šlacha"
+  ],
+  "la": "Tendo calcaneus",
+  "laAlt": [
+   "Tendo Achillis"
+  ],
+  "paired": true,
+  "fn": "Nejsilnější šlacha těla, přenáší tah trojhlavého svalu lýtkového na patu při chůzi, běhu a stoji na špičkách.",
+  "origin": "dvojhlavý a šikmý sval lýtkový",
+  "insertion": "hrbol kosti patní (tuber calcanei)",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "extensor-retinaculum-of-ankle",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Extensor retinaculum of ankle",
+  "cs": "poutko natahovačů nohy",
+  "csAlt": [
+   "horní a dolní poutko natahovačů"
+  ],
+  "la": "Retinacula musculorum extensorum pedis",
+  "laAlt": [
+   "Retinaculum musculorum extensorum pedis superius",
+   "Retinaculum musculorum extensorum pedis inferius"
+  ],
+  "paired": true,
+  "fn": "Přidržuje šlachy natahovačů u přední strany hlezna.",
+  "origin": "horní část od kosti lýtkové, dolní část od kosti patní",
+  "insertion": "horní část kost holenní, dolní část vnitřní kotník a vnitřní okraj nohy",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs",
+   "la"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "flexor-retinaculum-of-ankle",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Flexor retinaculum of ankle",
+  "cs": "poutko ohybačů nohy",
+  "csAlt": [
+   "vazivový pruh za vnitřním kotníkem"
+  ],
+  "la": "Retinaculum flexorium tali",
+  "laAlt": [
+   "Retinaculum musculorum flexorum pedis",
+   "Ligamentum laciniatum"
+  ],
+  "paired": true,
+  "fn": "Přidržuje šlachy dlouhých ohybačů, cévy a nerv za vnitřním kotníkem (tarzální tunel).",
+  "origin": "vnitřní kotník (malleolus medialis)",
+  "insertion": "kost patní",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "plantar-aponeurosis",
+  "system": "muscular",
+  "group": "vazivo",
+  "tissue": "tendon",
+  "en": "Plantar aponeurosis",
+  "cs": "chodidlová aponeuróza",
+  "csAlt": [
+   "plantární aponeuróza",
+   "plantární fascie"
+  ],
+  "la": "Aponeurosis plantaris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Silná vazivová ploténka v chodidle, podpírá podélnou klenbu nožní.",
+  "origin": "hrbol kosti patní (tuber calcanei)",
+  "insertion": "pěti pruhy k základním kloubům prstů nohy",
+  "innervation": "nemá – vazivová tkáň",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ }
+]

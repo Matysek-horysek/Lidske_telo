@@ -81,3 +81,88 @@ Kvíz používá 128 částí. Vyřazené jsou části malé, skryté nebo těž
 - Údaje jsou z volně dostupných zdrojů: UP Olomouc, LF UK v Plzni, 2. LF UK, WikiSkripta, Wikipedie, TA2. Tištěné učebnice (Čihák, Dylevský, Naňka) nebylo možné otevřít.
 - Texty zdrojů se četly přes nástroj, který stránku shrnuje. Před zkouškou je dobré sporné body porovnat s učebnicí.
 - U některých kostí (např. slzní, nosní, patrová) se popis opírá i o texty z anglické Wikipedie dodané se Z-Anatomy.
+
+## Svaly, cévy, nervy a orgány
+
+Tyto soustavy jsou **orientační**. Názvy vycházejí z Terminologia Anatomica 2 a z běžné české terminologie, popisy jsou sepsané
+ze všeobecných znalostí anatomie a **nebyly ověřené podle zdrojů**. Před zkouškou je porovnej s učebnicí.
+
+### Svalová soustava
+
+Částí: 200.
+
+| Část | Chybí | Nejisté |
+|---|---|---|
+| spánkotemenní sval | – | český název, začátek |
+| *Musculus procerus* | český název | – |
+| štítohlasivkový sval | – | český název |
+| prstencohlasivkové svaly | – | český název |
+| *Musculus arytenoideus* | český název | latinský název |
+| řemenový sval | – | český název |
+| rotátory páteře | – | český název |
+| zevní mezipříčné svaly bederní | – | český název, inervace |
+| zdvihače žeber | – | inervace |
+| hákový sval | – | český název |
+| oponující sval palce ruky | – | český název |
+| oponující sval malíčku ruky | – | český název |
+| vnitřní ucpávač | – | český název |
+| *Musculus gemellus superior* | český název | – |
+| *Musculus gemellus inferior* | český název | – |
+| zevní ucpávač | – | český název |
+| oponující sval malíčku nohy | – | český název, latinský název, začátek |
+| poutko natahovačů zápěstí | – | český název |
+| poutko ohybačů zápěstí | – | český název |
+| poutko natahovačů nohy | – | český název, latinský název |
+| poutko ohybačů nohy | – | český název |
+
+### Tepny
+
+Částí: 103.
+
+| Část | Chybí | Nejisté |
+|---|---|---|
+| mezikostní tepny předloktí | – | latinský název |
+| hřbetní tepny ruky | – | latinský název |
+| útrobní kmen | – | český název |
+| hřbetní tepny nártu a prstů | – | latinský název |
+
+### Žíly
+
+Částí: 77.
+
+| Část | Chybí | Nejisté |
+|---|---|---|
+| pololichá žíla | – | český název |
+| týlní žíla | – | kam ústí |
+| hřbetní žíly nohy | – | latinský název |
+
+### Nervová soustava a smysly
+
+Částí: 101.
+
+| Část | Chybí | Nejisté |
+|---|---|---|
+| cingulární závit | – | český název |
+| hřbetní nerv lopatky | – | český název |
+| nervy hlubokých hýžďových svalů | – | český název |
+
+### Vnitřní orgány
+
+Částí: 67.
+
+| Část | Chybí | Nejisté |
+|---|---|---|
+| průdušky pravé plíce | – | latinský název |
+| průdušky levé plíce | – | latinský název |
+| sestupný tračník | – | funkce |
+| esovitá klička | – | funkce |
+
+### Co v modelu chybí nebo je zjednodušené
+
+- **Ženské pohlavní orgány**: model je podle jednoho muže.
+- **Slepé střevo a konečník** nejsou samostatně: konečník je součástí modelu esovité kličky.
+- **Pohrudnice, pobřišnice, předstěry, tíhové váčky, šlachové pochvy a většina povázek** jsou vynechané, zakrývaly by ostatní části.
+- **Bloudivý nerv** končí v horní části hrudníku, **sympatický kmen** je hlavně v krku a hrudníku, **brániční nerv** a dolní hýžďový nerv chybí.
+- **Dvojcípá chlopeň** má v modelu jen jeden cíp.
+- **Ledvinná pánvička** není samostatně.
+- Drobné větve cév a nervů a hlavy svalů jsou sloučené pod společný název.

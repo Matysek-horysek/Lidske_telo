@@ -9,6 +9,9 @@ for k in [f[:-2] for f in z.files if f.endswith('/v')]:
     _, idx, inv = np.unique(q, axis=0, return_index=True, return_inverse=True)
     v = v[idx]; t = inv.reshape(-1)[t]
     t = t[(t[:, 0] != t[:, 1]) & (t[:, 1] != t[:, 2]) & (t[:, 0] != t[:, 2])]
+    e = np.linalg.norm(v[t] - v[t][:, [1, 2, 0]], axis=2).max(1)      # osamělé uletělé vrcholy (hroty přes půl těla)
+    bad = e > max(.04, 6 * np.percentile(e, 99))
+    if 0 < bad.sum() < 40: print('odstraněné hroty', k, bad.sum()); t = t[~bad]
     a, b, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]
     ctr = v.mean(0)
     if np.einsum('ij,ij->i', a - ctr, np.cross(b - ctr, c - ctr)).sum() < 0:

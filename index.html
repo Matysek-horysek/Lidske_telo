@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atlas lidského těla</title>
-<meta name="description" content="Interaktivní 3D atlas lidského těla v češtině: kosti s českými a latinskými názvy, vyhledávání, skrývání a izolování částí. Funguje v mobilu i na počítači.">
+<meta name="description" content="Interaktivní 3D atlas lidského těla v češtině: kosti, svaly, cévy, nervy a orgány s českými a latinskými názvy, vyhledávání a kvíz. Funguje v mobilu i na počítači.">
 <meta name="theme-color" content="#d3e6f1">
 <meta property="og:title" content="Atlas lidského těla">
 <meta property="og:description" content="Interaktivní 3D atlas s českými a latinskými názvy.">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="cs_CZ">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d5c50'/%3E%3Cpath d='M9.3 6.2a3.2 3.2 0 0 1 4.6 3.4l8.5 8.5a3.2 3.2 0 1 1 1.5 4.3 3.2 3.2 0 1 1-4.3-1.5l-8.5-8.5a3.2 3.2 0 1 1-1.5-4.3 3.2 3.2 0 0 1-.3-1.9z' fill='%23fff6df'/%3E%3C/svg%3E">
 <!-- Verzi celého webu mění skript tools/06_version.py, spusť ho před každým nasazením. -->
-<link rel="stylesheet" id="app-css" href="css/app.css?v=3">
+<link rel="stylesheet" id="app-css" href="css/app.css?v=5">
 <script>
   window.ATLAS_VERSION = document.getElementById('app-css').href.split('?v=')[1];
   // Kostra a její popisy se začnou stahovat hned, ještě než naběhne aplikace.
@@ -23,9 +23,9 @@
     document.head.appendChild(link);
   });
 </script>
-<script type="importmap">{"imports": {"./js/app.js": "./js/app.js?v=3", "./js/config.js": "./js/config.js?v=3", "./js/data.js": "./js/data.js?v=3", "./js/router.js": "./js/router.js?v=3", "./js/search.js": "./js/search.js?v=3", "./js/ui/card.js": "./js/ui/card.js?v=3", "./js/ui/dom.js": "./js/ui/dom.js?v=3", "./js/ui/searchbox.js": "./js/ui/searchbox.js?v=3", "./js/ui/sheet.js": "./js/ui/sheet.js?v=3", "./js/ui/systems.js": "./js/ui/systems.js?v=3", "./js/viewer/bake.js": "./js/viewer/bake.js?v=3", "./js/viewer/colors.js": "./js/viewer/colors.js?v=3", "./js/viewer/controls.js": "./js/viewer/controls.js?v=3", "./js/viewer/material.js": "./js/viewer/material.js?v=3", "./js/viewer/pick.js": "./js/viewer/pick.js?v=3", "./js/viewer/viewer.js": "./js/viewer/viewer.js?v=3", "./vendor/three/three.min.js": "./vendor/three/three.min.js?v=3"}}</script>
-<link rel="modulepreload" href="vendor/three/three.min.js?v=3">
-<link rel="modulepreload" href="js/viewer/viewer.js?v=3">
+<script type="importmap">{"imports": {"./js/app.js": "./js/app.js?v=5", "./js/config.js": "./js/config.js?v=5", "./js/data.js": "./js/data.js?v=5", "./js/quiz.js": "./js/quiz.js?v=5", "./js/router.js": "./js/router.js?v=5", "./js/search.js": "./js/search.js?v=5", "./js/ui/card.js": "./js/ui/card.js?v=5", "./js/ui/dom.js": "./js/ui/dom.js?v=5", "./js/ui/searchbox.js": "./js/ui/searchbox.js?v=5", "./js/ui/sheet.js": "./js/ui/sheet.js?v=5", "./js/ui/systems.js": "./js/ui/systems.js?v=5", "./js/viewer/bake.js": "./js/viewer/bake.js?v=5", "./js/viewer/colors.js": "./js/viewer/colors.js?v=5", "./js/viewer/controls.js": "./js/viewer/controls.js?v=5", "./js/viewer/material.js": "./js/viewer/material.js?v=5", "./js/viewer/pick.js": "./js/viewer/pick.js?v=5", "./js/viewer/viewer.js": "./js/viewer/viewer.js?v=5", "./vendor/three/three.min.js": "./vendor/three/three.min.js?v=5"}}</script>
+<link rel="modulepreload" href="vendor/three/three.min.js?v=5">
+<link rel="modulepreload" href="js/viewer/viewer.js?v=5">
 <style>html{background:#c3dcea}body{margin:0}body:not(.ready)>:not(#loading):not(#error):not(#stage){visibility:hidden}</style>
 </head>
 <body>
@@ -42,6 +42,7 @@
     <g id="i-hide"><path d="M4 4.5 20 20M9.8 6.1A9.6 9.6 0 0 1 12 5.8c4.8 0 8 4 9.2 6.2a14 14 0 0 1-2.7 3.4M6.2 8A14.5 14.5 0 0 0 2.8 12C4 14.2 7.2 18.2 12 18.2a9 9 0 0 0 3.7-.8M9.9 10a2.9 2.9 0 0 0 4.1 4.1"/></g>
     <g id="i-isolate"><path d="M4 8.5V4h4.5M15.5 4H20v4.5M20 15.5V20h-4.5M8.5 20H4v-4.5"/><circle cx="12" cy="12" r="3.4"/></g>
     <g id="i-focus"><circle cx="12" cy="12" r="6.5"/><path d="M12 2.5v5M12 16.5v5M2.5 12h5M16.5 12h5"/></g>
+    <g id="i-quiz"><path d="M8.2 8.6a3.9 3.9 0 1 1 5.6 3.5c-1.2.6-1.8 1.3-1.8 2.7"/><path d="M12 18.6v.1" stroke-width="2.6"/></g>
     <g id="i-link"><path d="M10 14a4 4 0 0 0 5.7 0l3.1-3.1a4 4 0 0 0-5.7-5.7L12 6.3M14 10a4 4 0 0 0-5.7 0l-3.1 3.1a4 4 0 0 0 5.7 5.7l1.1-1.1"/></g>
   </defs>
 </svg>
@@ -71,6 +72,7 @@
 <div id="state" aria-live="polite"></div>
 
 <nav class="tools" aria-label="Zobrazení modelu">
+  <button id="btn-quiz" type="button"><svg class="ico" aria-hidden="true"><use href="#i-quiz"/></svg><span>Kvíz</span></button>
   <button id="btn-systems" type="button"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg><span>Soustavy</span></button>
   <button id="btn-view" type="button" aria-expanded="false" aria-controls="views"><svg class="ico" aria-hidden="true"><use href="#i-turn"/></svg><span>Pohled</span></button>
   <div id="views" role="group" aria-label="Pohled">
@@ -86,8 +88,8 @@
 <button id="credit" type="button">Modely: BodyParts3D, Z-Anatomy</button>
 
 <div id="hint" role="note" hidden>
-  <p class="for-touch">Klepni na kost a uvidíš její název. Jedním prstem otáčíš, dvěma přibližuješ a posouváš.</p>
-  <p class="for-mouse">Klikni na kost a uvidíš její název. Tažením otáčíš, kolečkem přibližuješ, pravým tlačítkem posouváš.</p>
+  <p class="for-touch">Klepni na model a uvidíš název části. Jedním prstem otáčíš, dvěma přibližuješ a posouváš.</p>
+  <p class="for-mouse">Klikni na model a uvidíš název části. Tažením otáčíš, kolečkem přibližuješ, pravým tlačítkem posouváš.</p>
   <button id="hint-close" type="button">Rozumím</button>
 </div>
 
@@ -148,6 +150,7 @@
     <div><dt><kbd>I</kbd></dt><dd>izolovat ji nebo izolaci zrušit</dd></div>
     <div><dt><kbd>F</kbd></dt><dd>zaostřit na ni</dd></div>
     <div><dt><kbd>Z</kbd></dt><dd>vrátit naposledy skrytou</dd></div>
+    <div><dt><kbd>1</kbd>–<kbd>4</kbd>, <kbd>Enter</kbd></dt><dd>odpověď a další otázka v kvízu</dd></div>
     <div><dt><kbd>Esc</kbd></dt><dd>zavřít kartu nebo panel</dd></div>
   </dl>
   <button type="button" class="primary" data-close>Zavřít</button>
@@ -156,13 +159,17 @@
 <dialog id="about" aria-labelledby="about-title">
   <h2 id="about-title">O atlasu</h2>
   <p>Atlas je studijní pomůcka. Model ukazuje tělo jednoho muže, skutečná těla se liší.</p>
-  <p>Část údajů se ještě ověřuje. Jejich seznam je v souboru <a href="https://github.com/Matysek-horysek/Lidske_telo/blob/main/docs/K_OVERENI.md" target="_blank" rel="noopener">docs/K_OVERENI.md</a>.</p>
+  <p>Popisy kostry jsou zkontrolované podle zdrojů uvedených u každé kosti. Ostatní soustavy jsou sepsané ze všeobecných znalostí anatomie a slouží k orientaci, před zkouškou si je ověř v učebnici.</p>
+  <p>Chybějící a nejisté údaje jsou v souboru <a href="https://github.com/Matysek-horysek/Lidske_telo/blob/main/docs/K_OVERENI.md" target="_blank" rel="noopener">docs/K_OVERENI.md</a>.</p>
   <h3>3D modely</h3>
   <ul>
     <li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" target="_blank" rel="noopener">BodyParts3D, © The Database Center for Life Science, licencováno pod CC BY-SA 2.1 Japan</a></li>
     <li><a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noopener">Z-Anatomy – The libre 3D atlas of anatomy, CC BY-SA 4.0 (Gauthier Kervyn, Marcin Zielinski, Lluís Vinent a další)</a></li>
+    <li>Vnitřní ucho a sluchové kůstky: Anatomy of the Inner Ear, University of Dundee School of Medicine, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.cs" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> (jen nekomerční užití)</li>
+    <li>Cranial Nerves and Foramina, University of Dundee, CAHID, <a href="https://creativecommons.org/licenses/by/4.0/deed.cs" target="_blank" rel="noopener">CC BY 4.0</a></li>
+    <li>Brainder a White Matter, University of Washington</li>
   </ul>
-  <p>Modely byly pro tento web převedeny, zjednodušeny a zkomprimovány. Upravené modely jsou sdíleny pod licencí <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.cs" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+  <p>Modely byly pro tento web převedeny, zjednodušeny a zkomprimovány. Není-li u části uvedeno jinak, jsou upravené modely sdíleny pod licencí <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.cs" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
   <h3>Software a písma</h3>
   <ul>
     <li><a href="https://threejs.org" target="_blank" rel="noopener">three.js</a>, <a href="vendor/three/LICENSE.txt" target="_blank">licence MIT</a></li>
@@ -173,6 +180,6 @@
 </dialog>
 
 <noscript>Atlas potřebuje zapnutý JavaScript.</noscript>
-<script type="module" src="js/app.js?v=3"></script>
+<script type="module" src="js/app.js?v=5"></script>
 </body>
 </html>

@@ -4,5 +4,35 @@
     "bytes": 1654936,
     "triangles": 403937,
     "nodes": 298
+  },
+  "muscular": {
+    "file": "models/muscular.glb",
+    "bytes": 1414084,
+    "triangles": 430468,
+    "nodes": 397
+  },
+  "arterial": {
+    "file": "models/arterial.glb",
+    "bytes": 682068,
+    "triangles": 165095,
+    "nodes": 175
+  },
+  "venous": {
+    "file": "models/venous.glb",
+    "bytes": 498840,
+    "triangles": 109059,
+    "nodes": 133
+  },
+  "nervous": {
+    "file": "models/nervous.glb",
+    "bytes": 726220,
+    "triangles": 209319,
+    "nodes": 192
+  },
+  "organs": {
+    "file": "models/organs.glb",
+    "bytes": 730140,
+    "triangles": 126703,
+    "nodes": 84
   }
 }

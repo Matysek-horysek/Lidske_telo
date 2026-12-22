@@ -2,14 +2,14 @@ import {
   DataTexture, Mesh, BufferGeometry, GLTFLoader, MeshoptDecoder, NearestFilter, NoColorSpace, PerspectiveCamera,
   RGBAFormat, Scene, UnsignedByteType, Vector3, WebGLRenderer,
 } from '../../vendor/three/three.min.js';
-import { DEFAULT_TISSUE, DRAW_ORDER, PICK_MIN_OPACITY, SELECT_COLOR, TISSUE_COLORS } from '../config.js';
+import { DEFAULT_TISSUE, DRAW_ORDER, FADE_OPACITY, PICK_MIN_OPACITY, SELECT_COLOR, THIN_SYSTEMS, TISSUE_COLORS } from '../config.js';
 import { bake } from './bake.js';
 import { pick } from './pick.js';
 import { Controls } from './controls.js';
 import { createGhostMaterial, createMaterials } from './material.js';
 import { distinctColor, tissueColor, toBytes } from './colors.js';
 
-const MARKED = 200;
+const MARKED = 200, FADED = 100;
 const VIEWS = { front: 0, left: Math.PI / 2, back: Math.PI, right: -Math.PI / 2 };
 
 /**
@@ -32,6 +32,7 @@ export class Viewer extends EventTarget {
     this.partsByKey = new Map();
     this.hidden = new Set();
     this.isolated = null;
+    this.xray = null;
     this.selected = [];
     this.marks = new Map();
     this.ghosts = [];
@@ -103,9 +104,9 @@ export class Viewer extends EventTarget {
   /**
    * Zapeče model soustavy do scény.
    * @param buffer obsah GLB
-   * @param tissueOf funkce (id) => tkáň
+   * @param styleOf funkce (id) => { tissue, color }; `color` má přednost před barvou tkáně
    */
-  async addSystem(id, buffer, tissueOf = () => null) {
+  async addSystem(id, buffer, styleOf = () => null) {
     if (this.systems.has(id)) return;
     const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
     const gltf = await loader.parseAsync(buffer, '');
@@ -118,7 +119,7 @@ export class Viewer extends EventTarget {
     const texture = new DataTexture(texels, 256, rows, RGBAFormat, UnsignedByteType);
     texture.colorSpace = NoColorSpace;
     texture.minFilter = texture.magFilter = NearestFilter;
-    const materials = createMaterials(texture, this.up);
+    const materials = createMaterials(texture, this.up, FADE_OPACITY);
     const make = (material) => {
       const m = new Mesh(baked.geometry, material);
       m.position.fromArray(baked.origin);
@@ -129,12 +130,15 @@ export class Viewer extends EventTarget {
     };
     const order = new Map();
     for (const p of baked.parts) if (!order.has(p.id)) order.set(p.id, order.size);
-    const sys = { id, baked, texels, texture, materials, visible: true, opacity: 1, tissueOf, order, mesh: make(materials.solid), depth: make(materials.depth) };
+    const sys = { id, baked, texels, texture, materials, visible: true, opacity: 1, styleOf, order, mesh: make(materials.solid), depth: make(materials.depth), fade: make(materials.fade), fadeDepth: make(materials.fadeDepth) };
+    // Hloubka okolí všech soustav předem, takže z něj zůstane jen jediná vnější vrstva.
+    sys.fadeDepth.renderOrder = 50;
+    sys.fade.renderOrder = 51;
     this.systems.set(id, sys);
     for (const p of baked.parts) { p.system = id; this.partsByKey.set(p.key, p); }
     this.applyLayer(sys);
     this.paint(sys);
-    if (this.home) this.resetCamera(0);
+    if (this.home && this.systems.size === 1) this.resetCamera(0);
     this.emit('change');
   }
 
@@ -160,11 +164,12 @@ export class Viewer extends EventTarget {
 
   applyLayer(s) {
     const clear = s.opacity < 0.995;
-    s.materials.uniforms.uOpacity.value = s.opacity;
+    s.materials.opacity.value = s.opacity;
     if (s.materials.solid.transparent !== clear) { s.materials.solid.transparent = clear; s.materials.solid.needsUpdate = true; }
     s.materials.depth.transparent = clear;
     s.mesh.visible = s.visible;
     s.depth.visible = s.visible && clear;
+    s.fade.visible = s.fadeDepth.visible = s.visible && !!s.faded;
     const order = (DRAW_ORDER[s.id] || 9) * 2;
     s.depth.renderOrder = clear ? order : 0;
     s.mesh.renderOrder = clear ? order + 1 : 0;
@@ -193,9 +198,12 @@ export class Viewer extends EventTarget {
   }
 
   /** Nechá zobrazené jen dané části; `null` izolaci zruší. */
-  isolate(keys) { this.isolated = keys ? new Set(keys) : null; this.refresh(); }
+  isolate(keys) { this.isolated = keys ? new Set(keys) : null; this.xray = null; this.refresh(); }
 
-  restoreAll() { this.hidden.clear(); this.isolated = null; this.refresh(); }
+  /** Dané části nechá plné a všechno kolem zprůhlední; `null` to zruší. */
+  setXray(keys) { if (!keys && !this.xray) return; this.xray = keys ? new Set(keys) : null; this.refresh(); }
+
+  restoreAll() { this.hidden.clear(); this.isolated = null; this.xray = null; this.refresh(); }
 
   /** Vybrané části: barva výběru a obrys přes to, co je zakrývá. */
   select(keys) { this.selected = keys.filter((k) => this.has(k)); this.refresh(); }
@@ -221,24 +229,34 @@ export class Viewer extends EventTarget {
   /** Přepíše stavovou texturu: RGB = barva, A = 0 skryto / 200 zvýrazněno / 255 běžně. */
   paint(s) {
     const selected = new Set(this.selected), alone = this.alone;
+    s.natural ||= [];
     for (const p of s.baked.parts) {
       let mark = 255, rgb;
       if (this.marks.has(p.key)) { rgb = toBytes(this.marks.get(p.key)); mark = MARKED; }
       else if (selected.has(p.key) && !alone) { rgb = toBytes(SELECT_COLOR); mark = MARKED; }
       else if (this.colorMode === 'distinct') rgb = distinctColor(s.order.get(p.id));
-      else rgb = tissueColor(TISSUE_COLORS[s.tissueOf(p.id)] || TISSUE_COLORS[DEFAULT_TISSUE[s.id]] || '#cccccc', p.id);
+      else rgb = s.natural[p.index] ||= this.naturalColor(s, p.id);
       if (alone && selected.has(p.key)) mark = MARKED;   // plně krytá i v průhledné soustavě
+      if (this.xray && !this.xray.has(p.key) && !this.marks.has(p.key)) mark = FADED;
       s.texels.set([rgb[0], rgb[1], rgb[2], this.partShown(p) ? mark : 0], p.index * 4);
     }
     s.texture.needsUpdate = true;
+    s.faded = !!this.xray;
+    s.fade.visible = s.fadeDepth.visible = s.visible && s.faded;
     this.invalidate();
+  }
+
+  naturalColor(s, id) {
+    const { tissue, color } = s.styleOf(id) || {};
+    const kind = TISSUE_COLORS[tissue] ? tissue : DEFAULT_TISSUE[s.id];
+    return color ? toBytes(color) : tissueColor(TISSUE_COLORS[kind] || '#cccccc', id, kind);
   }
 
   updateGhosts() {
     for (const g of this.ghosts) { this.scene.remove(g); g.material.dispose(); }
     this.ghosts = [];
     for (const key of new Set([...(this.alone ? [] : this.selected), ...this.marks.keys()])) {
-      if (!this.isVisible(key)) continue;
+      if (!this.isVisible(key) || this.xray?.has(key)) continue;
       const p = this.part(key), s = this.systems.get(p.system);
       const g = new BufferGeometry();
       for (const n of ['position', 'normal', 'partIndex']) g.setAttribute(n, s.baked.geometry.getAttribute(n));
@@ -263,26 +281,42 @@ export class Viewer extends EventTarget {
     return [o.toArray(), d.toArray()];
   }
 
-  pickable() {
+  /** @param only volitelný filtr částí */
+  pickable(only) {
     return [...this.systems.values()].filter((s) => s.visible && s.opacity >= PICK_MIN_OPACITY)
-      .map((s) => ({ baked: s.baked, isVisible: (p) => this.partShown(p) }));
+      .map((s) => ({ baked: s.baked, isVisible: (p) => this.partShown(p) && (!only || only(p)) }));
   }
 
-  /** Část pod bodem plátna. U dotyku zkusí i okolí, aby šly trefit tenké části. */
+  /**
+   * Část pod bodem plátna. U dotyku zkusí i okolí, aby šly trefit tenké části;
+   * cévy a nervy mají v těsném okolí prstu přednost před kostí nebo svalem za nimi.
+   */
   pickAt(x, y, touch = false) {
     this.controls.apply();
-    const list = this.pickable();
-    const cast = (px, py) => { const [o, d] = this.ray(px, py); return pick(list, o, d, this.camera.near); };
-    let hit = cast(x, y);
-    if (hit) return hit;
-    for (const r of touch ? [7, 13] : [4]) {
-      for (let i = 0; i < 8; i++) {
-        const a = (i * Math.PI) / 4, h = cast(x + Math.cos(a) * r, y + Math.sin(a) * r);
-        if (h && (!hit || h.distance < hit.distance)) hit = h;
-      }
-      if (hit) return hit;
+    // Zprůhledněné okolí jde vybrat, jen když pod prstem není nic plného.
+    if (this.xray) { const hit = this.search(this.pickable((p) => this.xray.has(p.key)), x, y, touch); if (hit) return hit; }
+    const list = this.pickable(), hit = this.search(list, x, y, touch);
+    if (!touch || !hit || THIN_SYSTEMS.has(hit.part.system)) return hit;
+    const thin = list.filter((s) => THIN_SYSTEMS.has(s.baked.parts[0]?.system));
+    const near = thin.length ? this.ring(thin, x, y, 6) : null;
+    return near && near.distance < hit.distance + 0.002 ? near : hit;
+  }
+
+  cast(list, x, y) { const [o, d] = this.ray(x, y); return pick(list, o, d, this.camera.near); }
+
+  ring(list, x, y, r) {
+    let best = null;
+    for (let i = 0; i < 8; i++) {
+      const a = (i * Math.PI) / 4, h = this.cast(list, x + Math.cos(a) * r, y + Math.sin(a) * r);
+      if (h && (!best || h.distance < best.distance)) best = h;
     }
-    return null;
+    return best;
+  }
+
+  search(list, x, y, touch) {
+    let hit = this.cast(list, x, y);
+    for (const r of touch ? [7, 13] : [4]) hit ||= this.ring(list, x, y, r);
+    return hit;
   }
 
   tap({ x, y, touch }, double) {
@@ -329,9 +363,10 @@ export class Viewer extends EventTarget {
     return Math.max((tall * h) / (k * freeH), (wide * h) / (k * freeW)) * margin + deep / 2;
   }
 
+  /** Celé tělo podle kostry, ať se záběr nemění s tím, co je zrovna zapnuté. */
   bodyBox() {
-    const all = [...this.systems.values()].filter((s) => s.visible).flatMap((s) => s.baked.parts);
-    return all.length ? this.boxOf(all) : { center: new Vector3(0, 0.85, 0), size: [0.6, 1.75, 0.3] };
+    const base = this.systems.get('skeletal') || [...this.systems.values()][0];
+    return base ? (base.box ||= this.boxOf(base.baked.parts)) : { center: new Vector3(0, 0.85, 0), size: [0.6, 1.75, 0.3] };
   }
 
   /** Celé tělo zepředu. */
@@ -350,19 +385,22 @@ export class Viewer extends EventTarget {
   /**
    * Přiblíží kameru na části.
    * @param opts.orient natočí model tak, aby na část bylo vidět; zcela zakrytou ukáže z větší dálky
+   * @param opts.reveal když je část i tak většinou zakrytá, zprůhlední okolí
+   * @param opts.margin kolik místa nechat kolem (1 = těsně)
    */
-  focus(keys, { orient = false, ms = 650 } = {}) {
+  focus(keys, { orient = false, reveal = false, margin = 1.75, theta: wanted, ms = 650 } = {}) {
     const parts = keys.map((k) => this.part(k)).filter(Boolean);
     if (!parts.length) return;
     const c = this.controls, box = this.boxOf(parts);
-    let theta = c.goal.theta, phi = c.goal.phi;
+    let theta = wanted ?? c.goal.theta, phi = wanted === undefined ? c.goal.phi : Math.PI / 2;
     let buried = false;
     if (orient) {
       const best = this.bestAngle(parts, theta, phi);
       theta = best.theta; phi = best.phi; buried = best.seen === 0;
+      if (reveal && !this.isolated) this.setXray(best.seen < 0.45 ? keys : null);
     }
     const alone = this.isolated && keys.every((k) => this.isolated.has(k)) && this.isolated.size === keys.length;
-    const dist = Math.max(this.fit(box, theta, phi, alone ? 1.3 : 1.75), alone ? 0.03 : buried ? 0.42 : 0.2);
+    const dist = Math.max(this.fit(box, theta, phi, alone ? 1.3 : margin), alone ? 0.03 : buried ? 0.42 : 0.2);
     c.animateTo({ target: box.center, theta, phi, dist }, ms, true);
     this.home = false;
   }
@@ -391,7 +429,7 @@ export class Viewer extends EventTarget {
       // Přednost má současný úhel, pak hlavní směry; šikmé jen když je to výrazně lepší.
       // Úplně zakrytá část: směr, ze kterého je nejblíž povrchu.
       const score = (seen ? seen / samples.length : -1 - (5 * depth) / samples.length) + (n === 0 ? 0.2 : n === 1 ? 0.12 : n % 2 && n < 9 ? 0.06 : 0);
-      if (score > best.score + 1e-6) best = { theta: t, phi: f, score, seen };
+      if (score > best.score + 1e-6) best = { theta: t, phi: f, score, seen: seen / samples.length };
     });
     return best;
   }

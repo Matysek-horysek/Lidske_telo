@@ -70,6 +70,7 @@ Pole objektů:
 | `csAlt` | string[] | česká synonyma (hledají se) |
 | `la` | string \| null | latinský název podle TA2 |
 | `laAlt` | string[] | latinská synonyma, starší tvary běžné v českých učebnicích |
+| `color` | string | nepovinné: vlastní barva části `#rrggbb` (hlavně orgány a části mozku) |
 | `paired` | bool | je vlevo i vpravo |
 | `fn` | string \| null | stručná funkce, 1–2 věty |
 | `origin`, `insertion`, `innervation` | string \| null | jen svaly |
@@ -81,7 +82,9 @@ Pole objektů:
 
 Pravidla:
 
-- **Nic se nevymýšlí.** Neověřený údaj = `null`, a zapíše se do `docs/K_OVERENI.md`.
+- Atlas je orientační pomůcka. Kostra je ověřená podle zdrojů; ostatní soustavy jsou sepsané ze všeobecných
+  znalostí anatomie, mají `sources: []` nebo `["ta2"]` a aplikace na to upozorňuje.
+- **Nic se nevymýšlí.** Co autor neví = `null`; co ví nejistě, zapíše a pole uvede v `unsure`.
 - Klíče nepatřící k soustavě se vynechávají. `null` znamená „údaj má existovat, ale chybí“;
   aplikace u něj ukáže „údaj zatím není ověřený“.
 - Český název začíná malým písmenem v základním tvaru („kost stehenní“); první písmeno zvětší aplikace.

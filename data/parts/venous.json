@@ -1,0 +1,1785 @@
+[
+ {
+  "id": "superior-vena-cava",
+  "system": "venous",
+  "group": "srdce-plice",
+  "tissue": "vein",
+  "en": "Superior vena cava",
+  "cs": "horní dutá žíla",
+  "csAlt": [],
+  "la": "Vena cava superior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Přivádí do srdce odkysličenou krev z horní poloviny těla. V její dolní části má ležet konec centrálního žilního katétru.",
+  "drains": "Z hlavy, krku, horních končetin a hrudní stěny; vzniká spojením pravé a levé hlavopažní žíly.",
+  "to": "Do pravé srdeční síně.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "inferior-vena-cava",
+  "system": "venous",
+  "group": "srdce-plice",
+  "tissue": "vein",
+  "en": "Inferior vena cava",
+  "cs": "dolní dutá žíla",
+  "csAlt": [],
+  "la": "Vena cava inferior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Nejširší žíla těla, stoupá podél páteře vpravo od aorty. Ke konci těhotenství ji může děloha vleže na zádech stlačit, proto se rodičky ukládají na levý bok.",
+  "drains": "Z dolních končetin, pánve, břišní stěny, ledvin a jater; vzniká spojením společných kyčelních žil.",
+  "to": "Do pravé srdeční síně.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "coronary-sinus",
+  "system": "venous",
+  "group": "srdce-plice",
+  "tissue": "vein",
+  "en": "Coronary sinus",
+  "cs": "věnčitý splav",
+  "csAlt": [
+   "koronární sinus",
+   "srdeční splav"
+  ],
+  "la": "Sinus coronarius",
+  "laAlt": [
+   "sinus coronarius cordis"
+  ],
+  "paired": false,
+  "fn": "Krátká široká žíla na zadní straně srdce, hlavní sběrač krve ze srdeční svaloviny.",
+  "drains": "Ze srdečních žil.",
+  "to": "Do pravé srdeční síně.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "cardiac-veins",
+  "system": "venous",
+  "group": "srdce-plice",
+  "tissue": "vein",
+  "en": "Cardiac veins",
+  "cs": "srdeční žíly",
+  "csAlt": [
+   "žíly srdce"
+  ],
+  "la": "Venae cardiacae",
+  "laAlt": [
+   "venae cordis",
+   "vena cordis magna",
+   "vena cordis media"
+  ],
+  "paired": false,
+  "fn": "Odvádějí odkysličenou krev ze srdeční svaloviny. V modelu je velká a střední srdeční žíla a žíla zadní (spodní) stěny levé komory.",
+  "drains": "Ze stěny srdečních komor a síní.",
+  "to": "Do věnčitého splavu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pulmonary-veins",
+  "system": "venous",
+  "group": "srdce-plice",
+  "tissue": "vein",
+  "en": "Pulmonary veins",
+  "cs": "plicní žíly",
+  "csAlt": [],
+  "la": "Venae pulmonales",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Jsou to žíly, ale vedou okysličenou krev z plic do srdce. Z každé plíce obvykle ústí dvě.",
+  "drains": "Z pravé a levé plíce (okysličenou krev).",
+  "to": "Do levé srdeční síně.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "brachiocephalic-vein",
+  "system": "venous",
+  "group": "hrudnik",
+  "tissue": "vein",
+  "en": "Brachiocephalic vein",
+  "cs": "hlavopažní žíla",
+  "csAlt": [
+   "žíla hlavopažní",
+   "brachiocefalická žíla",
+   "bezejmenná žíla"
+  ],
+  "la": "Vena brachiocephalica",
+  "laAlt": [
+   "vena anonyma"
+  ],
+  "paired": true,
+  "fn": "Vzniká za kloubem mezi klíční a hrudní kostí. Levá je delší a do místa jejího vzniku ústí hrudní mízovod.",
+  "drains": "Z hlavy, krku a horní končetiny; vzniká spojením vnitřní hrdelní a podklíčkové žíly.",
+  "to": "Pravá a levá se spojují v horní dutou žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "azygos-vein",
+  "system": "venous",
+  "group": "hrudnik",
+  "tissue": "vein",
+  "en": "Azygos vein",
+  "cs": "lichá žíla",
+  "csAlt": [
+   "žíla lichá"
+  ],
+  "la": "Vena azyga",
+  "laAlt": [
+   "vena azygos"
+  ],
+  "paired": false,
+  "fn": "Stoupá po pravé straně hrudní páteře. Propojuje oblast dolní a horní duté žíly, a tvoří tak náhradní cestu při uzávěru jedné z nich.",
+  "drains": "Ze stěny hrudníku, z jícnu, průdušek a zadní břišní stěny.",
+  "to": "Do horní duté žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "hemi-azygos-vein",
+  "system": "venous",
+  "group": "hrudnik",
+  "tissue": "vein",
+  "en": "Hemi-azygos vein",
+  "cs": "pololichá žíla",
+  "csAlt": [
+   "žíla pololichá",
+   "přídatná pololichá žíla"
+  ],
+  "la": "Vena hemiazyga",
+  "laAlt": [
+   "vena hemiazygos",
+   "vena hemiazyga accessoria"
+  ],
+  "paired": false,
+  "fn": "Obdoba liché žíly vlevo od páteře. V modelu je i s přídatnou pololichou žílou, která sbírá krev z vyšších mezižebří.",
+  "drains": "Z levé poloviny hrudní stěny a z jícnu.",
+  "to": "Do liché žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "superior-intercostal-vein",
+  "system": "venous",
+  "group": "hrudnik",
+  "tissue": "vein",
+  "en": "Superior intercostal vein",
+  "cs": "horní mezižeberní žíla",
+  "csAlt": [],
+  "la": "Vena intercostalis superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Sbírá krev z horních mezižebří, pravá a levá ústí každá jinam.",
+  "drains": "Přibližně ze 2.–4. mezižebří.",
+  "to": "Pravá do liché žíly, levá do levé hlavopažní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "internal-thoracic-veins",
+  "system": "venous",
+  "group": "hrudnik",
+  "tissue": "vein",
+  "en": "Internal thoracic veins",
+  "cs": "vnitřní hrudní žíly",
+  "csAlt": [],
+  "la": "Venae thoracicae internae",
+  "laAlt": [
+   "venae mammariae internae",
+   "venae epigastricae superiores",
+   "venae musculophrenicae"
+  ],
+  "paired": true,
+  "fn": "Doprovázejí vnitřní hrudní tepnu za žeberními chrupavkami. V modelu jsou i s horními nadbřiškovými žilami a žilami podél okraje bránice.",
+  "drains": "Z přední hrudní stěny, bránice a horní části břišní stěny.",
+  "to": "Do hlavopažní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "ascending-lumbar-and-subcostal-veins",
+  "system": "venous",
+  "group": "hrudnik",
+  "tissue": "vein",
+  "en": "Ascending lumbar and subcostal veins",
+  "cs": "vzestupné bederní a podžeberní žíly",
+  "csAlt": [
+   "vzestupná bederní žíla",
+   "podžeberní žíla"
+  ],
+  "la": "Venae lumbales ascendentes et venae subcostales",
+  "laAlt": [
+   "vena lumbalis ascendens",
+   "vena subcostalis"
+  ],
+  "paired": true,
+  "fn": "Vzestupná bederní žíla svisle propojuje bederní žíly, podžeberní žíla běží pod 12. žebrem. Jejich spojením začíná lichá a pololichá žíla.",
+  "drains": "Ze zadní břišní stěny, bederní krajiny a oblasti pod 12. žebrem.",
+  "to": "Vpravo do liché žíly, vlevo do pololiché žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "internal-jugular-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Internal jugular vein",
+  "cs": "vnitřní hrdelní žíla",
+  "csAlt": [
+   "vnitřní jugulární žíla"
+  ],
+  "la": "Vena jugularis interna",
+  "laAlt": [
+   "vena iugularis interna"
+  ],
+  "paired": true,
+  "fn": "Hlavní žíla hlavy a krku, běží vedle společné krkavice pod kývačem. Často se používá k zavedení centrálního žilního katétru, obvykle vpravo a pod kontrolou ultrazvukem.",
+  "drains": "Z mozku, obličeje, jazyka a krku; navazuje na esovitý splav.",
+  "to": "Spojuje se s podklíčkovou žilou v hlavopažní žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "external-jugular-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "External jugular vein",
+  "cs": "zevní hrdelní žíla",
+  "csAlt": [
+   "zevní jugulární žíla"
+  ],
+  "la": "Vena jugularis externa",
+  "laAlt": [
+   "vena iugularis externa"
+  ],
+  "paired": true,
+  "fn": "Povrchová žíla, která na krku kříží kývač a bývá viditelná pod kůží. Její zvýšená náplň vsedě upozorňuje na srdeční selhání nebo jinou překážku návratu krve k srdci.",
+  "drains": "Z povrchu hlavy, tváře a krku.",
+  "to": "Do podklíčkové žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "anterior-jugular-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Anterior jugular vein",
+  "cs": "přední hrdelní žíla",
+  "csAlt": [
+   "přední jugulární žíla"
+  ],
+  "la": "Vena jugularis anterior",
+  "laAlt": [
+   "vena iugularis anterior"
+  ],
+  "paired": true,
+  "fn": "Sestupuje pod kůží blízko střední čáry krku. Může krvácet při tracheostomii.",
+  "drains": "Z přední strany krku a okolí jazylky.",
+  "to": "Obvykle do zevní hrdelní žíly, někdy do podklíčkové žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "facial-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Facial vein",
+  "cs": "obličejová žíla",
+  "csAlt": [
+   "žíla obličejová",
+   "lícní žíla"
+  ],
+  "la": "Vena facialis",
+  "laAlt": [
+   "vena facialis communis"
+  ],
+  "paired": true,
+  "fn": "U vnitřního koutku oka se spojuje s očními žilami a jejich prostřednictvím s kavernózním splavem. Hnisavá ložiska nosu a horního rtu se proto nevymačkávají, infekce by se mohla šířit do lebky.",
+  "drains": "Z čela, nosu, rtů, tváře a brady.",
+  "to": "Do vnitřní hrdelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "retromandibular-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Retromandibular vein",
+  "cs": "začelistní žíla",
+  "csAlt": [
+   "žíla začelistní",
+   "retromandibulární žíla"
+  ],
+  "la": "Vena retromandibularis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Prochází příušní žlázou za dolní čelistí. V modelu je i s povrchovými spánkovými a čelistními žilami, ze kterých vzniká.",
+  "drains": "Ze spánku, žvýkacích svalů a hlubokých částí obličeje.",
+  "to": "Přední větev do obličejové žíly, zadní větev do zevní hrdelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "posterior-auricular-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Posterior auricular vein",
+  "cs": "zadní ušní žíla",
+  "csAlt": [],
+  "la": "Vena auricularis posterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Sestupuje za ušním boltcem.",
+  "drains": "Z kůže za uchem a z ušního boltce.",
+  "to": "Do zevní hrdelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "occipital-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Occipital vein",
+  "cs": "týlní žíla",
+  "csAlt": [
+   "žíla týlní",
+   "okcipitální žíla"
+  ],
+  "la": "Vena occipitalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Sbírá krev z týlu, její ústí je u různých lidí odlišné.",
+  "drains": "Z kůže a svalů týlu.",
+  "to": "Do hlubokých žil šíje, někdy do vnitřní nebo zevní hrdelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "to"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "lingual-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Lingual vein",
+  "cs": "jazyková žíla",
+  "csAlt": [
+   "žíla jazyková"
+  ],
+  "la": "Vena lingualis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vede krev z jazyka; žíly na jeho spodní straně prosvítají sliznicí. Díky bohatému prokrvení se léky podané pod jazyk rychle vstřebávají.",
+  "drains": "Z jazyka a spodiny ústní.",
+  "to": "Do vnitřní hrdelní žíly, někdy společně s obličejovou žilou.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-thyroid-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Superior thyroid vein",
+  "cs": "horní štítná žíla",
+  "csAlt": [
+   "horní žíla štítné žlázy"
+  ],
+  "la": "Vena thyreoidea superior",
+  "laAlt": [
+   "vena thyroidea superior"
+  ],
+  "paired": true,
+  "fn": "Doprovází horní štítnou tepnu.",
+  "drains": "Z horní části štítné žlázy a z hrtanu.",
+  "to": "Do vnitřní hrdelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "vertebral-vein",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Vertebral vein",
+  "cs": "páteřní žíla",
+  "csAlt": [
+   "žíla páteřní",
+   "obratlová žíla",
+   "vertebrální žíla"
+  ],
+  "la": "Vena vertebralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Sestupuje otvory v příčných výběžcích krčních obratlů spolu s páteřní tepnou. Na rozdíl od tepny neslouží mozku, ale hlavně svalům a páteři.",
+  "drains": "Z hlubokých svalů šíje a z okolí krční páteře.",
+  "to": "Do hlavopažní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "ophthalmic-veins",
+  "system": "venous",
+  "group": "hlava-krk",
+  "tissue": "vein",
+  "en": "Ophthalmic veins",
+  "cs": "oční žíly",
+  "csAlt": [
+   "oftalmické žíly"
+  ],
+  "la": "Venae ophthalmicae",
+  "laAlt": [
+   "vena ophthalmica superior",
+   "vena ophthalmica inferior"
+  ],
+  "paired": true,
+  "fn": "Horní a dolní oční žíla spojují žíly obličeje se splavy uvnitř lebky. Touto cestou se může šířit infekce z obličeje.",
+  "drains": "Z oka, očnice a okolí vnitřního koutku oka.",
+  "to": "Do kavernózního splavu, dolní také do žilní pleteně pod lebeční spodinou.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-sagittal-sinus",
+  "system": "venous",
+  "group": "mozek",
+  "tissue": "vein",
+  "en": "Superior sagittal sinus",
+  "cs": "horní šípový splav",
+  "csAlt": [
+   "horní sagitální splav"
+  ],
+  "la": "Sinus sagittalis superior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Běží ve střední čáře pod lebeční klenbou v tvrdé pleně. Vstřebává se do něj mozkomíšní mok.",
+  "drains": "Z povrchu mozkových hemisfér.",
+  "to": "Do soutoku splavů, odtud do příčných splavů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "inferior-sagittal-sinus",
+  "system": "venous",
+  "group": "mozek",
+  "tissue": "vein",
+  "en": "Inferior sagittal sinus",
+  "cs": "dolní šípový splav",
+  "csAlt": [
+   "dolní sagitální splav"
+  ],
+  "la": "Sinus sagittalis inferior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Probíhá v dolním okraji srpu, tedy pruhu tvrdé pleny mezi hemisférami.",
+  "drains": "Z vnitřních ploch mozkových hemisfér a ze srpu.",
+  "to": "Do přímého splavu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "straight-sinus",
+  "system": "venous",
+  "group": "mozek",
+  "tissue": "vein",
+  "en": "Straight sinus",
+  "cs": "přímý splav",
+  "csAlt": [],
+  "la": "Sinus rectus",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Leží v místě, kde se srp mozkový spojuje s plenou rozepjatou nad mozečkem.",
+  "drains": "Z hlubokých částí mozku, z dolního šípového splavu a z mozečku.",
+  "to": "Do soutoku splavů, odtud do příčných splavů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "occipital-sinus",
+  "system": "venous",
+  "group": "mozek",
+  "tissue": "vein",
+  "en": "Occipital sinus",
+  "cs": "týlní splav",
+  "csAlt": [
+   "okcipitální splav"
+  ],
+  "la": "Sinus occipitalis",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Nejmenší ze splavů tvrdé pleny, běží v okraji srpu mozečkového.",
+  "drains": "Z okolí velkého týlního otvoru a z tvrdé pleny zadní jámy lební.",
+  "to": "Do soutoku splavů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "transverse-sinus",
+  "system": "venous",
+  "group": "mozek",
+  "tissue": "vein",
+  "en": "Transverse sinus",
+  "cs": "příčný splav",
+  "csAlt": [],
+  "la": "Sinus transversus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vede po vnitřní ploše týlní kosti do strany. Pravý bývá širší než levý.",
+  "drains": "Ze soutoku splavů, z části mozkových hemisfér a mozečku.",
+  "to": "Do esovitého splavu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sigmoid-sinus",
+  "system": "venous",
+  "group": "mozek",
+  "tissue": "vein",
+  "en": "Sigmoid sinus",
+  "cs": "esovitý splav",
+  "csAlt": [
+   "sigmoidní splav"
+  ],
+  "la": "Sinus sigmoideus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Esovitě prohnutý úsek za spánkovou kostí. Leží blízko dutinek bradavkového výběžku, takže se do něj může rozšířit zánět středního ucha.",
+  "drains": "Z příčného splavu.",
+  "to": "Hrdelním otvorem do vnitřní hrdelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "cavernous-sinus",
+  "system": "venous",
+  "group": "mozek",
+  "tissue": "vein",
+  "en": "Cavernous sinus",
+  "cs": "kavernózní splav",
+  "csAlt": [
+   "kavernózní sinus"
+  ],
+  "la": "Sinus cavernosus",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Leží po stranách tureckého sedla a prochází jím vnitřní krkavice a nervy pro okohybné svaly. V modelu je i se spojkami obou stran a žilní pletení na lebeční spodině.",
+  "drains": "Z očních žil a z části spodní plochy mozku.",
+  "to": "Do skalních splavů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "petrosal-sinuses",
+  "system": "venous",
+  "group": "mozek",
+  "tissue": "vein",
+  "en": "Petrosal sinuses",
+  "cs": "skalní splavy",
+  "csAlt": [
+   "petrózní splavy",
+   "horní a dolní skalní splav"
+  ],
+  "la": "Sinus petrosi",
+  "laAlt": [
+   "sinus petrosus superior",
+   "sinus petrosus inferior"
+  ],
+  "paired": true,
+  "fn": "Horní a dolní splav běží po okrajích skalní části spánkové kosti.",
+  "drains": "Z kavernózního splavu, horní také z části mozečku a mozku.",
+  "to": "Horní do přechodu příčného splavu v esovitý, dolní do vnitřní hrdelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "subclavian-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Subclavian vein",
+  "cs": "podklíčková žíla",
+  "csAlt": [
+   "žíla podklíčková"
+  ],
+  "la": "Vena subclavia",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží za klíční kostí před podklíčkovou tepnou. Zavádí se do ní centrální žilní katétr; protože je blízko pohrudnice, hrozí při punkci pneumotorax.",
+  "drains": "Z horní končetiny; navazuje na podpažní žílu.",
+  "to": "Spojuje se s vnitřní hrdelní žilou v hlavopažní žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "suprascapular-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Suprascapular vein",
+  "cs": "nadlopatková žíla",
+  "csAlt": [
+   "žíla nadlopatková"
+  ],
+  "la": "Vena suprascapularis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Doprovází nadlopatkovou tepnu.",
+  "drains": "Ze svalů na zadní straně lopatky a z ramenního kloubu.",
+  "to": "Obvykle do zevní hrdelní žíly, někdy do podklíčkové žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "axillary-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Axillary vein",
+  "cs": "podpažní žíla",
+  "csAlt": [
+   "žíla podpažní",
+   "podpaždní žíla",
+   "axilární žíla"
+  ],
+  "la": "Vena axillaris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hlavní žíla podpaží, leží u podpažní tepny. Podél ní jsou mízní uzliny, které se vyšetřují a operují při nádoru prsu.",
+  "drains": "Z celé horní končetiny, okolí lopatky a boční stěny hrudníku.",
+  "to": "Pokračuje jako podklíčková žíla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lateral-thoracic-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Lateral thoracic vein",
+  "cs": "postranní hrudní žíla",
+  "csAlt": [
+   "zevní hrudní žíla"
+  ],
+  "la": "Vena thoracica lateralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Běží po boku hrudníku a spojuje se s podkožními žilami břišní stěny.",
+  "drains": "Z boční stěny hrudníku a z prsu.",
+  "to": "Do podpažní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "subscapular-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Subscapular vein",
+  "cs": "podlopatková žíla",
+  "csAlt": [
+   "žíla podlopatková"
+  ],
+  "la": "Vena subscapularis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "V modelu je i s žílou širokého svalu zádového a žílou obkružující lopatku.",
+  "drains": "Ze svalů kolem lopatky a ze širokého svalu zádového.",
+  "to": "Do podpažní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "circumflex-humeral-veins",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Circumflex humeral veins",
+  "cs": "žíly obkružující pažní kost",
+  "csAlt": [
+   "přední a zadní obkružující pažní žíla"
+  ],
+  "la": "Venae circumflexae humeri",
+  "laAlt": [
+   "vena circumflexa anterior humeri",
+   "vena circumflexa posterior humeri"
+  ],
+  "paired": true,
+  "fn": "Přední a zadní žíla doprovázejí stejnojmenné tepny kolem horního konce pažní kosti.",
+  "drains": "Z deltového svalu a ramenního kloubu.",
+  "to": "Do podpažní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "brachial-veins",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Brachial veins",
+  "cs": "pažní žíly",
+  "csAlt": [
+   "brachiální žíly"
+  ],
+  "la": "Venae brachiales",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hluboké žíly, které obvykle po dvou doprovázejí pažní tepnu.",
+  "drains": "Z předloktí a paže; navazují na vřetenní a loketní žíly.",
+  "to": "Do podpažní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "cephalic-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Cephalic vein",
+  "cs": "cefalická žíla",
+  "csAlt": [
+   "žíla cefalická"
+  ],
+  "la": "Vena cephalica",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Podkožní žíla na palcové straně předloktí a zevní straně paže. Na předloktí je vhodná pro zavedení periferní žilní kanyly.",
+  "drains": "Z hřbetu ruky a palcové strany předloktí a paže.",
+  "to": "Pod klíční kostí do podpažní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "basilic-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Basilic vein",
+  "cs": "bazilická žíla",
+  "csAlt": [
+   "žíla bazilická"
+  ],
+  "la": "Vena basilica",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Podkožní žíla na malíkové straně předloktí a vnitřní straně paže. Na paži se často využívá k zavedení PICC katétru.",
+  "drains": "Z hřbetu ruky a malíkové strany předloktí.",
+  "to": "Spojuje se s pažními žilami a přechází v podpažní žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "median-cubital-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Median cubital vein",
+  "cs": "střední loketní žíla",
+  "csAlt": [
+   "střední žíla loketní jamky"
+  ],
+  "la": "Vena mediana cubiti",
+  "laAlt": [
+   "vena intermedia cubiti"
+  ],
+  "paired": true,
+  "fn": "Spojka cefalické a bazilické žíly v loketní jamce, nejčastější místo odběru žilní krve. Pod ní leží pažní tepna a středový nerv, proto se nepíchá příliš hluboko.",
+  "drains": "Z předloktí, hlavně z cefalické žíly.",
+  "to": "Do bazilické žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "median-antebrachial-vein",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Median antebrachial vein",
+  "cs": "střední předloketní žíla",
+  "csAlt": [
+   "střední žíla předloktí"
+  ],
+  "la": "Vena mediana antebrachii",
+  "laAlt": [
+   "vena intermedia antebrachii"
+  ],
+  "paired": true,
+  "fn": "Podkožní žíla uprostřed přední strany předloktí, její průběh je velmi proměnlivý.",
+  "drains": "Z dlaně a přední strany předloktí.",
+  "to": "Do bazilické nebo střední loketní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "radial-veins",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Radial veins",
+  "cs": "vřetenní žíly",
+  "csAlt": [
+   "radiální žíly"
+  ],
+  "la": "Venae radiales",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hluboké žíly, které doprovázejí vřetenní tepnu.",
+  "drains": "Z ruky a palcové strany předloktí.",
+  "to": "Do pažních žil.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "ulnar-veins",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Ulnar veins",
+  "cs": "loketní žíly",
+  "csAlt": [
+   "ulnární žíly"
+  ],
+  "la": "Venae ulnares",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hluboké žíly, které doprovázejí loketní tepnu.",
+  "drains": "Z ruky a malíkové strany předloktí.",
+  "to": "Do pažních žil.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "venous-palmar-arches",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Venous palmar arches",
+  "cs": "dlaňové žilní oblouky",
+  "csAlt": [
+   "povrchový a hluboký žilní oblouk dlaně"
+  ],
+  "la": "Arcus venosi palmares",
+  "laAlt": [
+   "arcus venosus palmaris superficialis",
+   "arcus venosus palmaris profundus",
+   "venae digitales palmares"
+  ],
+  "paired": true,
+  "fn": "Povrchový a hluboký oblouk doprovázejí tepenné oblouky dlaně. V modelu jsou i s dlaňovými žilami prstů.",
+  "drains": "Z prstů a dlaně.",
+  "to": "Do vřetenních a loketních žil.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "dorsal-venous-network-of-hand",
+  "system": "venous",
+  "group": "horni-koncetina",
+  "tissue": "vein",
+  "en": "Dorsal venous network of hand",
+  "cs": "hřbetní žilní síť ruky",
+  "csAlt": [
+   "žíly hřbetu ruky"
+  ],
+  "la": "Rete venosum dorsale manus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Podkožní síť dobře viditelná na hřbetu ruky. Používá se k zavedení periferní žilní kanyly a k odběrům.",
+  "drains": "Z prstů a hřbetu ruky.",
+  "to": "Na palcové straně do cefalické žíly, na malíkové do bazilické žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "hepatic-portal-vein",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Hepatic portal vein",
+  "cs": "vrátnicová žíla",
+  "csAlt": [
+   "žíla vrátnicová",
+   "portální žíla",
+   "vrátnice"
+  ],
+  "la": "Vena portae hepatis",
+  "laAlt": [
+   "vena portae"
+  ],
+  "paired": false,
+  "fn": "Přivádí do jater krev bohatou na živiny a látky vstřebané ze střeva. Zvýšený tlak v ní (portální hypertenze), typicky při cirhóze, vede k jícnovým varixům a ascitu.",
+  "drains": "Ze žaludku, střev, slinivky a sleziny; vzniká spojením horní okružní a slezinné žíly.",
+  "to": "Do jater.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "splenic-vein",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Splenic vein",
+  "cs": "slezinná žíla",
+  "csAlt": [
+   "žíla slezinná"
+  ],
+  "la": "Vena splenica",
+  "laAlt": [
+   "vena lienalis"
+  ],
+  "paired": false,
+  "fn": "Běží za slinivkou břišní a patří k hlavním přítokům vrátnicové žíly.",
+  "drains": "Ze sleziny, slinivky a části žaludku, obvykle přijímá i dolní okružní žílu.",
+  "to": "Spojuje se s horní okružní žilou ve vrátnicovou žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "superior-mesenteric-vein",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Superior mesenteric vein",
+  "cs": "horní okružní žíla",
+  "csAlt": [
+   "horní mezenterická žíla"
+  ],
+  "la": "Vena mesenterica superior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Odvádí ze střeva krev se vstřebanými živinami. Leží vpravo od stejnojmenné tepny.",
+  "drains": "Z tenkého střeva, slepého střeva, vzestupného a příčného tračníku.",
+  "to": "Spojuje se se slezinnou žilou ve vrátnicovou žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "inferior-mesenteric-vein",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Inferior mesenteric vein",
+  "cs": "dolní okružní žíla",
+  "csAlt": [
+   "dolní mezenterická žíla"
+  ],
+  "la": "Vena mesenterica inferior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Stoupá po levé straně zadní břišní stěny ke slinivce.",
+  "drains": "Ze sestupného tračníku, esovité kličky a horní části konečníku.",
+  "to": "Obvykle do slezinné žíly, někdy do horní okružní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "gastro-omental-veins",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Gastro-omental veins",
+  "cs": "gastroepiploické žíly",
+  "csAlt": [
+   "gastroomentální žíly",
+   "pravá a levá žíla velkého zakřivení žaludku"
+  ],
+  "la": "Venae gastroomentales",
+  "laAlt": [
+   "venae gastroepiploicae",
+   "vena gastroomentalis dextra",
+   "vena gastroomentalis sinistra"
+  ],
+  "paired": false,
+  "fn": "Pravá a levá žíla běží podél velkého zakřivení žaludku.",
+  "drains": "Ze žaludku a velké předstěry.",
+  "to": "Pravá do horní okružní žíly, levá do slezinné žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "colic-veins",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Colic veins",
+  "cs": "tračníkové žíly",
+  "csAlt": [
+   "kolické žíly"
+  ],
+  "la": "Venae colicae",
+  "laAlt": [
+   "vena colica media",
+   "vena colica dextra"
+  ],
+  "paired": false,
+  "fn": "V modelu je pravá a střední tračníková žíla, které doprovázejí stejnojmenné tepny.",
+  "drains": "Ze vzestupného a příčného tračníku.",
+  "to": "Do horní okružní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "sigmoid-veins",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Sigmoid veins",
+  "cs": "žíly esovité kličky",
+  "csAlt": [
+   "esovité žíly"
+  ],
+  "la": "Venae sigmoideae",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Několik žil v závěsu esovité kličky, doprovázejí stejnojmenné tepny.",
+  "drains": "Z esovité kličky tlustého střeva.",
+  "to": "Do dolní okružní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "hepatic-veins",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Hepatic veins",
+  "cs": "jaterní žíly",
+  "csAlt": [],
+  "la": "Venae hepaticae",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Odvádějí z jater krev, která do nich přitekla vrátnicovou žilou i jaterní tepnou. Obvykle jsou tři hlavní.",
+  "drains": "Z jater.",
+  "to": "Do dolní duté žíly těsně pod bránicí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "renal-vein",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Renal vein",
+  "cs": "ledvinová žíla",
+  "csAlt": [
+   "žíla ledvinová",
+   "ledvinná žíla",
+   "renální žíla"
+  ],
+  "la": "Vena renalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Odvádí krev pročištěnou v ledvině. Levá je delší, kříží zepředu aortu a přijímá levou varletní (u žen vaječníkovou) a levou nadledvinovou žílu.",
+  "drains": "Z ledviny.",
+  "to": "Do dolní duté žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "testicular-vein",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Testicular vein",
+  "cs": "varletní žíla",
+  "csAlt": [
+   "žíla varletní",
+   "žíla varlete"
+  ],
+  "la": "Vena testicularis",
+  "laAlt": [
+   "vena spermatica interna"
+  ],
+  "paired": true,
+  "fn": "Vzniká ze žilní pleteně kolem varlete. Rozšíření této pleteně (varikokéla) bývá častěji vlevo.",
+  "drains": "Z varlete a nadvarlete.",
+  "to": "Pravá do dolní duté žíly, levá do levé ledvinové žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lumbar-veins",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Lumbar veins",
+  "cs": "bederní žíly",
+  "csAlt": [],
+  "la": "Venae lumbales",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Párové žíly podél bederních obratlů, propojují se svisle vzestupnou bederní žílou.",
+  "drains": "Ze zadní břišní stěny, svalů zad a z okolí bederní páteře.",
+  "to": "Do dolní duté žíly, horní často do vzestupné bederní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-epigastric-vein",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Inferior epigastric vein",
+  "cs": "dolní nadbřišková žíla",
+  "csAlt": [
+   "dolní epigastrická žíla"
+  ],
+  "la": "Vena epigastrica inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Doprovází stejnojmennou tepnu po zadní ploše přímého svalu břišního.",
+  "drains": "Z dolní části přední břišní stěny.",
+  "to": "Do zevní kyčelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superficial-epigastric-vein",
+  "system": "venous",
+  "group": "bricho",
+  "tissue": "vein",
+  "en": "Superficial epigastric vein",
+  "cs": "povrchová nadbřišková žíla",
+  "csAlt": [
+   "povrchová epigastrická žíla"
+  ],
+  "la": "Vena epigastrica superficialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Podkožní žíla dolní části břicha. Při portální hypertenzi nebo uzávěru dolní duté žíly se mohou podkožní žíly břicha nápadně rozšířit.",
+  "drains": "Z kůže a podkoží břicha pod pupkem.",
+  "to": "Do velké skryté žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "common-iliac-vein",
+  "system": "venous",
+  "group": "panev",
+  "tissue": "vein",
+  "en": "Common iliac vein",
+  "cs": "společná kyčelní žíla",
+  "csAlt": [],
+  "la": "Vena iliaca communis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Levou společnou kyčelní žílu kříží zepředu pravá společná kyčelní tepna a může ji stlačovat. Žilní trombóza je i proto častější na levé dolní končetině.",
+  "drains": "Z dolní končetiny a pánve; vzniká spojením zevní a vnitřní kyčelní žíly.",
+  "to": "Pravá a levá se spojují v dolní dutou žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "external-iliac-vein",
+  "system": "venous",
+  "group": "panev",
+  "tissue": "vein",
+  "en": "External iliac vein",
+  "cs": "zevní kyčelní žíla",
+  "csAlt": [],
+  "la": "Vena iliaca externa",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Pokračování stehenní žíly nad tříselným vazem.",
+  "drains": "Z dolní končetiny a dolní části břišní stěny.",
+  "to": "Spojuje se s vnitřní kyčelní žilou ve společnou kyčelní žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "internal-iliac-vein",
+  "system": "venous",
+  "group": "panev",
+  "tissue": "vein",
+  "en": "Internal iliac vein",
+  "cs": "vnitřní kyčelní žíla",
+  "csAlt": [],
+  "la": "Vena iliaca interna",
+  "laAlt": [
+   "vena hypogastrica"
+  ],
+  "paired": true,
+  "fn": "Hlavní žíla pánve, v modelu i s postranními křížovými žilami.",
+  "drains": "Z orgánů pánve, hýždí, hráze a zevních pohlavních orgánů.",
+  "to": "Spojuje se se zevní kyčelní žilou ve společnou kyčelní žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "iliolumbar-vein",
+  "system": "venous",
+  "group": "panev",
+  "tissue": "vein",
+  "en": "Iliolumbar vein",
+  "cs": "iliolumbální žíla",
+  "csAlt": [
+   "žíla iliolumbální"
+  ],
+  "la": "Vena iliolumbalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Doprovází stejnojmennou tepnu z kyčelní jámy do pánve.",
+  "drains": "Z kyčelní jámy, velkého bederního svalu a dolní bederní páteře.",
+  "to": "Obvykle do společné kyčelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "gluteal-veins",
+  "system": "venous",
+  "group": "panev",
+  "tissue": "vein",
+  "en": "Gluteal veins",
+  "cs": "hýžďové žíly",
+  "csAlt": [
+   "horní a dolní hýžďové žíly"
+  ],
+  "la": "Venae gluteae",
+  "laAlt": [
+   "venae gluteae superiores",
+   "venae gluteae inferiores"
+  ],
+  "paired": true,
+  "fn": "Horní a dolní hýžďové žíly doprovázejí stejnojmenné tepny a vstupují do pánve nad hruškovitým svalem a pod ním.",
+  "drains": "Z hýžďových svalů a horní části zadní strany stehna.",
+  "to": "Do vnitřní kyčelní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "internal-pudendal-vein",
+  "system": "venous",
+  "group": "panev",
+  "tissue": "vein",
+  "en": "Internal pudendal vein",
+  "cs": "vnitřní stydká žíla",
+  "csAlt": [],
+  "la": "Vena pudendalis interna",
+  "laAlt": [
+   "vena pudenda interna"
+  ],
+  "paired": false,
+  "fn": "Doprovází vnitřní stydkou tepnu. V modelu jsou s ní i hřbetní žíly penisu.",
+  "drains": "Z hráze, okolí řitního otvoru a zevních pohlavních orgánů.",
+  "to": "Do vnitřní kyčelní žíly; hluboká hřbetní žíla penisu hlavně do žilní pleteně u prostaty, povrchové do zevních stydkých žil.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "external-pudendal-veins",
+  "system": "venous",
+  "group": "panev",
+  "tissue": "vein",
+  "en": "External pudendal veins",
+  "cs": "zevní stydké žíly",
+  "csAlt": [],
+  "la": "Venae pudendales externae",
+  "laAlt": [
+   "venae pudendae externae"
+  ],
+  "paired": true,
+  "fn": "Podkožní žíly v třísle, které ústí poblíž konce velké skryté žíly.",
+  "drains": "Ze šourku (u žen z velkých stydkých pysků) a z kůže třísla a podbřišku.",
+  "to": "Hlavně do velké skryté žíly, část přímo do stehenní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "femoral-vein",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Femoral vein",
+  "cs": "stehenní žíla",
+  "csAlt": [
+   "žíla stehenní",
+   "femorální žíla"
+  ],
+  "la": "Vena femoralis",
+  "laAlt": [
+   "vena femoralis superficialis"
+  ],
+  "paired": true,
+  "fn": "Hlavní hluboká žíla stehna, v třísle leží na vnitřní straně od stehenní tepny. Zavádějí se do ní katétry; trombóza v ní může být zdrojem plicní embolie.",
+  "drains": "Z celé dolní končetiny; navazuje na zákolenní žílu.",
+  "to": "Pod tříselným vazem pokračuje jako zevní kyčelní žíla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "deep-femoral-vein",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Deep femoral vein",
+  "cs": "hluboká stehenní žíla",
+  "csAlt": [
+   "hluboká žíla stehna"
+  ],
+  "la": "Vena profunda femoris",
+  "laAlt": [
+   "venae perforantes"
+  ],
+  "paired": true,
+  "fn": "Doprovází hlubokou stehenní tepnu, v modelu i se žilami prostupujícími ze zadní strany stehna.",
+  "drains": "Ze svalů stehna a ze stehenní kosti.",
+  "to": "Do stehenní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "circumflex-femoral-veins",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Circumflex femoral veins",
+  "cs": "žíly obkružující stehenní kost",
+  "csAlt": [
+   "vnitřní a zevní obkružující stehenní žíly"
+  ],
+  "la": "Venae circumflexae femoris",
+  "laAlt": [
+   "venae circumflexae mediales femoris",
+   "venae circumflexae laterales femoris"
+  ],
+  "paired": true,
+  "fn": "Vnitřní a zevní žíly doprovázejí stejnojmenné tepny kolem horního konce stehenní kosti.",
+  "drains": "Z okolí kyčelního kloubu a svalů horní části stehna.",
+  "to": "Do hluboké stehenní nebo stehenní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "great-saphenous-vein",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Great saphenous vein",
+  "cs": "velká skrytá žíla",
+  "csAlt": [
+   "velká saféna",
+   "safena magna"
+  ],
+  "la": "Vena saphena magna",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Nejdelší žíla těla, vede pod kůží od vnitřního kotníku po vnitřní straně končetiny do třísla. Často se na ní tvoří křečové žíly a odebírá se jako náhrada při bypassu.",
+  "drains": "Z hřbetu nohy a vnitřní strany bérce a stehna.",
+  "to": "V třísle do stehenní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "small-saphenous-vein",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Small saphenous vein",
+  "cs": "malá skrytá žíla",
+  "csAlt": [
+   "malá saféna",
+   "safena parva"
+  ],
+  "la": "Vena saphena parva",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vede pod kůží od zevního kotníku středem lýtka do zákolenní jámy. Také na ní vznikají křečové žíly.",
+  "drains": "Ze zevní strany nohy a zadní strany lýtka.",
+  "to": "Obvykle do zákolenní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "popliteal-vein",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Popliteal vein",
+  "cs": "zákolenní žíla",
+  "csAlt": [
+   "žíla zákolenní",
+   "podkolenní žíla",
+   "popliteální žíla"
+  ],
+  "la": "Vena poplitea",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží v zákolenní jámě blíž povrchu než tepna. Vyšetřuje se ultrazvukem při podezření na hlubokou žilní trombózu.",
+  "drains": "Z bérce, nohy a kolena; vzniká spojením předních a zadních holenních žil.",
+  "to": "Pokračuje jako stehenní žíla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "genicular-veins",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Genicular veins",
+  "cs": "kolenní žíly",
+  "csAlt": [
+   "žíly kolena"
+  ],
+  "la": "Venae geniculares",
+  "laAlt": [
+   "venae genus"
+  ],
+  "paired": true,
+  "fn": "Doprovázejí kolenní tepny kolem kloubu.",
+  "drains": "Z kolenního kloubu a okolí.",
+  "to": "Do zákolenní žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "anterior-tibial-veins",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Anterior tibial veins",
+  "cs": "přední holenní žíly",
+  "csAlt": [
+   "přední bércové žíly"
+  ],
+  "la": "Venae tibiales anteriores",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hluboké žíly, které obvykle po dvou doprovázejí přední holenní tepnu.",
+  "drains": "Z hřbetu nohy a přední strany bérce.",
+  "to": "Spojují se se zadními holenními žilami v zákolenní žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "posterior-tibial-veins",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Posterior tibial veins",
+  "cs": "zadní holenní žíly",
+  "csAlt": [
+   "zadní bércové žíly"
+  ],
+  "la": "Venae tibiales posteriores",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hluboké žíly lýtka. Krev z nich vytlačují k srdci stahy lýtkových svalů (svalová pumpa), při dlouhém klidu na lůžku v nich hrozí trombóza.",
+  "drains": "Z chodidla a zadní strany bérce.",
+  "to": "Spojují se s předními holenními žilami v zákolenní žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "fibular-veins",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Fibular veins",
+  "cs": "lýtkové žíly",
+  "csAlt": [
+   "fibulární žíly",
+   "peroneální žíly"
+  ],
+  "la": "Venae fibulares",
+  "laAlt": [
+   "venae peroneae"
+  ],
+  "paired": true,
+  "fn": "Hluboké žíly, které doprovázejí lýtkovou tepnu. I v nich může vzniknout hluboká žilní trombóza.",
+  "drains": "Z hlubokých a bočních svalů bérce a z okolí zevního kotníku.",
+  "to": "Do zadních holenních žil.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "dorsal-veins-of-foot",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Dorsal veins of foot",
+  "cs": "hřbetní žíly nohy",
+  "csAlt": [
+   "hřbetní žilní oblouk nohy"
+  ],
+  "la": "Venae dorsales pedis",
+  "laAlt": [
+   "arcus venosus dorsalis pedis",
+   "venae metatarseae dorsales",
+   "venae digitales dorsales pedis"
+  ],
+  "paired": true,
+  "fn": "Podkožní žíly na hřbetu nohy s nápadným žilním obloukem, ze kterého začínají obě skryté žíly.",
+  "drains": "Z prstů a hřbetu nohy.",
+  "to": "Do velké a malé skryté žíly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "la"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "plantar-veins",
+  "system": "venous",
+  "group": "dolni-koncetina",
+  "tissue": "vein",
+  "en": "Plantar veins",
+  "cs": "chodidlové žíly",
+  "csAlt": [
+   "ploskové žíly"
+  ],
+  "la": "Venae plantares",
+  "laAlt": [
+   "venae plantares mediales",
+   "venae plantares laterales",
+   "arcus venosus plantaris"
+  ],
+  "paired": true,
+  "fn": "Hluboké žíly chodidla s žilním obloukem. Při chůzi se stlačují a pomáhají posouvat krev vzhůru.",
+  "drains": "Z prstů a chodidla.",
+  "to": "Do zadních holenních žil.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ }
+]

@@ -15,11 +15,15 @@ const bytes = () => { const n = c.getHex('srgb'); return [n >> 16, (n >> 8) & 25
 
 export function toBytes(hex) { c.set(hex); return bytes(); }
 
+// Rozptyl odstínu a světlosti: svaly výrazně, cévy a nervy jen trochu.
+const VARIETY = { muscle: [0.04, 0.2], artery: [0.02, 0.1], vein: [0.03, 0.14], nerve: [0.03, 0.1] };
+
 /** Barva tkáně s mírnou odchylkou, aby se od sebe sousední části odlišily. */
-export function tissueColor(hex, id) {
+export function tissueColor(hex, id, kind) {
   c.set(hex).getHSL(hsl, 'srgb');
+  const [h, l] = VARIETY[kind] || [0.035, 0.085];
   const a = hash(id) - 0.5, b = hash(`${id}*`) - 0.5;
-  c.setHSL((hsl.h + a * 0.035 + 1) % 1, Math.min(1, hsl.s * (1 + b * 0.35)), Math.min(0.97, hsl.l + a * 0.085), 'srgb');
+  c.setHSL((hsl.h + b * h + 1) % 1, Math.min(1, hsl.s * (1 + b * 0.35)), Math.min(0.97, hsl.l + a * l), 'srgb');
   return bytes();
 }
 

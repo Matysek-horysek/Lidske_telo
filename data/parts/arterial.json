@@ -1,0 +1,2363 @@
+[
+ {
+  "id": "ascending-aorta",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Ascending aorta",
+  "cs": "vzestupná aorta",
+  "csAlt": [
+   "vzestupná srdečnice"
+  ],
+  "la": "Aorta ascendens",
+  "laAlt": [
+   "pars ascendens aortae"
+  ],
+  "paired": false,
+  "fn": "První úsek aorty, největší tepny těla. Z jejího začátku hned nad aortální chlopní odstupují obě věnčité tepny.",
+  "from": "Z levé srdeční komory, začíná aortální chlopní.",
+  "supplies": "Věnčitými tepnami srdce, dál pokračuje obloukem aorty a rozvádí krev do celého těla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "aortic-arch",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Aortic arch",
+  "cs": "oblouk aorty",
+  "csAlt": [
+   "aortální oblouk",
+   "oblouk srdečnice"
+  ],
+  "la": "Arcus aortae",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Stáčí aortu dozadu a doleva a vydává tři velké tepny pro hlavu, krk a horní končetiny. Ve stěně má receptory, které hlídají krevní tlak a složení krve.",
+  "from": "Pokračuje z vzestupné aorty.",
+  "supplies": "Hlavu, krk a horní končetiny: hlavopažním kmenem, levou společnou krkavicí a levou podklíčkovou tepnou.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "left-coronary-artery",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Left coronary artery",
+  "cs": "levá věnčitá tepna",
+  "csAlt": [
+   "levá koronární tepna"
+  ],
+  "la": "Arteria coronaria sinistra",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Vyživuje větší část levé komory. Krátký kmen se brzy dělí na přední mezikomorovou a obkružující tepnu; jeho uzávěr bezprostředně ohrožuje život.",
+  "from": "Ze začátku vzestupné aorty.",
+  "supplies": "Levou síň, většinu levé komory a přední část mezikomorové přepážky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "anterior-interventricular-artery",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Anterior interventricular artery",
+  "cs": "přední mezikomorová tepna",
+  "csAlt": [
+   "přední sestupná věnčitá tepna",
+   "přední mezikomorová větev levé věnčité tepny"
+  ],
+  "la": "Arteria interventricularis anterior",
+  "laAlt": [
+   "ramus interventricularis anterior arteriae coronariae sinistrae"
+  ],
+  "paired": false,
+  "fn": "Sestupuje v přední mezikomorové rýze k srdečnímu hrotu. V kardiologii se značí RIA nebo LAD a její uzávěr způsobí infarkt přední stěny levé komory.",
+  "from": "Z levé věnčité tepny.",
+  "supplies": "Přední stěnu levé komory, přední část mezikomorové přepážky a srdeční hrot.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "circumflex-artery-of-heart",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Circumflex artery of heart",
+  "cs": "obkružující tepna srdce",
+  "csAlt": [
+   "obkružující větev levé věnčité tepny"
+  ],
+  "la": "Arteria circumflexa cordis",
+  "laAlt": [
+   "ramus circumflexus arteriae coronariae sinistrae"
+  ],
+  "paired": false,
+  "fn": "Obtáčí srdce doleva v rýze mezi levou síní a levou komorou. V kardiologii se značí RCX nebo Cx.",
+  "from": "Z levé věnčité tepny.",
+  "supplies": "Levou síň a boční a zadní stěnu levé komory.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "right-coronary-artery",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Right coronary artery",
+  "cs": "pravá věnčitá tepna",
+  "csAlt": [
+   "pravá koronární tepna"
+  ],
+  "la": "Arteria coronaria dextra",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Vyživuje pravou polovinu srdce a u většiny lidí i sinusový a síňokomorový uzel. Její uzávěr proto může kromě infarktu způsobit i poruchy rytmu.",
+  "from": "Ze začátku vzestupné aorty.",
+  "supplies": "Pravou síň, pravou komoru, obvykle spodní stěnu levé komory a zadní část mezikomorové přepážky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pulmonary-trunk",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Pulmonary trunk",
+  "cs": "plicní kmen",
+  "csAlt": [
+   "plicnice",
+   "kmen plicnice"
+  ],
+  "la": "Truncus pulmonalis",
+  "laAlt": [
+   "arteria pulmonalis"
+  ],
+  "paired": false,
+  "fn": "Začátek malého (plicního) oběhu. Je to tepna, ale vede odkysličenou krev ze srdce do plic.",
+  "from": "Z pravé srdeční komory, začíná pulmonální chlopní.",
+  "supplies": "Dělí se na pravou a levou plicní tepnu, které vedou odkysličenou krev do plic.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "right-pulmonary-artery",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Right pulmonary artery",
+  "cs": "pravá plicní tepna",
+  "csAlt": [],
+  "la": "Arteria pulmonalis dextra",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Přivádí odkysličenou krev do pravé plíce, kde se okysličí. V modelu je i s větvemi pro jednotlivé laloky a segmenty; krevní sraženina v ní způsobí plicní embolii.",
+  "from": "Z plicního kmene.",
+  "supplies": "Pravou plíci odkysličenou krví určenou k okysličení (samotnou plicní tkáň vyživují průduškové tepny).",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "left-pulmonary-artery",
+  "system": "arterial",
+  "group": "srdce-plice",
+  "tissue": "artery",
+  "en": "Left pulmonary artery",
+  "cs": "levá plicní tepna",
+  "csAlt": [],
+  "la": "Arteria pulmonalis sinistra",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Přivádí odkysličenou krev do levé plíce, kde se okysličí. V modelu je i s větvemi pro jednotlivé segmenty; krevní sraženina v ní způsobí plicní embolii.",
+  "from": "Z plicního kmene.",
+  "supplies": "Levou plíci odkysličenou krví určenou k okysličení (samotnou plicní tkáň vyživují průduškové tepny).",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "thoracic-aorta",
+  "system": "arterial",
+  "group": "hrudnik",
+  "tissue": "artery",
+  "en": "Thoracic aorta",
+  "cs": "hrudní aorta",
+  "csAlt": [
+   "hrudní srdečnice",
+   "sestupná hrudní aorta"
+  ],
+  "la": "Aorta thoracica",
+  "laAlt": [
+   "pars thoracica aortae"
+  ],
+  "paired": false,
+  "fn": "Sestupuje hrudníkem podél páteře a otvorem v bránici přechází v břišní aortu.",
+  "from": "Pokračuje z oblouku aorty.",
+  "supplies": "Hrudní stěnu, průdušky a plicní tkáň, jícen, osrdečník a část bránice.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "brachiocephalic-trunk",
+  "system": "arterial",
+  "group": "hrudnik",
+  "tissue": "artery",
+  "en": "Brachiocephalic trunk",
+  "cs": "hlavopažní kmen",
+  "csAlt": [
+   "hlavopažní tepenný kmen",
+   "brachiocefalický kmen"
+  ],
+  "la": "Truncus brachiocephalicus",
+  "laAlt": [
+   "arteria anonyma"
+  ],
+  "paired": false,
+  "fn": "První a nejsilnější větev oblouku aorty, je jen na pravé straně. Dělí se na pravou společnou krkavici a pravou podklíčkovou tepnu.",
+  "from": "Z oblouku aorty.",
+  "supplies": "Pravou polovinu hlavy a krku a pravou horní končetinu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "posterior-intercostal-arteries",
+  "system": "arterial",
+  "group": "hrudnik",
+  "tissue": "artery",
+  "en": "Posterior intercostal arteries",
+  "cs": "zadní mezižeberní tepny",
+  "csAlt": [],
+  "la": "Arteriae intercostales posteriores",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Běží v mezižebří při dolním okraji žebra spolu se žilou a nervem. Proto se hrudní punkce vede při horním okraji žebra.",
+  "from": "První dvě z nejvyšší mezižeberní tepny (z kostocervikálního kmene), ostatní z hrudní aorty.",
+  "supplies": "Mezižeberní svaly, kůži hrudníku a zad, zádové svaly a část míchy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "subcostal-artery",
+  "system": "arterial",
+  "group": "hrudnik",
+  "tissue": "artery",
+  "en": "Subcostal artery",
+  "cs": "podžeberní tepna",
+  "csAlt": [
+   "tepna podžeberní"
+  ],
+  "la": "Arteria subcostalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Poslední párová tepna hrudní aorty. Probíhá pod 12. žebrem.",
+  "from": "Z hrudní aorty.",
+  "supplies": "Stěnu břicha a zad pod 12. žebrem.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "internal-thoracic-artery",
+  "system": "arterial",
+  "group": "hrudnik",
+  "tissue": "artery",
+  "en": "Internal thoracic artery",
+  "cs": "vnitřní hrudní tepna",
+  "csAlt": [
+   "vnitřní prsní tepna",
+   "mamární tepna"
+  ],
+  "la": "Arteria thoracica interna",
+  "laAlt": [
+   "arteria mammaria interna"
+  ],
+  "paired": true,
+  "fn": "Sestupuje za žeberními chrupavkami vedle hrudní kosti. Často se používá jako cévní náhrada (bypass) při operaci věnčitých tepen.",
+  "from": "Z podklíčkové tepny.",
+  "supplies": "Přední stěnu hrudníku, prs, osrdečník, bránici a horní část břišní stěny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "phrenic-arteries",
+  "system": "arterial",
+  "group": "hrudnik",
+  "tissue": "artery",
+  "en": "Phrenic arteries",
+  "cs": "brániční tepny",
+  "csAlt": [],
+  "la": "Arteriae phrenicae",
+  "laAlt": [
+   "arteriae phrenicae superiores",
+   "arteria phrenica inferior"
+  ],
+  "paired": false,
+  "fn": "Vyživují bránici shora i zdola. Dolní brániční tepna dává větve také nadledvině.",
+  "from": "Horní z hrudní aorty, dolní z břišní aorty (někdy z útrobního kmene).",
+  "supplies": "Bránici; dolní brániční tepna také nadledvinu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "common-carotid-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Common carotid artery",
+  "cs": "společná krkavice",
+  "csAlt": [
+   "společná krční tepna",
+   "společná karotida"
+  ],
+  "la": "Arteria carotis communis",
+  "laAlt": [
+   "carotis communis"
+  ],
+  "paired": true,
+  "fn": "Hlavní tepna pro hlavu a krk. Její tep se hmatá na krku vedle štítné chrupavky, u dospělého i při posuzování krevního oběhu v bezvědomí; nikdy se nestlačují obě strany najednou.",
+  "from": "Pravá z hlavopažního kmene, levá přímo z oblouku aorty.",
+  "supplies": "Hlavu a krk; dělí se na zevní a vnitřní krkavici.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "internal-carotid-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Internal carotid artery",
+  "cs": "vnitřní krkavice",
+  "csAlt": [
+   "vnitřní krční tepna",
+   "vnitřní karotida"
+  ],
+  "la": "Arteria carotis interna",
+  "laAlt": [
+   "carotis interna"
+  ],
+  "paired": true,
+  "fn": "Hlavní přívod krve do mozku, na krku nevydává větve. Zúžení jejího začátku aterosklerózou je častou příčinou cévní mozkové příhody.",
+  "from": "Ze společné krkavice.",
+  "supplies": "Přední a střední část mozku, oko a obsah očnice.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "external-carotid-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "External carotid artery",
+  "cs": "zevní krkavice",
+  "csAlt": [
+   "zevní krční tepna",
+   "zevní karotida"
+  ],
+  "la": "Arteria carotis externa",
+  "laAlt": [
+   "carotis externa"
+  ],
+  "paired": true,
+  "fn": "Vydává větve pro krk, obličej a povrch hlavy. Končí rozdělením na povrchovou spánkovou a čelistní tepnu.",
+  "from": "Ze společné krkavice.",
+  "supplies": "Obličej, jazyk, hltan, část štítné žlázy, kůži hlavy, zuby a tvrdou plenu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebral-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Vertebral artery",
+  "cs": "páteřní tepna",
+  "csAlt": [
+   "tepna páteřní",
+   "obratlová tepna",
+   "vertebrální tepna"
+  ],
+  "la": "Arteria vertebralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Stoupá otvory v příčných výběžcích krčních obratlů a velkým týlním otvorem vstupuje do lebky. Obě páteřní tepny se spojují v bazilární tepnu.",
+  "from": "Z podklíčkové tepny.",
+  "supplies": "Mozkový kmen, mozeček, zadní část mozku a krční míchu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ascending-pharyngeal-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Ascending pharyngeal artery",
+  "cs": "vzestupná hltanová tepna",
+  "csAlt": [],
+  "la": "Arteria pharyngea ascendens",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Tenká větev, která stoupá po boku hltanu k lebeční spodině.",
+  "from": "Ze začátku zevní krkavice.",
+  "supplies": "Stěnu hltanu, okolní svaly a část mozkových obalů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "facial-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Facial artery",
+  "cs": "obličejová tepna",
+  "csAlt": [
+   "tepna obličejová",
+   "lícní tepna"
+  ],
+  "la": "Arteria facialis",
+  "laAlt": [
+   "arteria maxillaris externa"
+  ],
+  "paired": true,
+  "fn": "Obtáčí dolní okraj čelisti a vine se k vnitřnímu koutku oka. Její tep lze nahmatat na dolním okraji čelisti před žvýkacím svalem.",
+  "from": "Ze zevní krkavice.",
+  "supplies": "Obličej včetně rtů, brady a nosu, podčelistní žlázu a patrovou mandli.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "occipital-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Occipital artery",
+  "cs": "týlní tepna",
+  "csAlt": [
+   "tepna týlní",
+   "okcipitální tepna"
+  ],
+  "la": "Arteria occipitalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vede dozadu pod svaly krku a vystupuje do kůže týlu.",
+  "from": "Ze zevní krkavice.",
+  "supplies": "Kůži a svaly týlu a zadní části krku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superficial-temporal-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Superficial temporal artery",
+  "cs": "povrchová spánková tepna",
+  "csAlt": [
+   "povrchní spánková tepna"
+  ],
+  "la": "Arteria temporalis superficialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Její tep se hmatá před ušním boltcem. V modelu je s ní i příčná obličejová tepna.",
+  "from": "Koncová větev zevní krkavice.",
+  "supplies": "Kůži spánku, čela a temene, příušní žlázu a část tváře.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "maxillary-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Maxillary artery",
+  "cs": "čelistní tepna",
+  "csAlt": [
+   "tepna čelistní",
+   "horní čelistní tepna"
+  ],
+  "la": "Arteria maxillaris",
+  "laAlt": [
+   "arteria maxillaris interna"
+  ],
+  "paired": true,
+  "fn": "Hluboká tepna obličeje, v modelu je s četnými větvemi pro žvýkací svaly, patro a nos. Její větve v nosní dutině bývají zdrojem silného krvácení z nosu.",
+  "from": "Koncová větev zevní krkavice.",
+  "supplies": "Horní i dolní zuby, žvýkací svaly, patro, nosní dutinu a tvrdou plenu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-alveolar-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Inferior alveolar artery",
+  "cs": "dolní alveolární tepna",
+  "csAlt": [],
+  "la": "Arteria alveolaris inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Prochází kanálem dolní čelisti spolu se stejnojmenným nervem a vystupuje na bradě.",
+  "from": "Z čelistní tepny.",
+  "supplies": "Dolní zuby, dolní čelist, dáseň a kůži brady.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "middle-meningeal-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Middle meningeal artery",
+  "cs": "střední tepna tvrdé pleny",
+  "csAlt": [
+   "střední plenová tepna",
+   "střední meningeální tepna"
+  ],
+  "la": "Arteria meningea media",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vstupuje do lebky trnovým otvorem a běží mezi kostí a tvrdou plenou. Při zlomenině spánkové krajiny se může natrhnout a způsobit epidurální krvácení.",
+  "from": "Z čelistní tepny.",
+  "supplies": "Tvrdou plenu mozkovou a přilehlé kosti klenby lební.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "ophthalmic-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Ophthalmic artery",
+  "cs": "oční tepna",
+  "csAlt": [
+   "tepna oční",
+   "oftalmická tepna"
+  ],
+  "la": "Arteria ophthalmica",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vstupuje do očnice kanálem zrakového nervu. Její větev, centrální sítnicová tepna, vyživuje sítnici a její uzávěr způsobí náhlou ztrátu zraku.",
+  "from": "Z vnitřní krkavice.",
+  "supplies": "Oko, okohybné svaly, slznou žlázu, čelo a část nosní dutiny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "thyrocervical-trunk",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Thyrocervical trunk",
+  "cs": "tyreocervikální kmen",
+  "csAlt": [],
+  "la": "Truncus thyreocervicalis",
+  "laAlt": [
+   "truncus thyrocervicalis"
+  ],
+  "paired": true,
+  "fn": "Krátký kmen, který se hned dělí na několik tepen pro krk a okolí lopatky.",
+  "from": "Z podklíčkové tepny.",
+  "supplies": "Štítnou žlázu, hrtan, svaly krku a okolí lopatky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-thyroid-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Inferior thyroid artery",
+  "cs": "dolní štítná tepna",
+  "csAlt": [
+   "dolní tepna štítné žlázy"
+  ],
+  "la": "Arteria thyreoidea inferior",
+  "laAlt": [
+   "arteria thyroidea inferior"
+  ],
+  "paired": true,
+  "fn": "Zásobuje štítnou žlázu zdola a je hlavní tepnou příštítných tělísek. Probíhá blízko zvratného nervu hrtanu, na který se dává pozor při operacích štítné žlázy.",
+  "from": "Z tyreocervikálního kmene.",
+  "supplies": "Štítnou žlázu, příštítná tělíska, hrtan, horní část průdušnice a jícnu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "transverse-cervical-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Transverse cervical artery",
+  "cs": "příčná krční tepna",
+  "csAlt": [],
+  "la": "Arteria transversa colli",
+  "laAlt": [
+   "arteria transversa cervicis"
+  ],
+  "paired": true,
+  "fn": "Běží napříč dolní částí krku k trapézovému svalu.",
+  "from": "Obvykle z tyreocervikálního kmene, někdy přímo z podklíčkové tepny.",
+  "supplies": "Trapézový sval a svaly u vnitřního okraje lopatky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costocervical-trunk",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Costocervical trunk",
+  "cs": "kostocervikální kmen",
+  "csAlt": [],
+  "la": "Truncus costocervicalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Krátký kmen, který se dělí na hlubokou krční tepnu a nejvyšší mezižeberní tepnu.",
+  "from": "Z podklíčkové tepny.",
+  "supplies": "Hluboké svaly šíje a první dvě mezižebří.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "deep-cervical-artery",
+  "system": "arterial",
+  "group": "hlava-krk",
+  "tissue": "artery",
+  "en": "Deep cervical artery",
+  "cs": "hluboká krční tepna",
+  "csAlt": [],
+  "la": "Arteria cervicalis profunda",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Stoupá mezi hlubokými svaly šíje a spojuje se s větvemi týlní tepny.",
+  "from": "Z kostocervikálního kmene.",
+  "supplies": "Hluboké svaly šíje.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "basilar-artery",
+  "system": "arterial",
+  "group": "mozek",
+  "tissue": "artery",
+  "en": "Basilar artery",
+  "cs": "bazilární tepna",
+  "csAlt": [
+   "tepna bazilární",
+   "spodinová tepna"
+  ],
+  "la": "Arteria basilaris",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Nepárová tepna na přední ploše mostu, vzniká spojením obou páteřních tepen. Její uzávěr poškozuje mozkový kmen a ohrožuje život.",
+  "from": "Spojením pravé a levé páteřní tepny.",
+  "supplies": "Mozkový kmen (hlavně most), mozeček a přes zadní mozkové tepny zadní část mozku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "cerebellar-arteries",
+  "system": "arterial",
+  "group": "mozek",
+  "tissue": "artery",
+  "en": "Cerebellar arteries",
+  "cs": "mozečkové tepny",
+  "csAlt": [
+   "tepny mozečku"
+  ],
+  "la": "Arteriae cerebelli",
+  "laAlt": [
+   "arteria cerebelli superior",
+   "arteria cerebelli inferior anterior",
+   "arteria cerebelli inferior posterior"
+  ],
+  "paired": true,
+  "fn": "Tři páry tepen: horní, přední dolní a zadní dolní. Jejich uzávěr se projevuje hlavně závratí a poruchou koordinace.",
+  "from": "Horní a přední dolní z bazilární tepny, zadní dolní z páteřní tepny.",
+  "supplies": "Mozeček a část mozkového kmene, přední dolní obvykle i vnitřní ucho.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "anterior-cerebral-artery",
+  "system": "arterial",
+  "group": "mozek",
+  "tissue": "artery",
+  "en": "Anterior cerebral artery",
+  "cs": "přední mozková tepna",
+  "csAlt": [],
+  "la": "Arteria cerebri anterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Probíhá mezi hemisférami nad kalosním tělesem. Při jejím uzávěru bývá ochrnutí výraznější na druhostranné dolní končetině.",
+  "from": "Z vnitřní krkavice.",
+  "supplies": "Vnitřní plochu čelního a temenního laloku a kalosní těleso.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "middle-cerebral-artery",
+  "system": "arterial",
+  "group": "mozek",
+  "tissue": "artery",
+  "en": "Middle cerebral artery",
+  "cs": "střední mozková tepna",
+  "csAlt": [],
+  "la": "Arteria cerebri media",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Nejsilnější mozková tepna, běží v postranní rýze mozku. Její uzávěr je nejčastější příčinou cévní mozkové příhody s ochrnutím druhostranné poloviny těla, u dominantní hemisféry i s poruchou řeči.",
+  "from": "Z vnitřní krkavice.",
+  "supplies": "Většinu zevní plochy mozkové hemisféry včetně řečových a hybných oblastí a část hlubokých jader.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "posterior-cerebral-artery",
+  "system": "arterial",
+  "group": "mozek",
+  "tissue": "artery",
+  "en": "Posterior cerebral artery",
+  "cs": "zadní mozková tepna",
+  "csAlt": [],
+  "la": "Arteria cerebri posterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Zásobuje zrakovou kůru. Při jejím uzávěru vypadává druhostranná polovina zorného pole.",
+  "from": "Z bazilární tepny.",
+  "supplies": "Týlní lalok, spodní plochu spánkového laloku a část talamu a středního mozku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "anterior-communicating-artery",
+  "system": "arterial",
+  "group": "mozek",
+  "tissue": "artery",
+  "en": "Anterior communicating artery",
+  "cs": "přední spojovací tepna",
+  "csAlt": [
+   "přední komunikující tepna"
+  ],
+  "la": "Arteria communicans anterior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Krátká spojka obou předních mozkových tepen, uzavírá vpředu Willisův okruh. Je častým místem mozkových výdutí (aneuryzmat).",
+  "from": "Spojuje pravou a levou přední mozkovou tepnu.",
+  "supplies": "Propojuje tepny obou stran; drobnými větvičkami okolí zrakového křížení a hypotalamus.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "posterior-communicating-artery",
+  "system": "arterial",
+  "group": "mozek",
+  "tissue": "artery",
+  "en": "Posterior communicating artery",
+  "cs": "zadní spojovací tepna",
+  "csAlt": [
+   "zadní komunikující tepna"
+  ],
+  "la": "Arteria communicans posterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Spojuje přední a zadní mozkový oběh ve Willisově okruhu. Při uzávěru některé přívodné tepny může sloužit jako náhradní cesta.",
+  "from": "Z vnitřní krkavice, napojuje se na zadní mozkovou tepnu.",
+  "supplies": "Drobnými větvemi část talamu a hypotalamu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "subclavian-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Subclavian artery",
+  "cs": "podklíčková tepna",
+  "csAlt": [
+   "tepna podklíčková"
+  ],
+  "la": "Arteria subclavia",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hlavní přívod krve pro horní končetinu. Přechází přes první žebro pod klíční kostí a dál se nazývá podpažní tepna.",
+  "from": "Pravá z hlavopažního kmene, levá přímo z oblouku aorty.",
+  "supplies": "Horní končetinu, část krku, hrudní stěny a přes páteřní tepnu i mozek.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "suprascapular-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Suprascapular artery",
+  "cs": "nadlopatková tepna",
+  "csAlt": [
+   "tepna nadlopatková"
+  ],
+  "la": "Arteria suprascapularis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vede za klíční kostí k hornímu okraji lopatky. Podílí se na spojkách kolem lopatky.",
+  "from": "Obvykle z tyreocervikálního kmene.",
+  "supplies": "Nadhřebenový a podhřebenový sval, lopatku a ramenní kloub.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "axillary-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Axillary artery",
+  "cs": "podpažní tepna",
+  "csAlt": [
+   "tepna podpažní",
+   "podpaždní tepna",
+   "axilární tepna"
+  ],
+  "la": "Arteria axillaris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Prochází podpažní jamkou obklopená nervy pažní pleteně. Její tep lze nahmatat v podpaží.",
+  "from": "Pokračuje z podklíčkové tepny od zevního okraje 1. žebra.",
+  "supplies": "Rameno, okolí lopatky, boční stěnu hrudníku a celou horní končetinu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "thoraco-acromial-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Thoraco-acromial artery",
+  "cs": "torakoakromiální tepna",
+  "csAlt": [
+   "tepna torakoakromiální"
+  ],
+  "la": "Arteria thoracoacromialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Krátká tepna, která se pod klíční kostí dělí na větve pro prsní svaly a rameno.",
+  "from": "Z podpažní tepny.",
+  "supplies": "Prsní svaly, deltový sval a oblast nadpažku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lateral-thoracic-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Lateral thoracic artery",
+  "cs": "postranní hrudní tepna",
+  "csAlt": [
+   "zevní hrudní tepna"
+  ],
+  "la": "Arteria thoracica lateralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Sestupuje po boku hrudníku a u žen dává větve prsu.",
+  "from": "Z podpažní tepny.",
+  "supplies": "Boční stěnu hrudníku, přední pilovitý sval, prsní svaly a prs.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "subscapular-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Subscapular artery",
+  "cs": "podlopatková tepna",
+  "csAlt": [
+   "tepna podlopatková"
+  ],
+  "la": "Arteria subscapularis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Nejsilnější větev podpažní tepny, v modelu i s tepnou pro široký zádový sval a tepnou obkružující lopatku.",
+  "from": "Z podpažní tepny.",
+  "supplies": "Svaly kolem lopatky a široký sval zádový.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "circumflex-humeral-arteries",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Circumflex humeral arteries",
+  "cs": "tepny obkružující pažní kost",
+  "csAlt": [
+   "přední a zadní obkružující pažní tepna"
+  ],
+  "la": "Arteriae circumflexae humeri",
+  "laAlt": [
+   "arteria circumflexa anterior humeri",
+   "arteria circumflexa posterior humeri",
+   "arteria circumflexa humeri anterior",
+   "arteria circumflexa humeri posterior"
+  ],
+  "paired": true,
+  "fn": "Přední a zadní tepna obkružují horní konec pažní kosti. Zadní běží s podpažním nervem a může se poranit při zlomenině krčku pažní kosti.",
+  "from": "Z podpažní tepny.",
+  "supplies": "Deltový sval, ramenní kloub a hlavici pažní kosti.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "brachial-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Brachial artery",
+  "cs": "pažní tepna",
+  "csAlt": [
+   "tepna pažní",
+   "brachiální tepna"
+  ],
+  "la": "Arteria brachialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Běží po vnitřní straně paže do loketní jamky. Zde se poslouchá fonendoskopem při měření krevního tlaku a u kojenců se na paži hmatá její tep.",
+  "from": "Pokračuje z podpažní tepny.",
+  "supplies": "Paži a loketní kloub; v loketní jamce se dělí na vřetenní a loketní tepnu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "deep-brachial-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Deep brachial artery",
+  "cs": "hluboká pažní tepna",
+  "csAlt": [
+   "hluboká tepna paže"
+  ],
+  "la": "Arteria profunda brachii",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Obtáčí zezadu pažní kost spolu s vřetenním nervem. Při zlomenině střední části pažní kosti mohou být oba poraněny.",
+  "from": "Z pažní tepny.",
+  "supplies": "Trojhlavý sval pažní, pažní kost a okolí lokte.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "ulnar-collateral-arteries",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Ulnar collateral arteries",
+  "cs": "ulnární kolaterální tepny",
+  "csAlt": [
+   "loketní postranní tepny"
+  ],
+  "la": "Arteriae collaterales ulnares",
+  "laAlt": [
+   "arteria collateralis ulnaris superior",
+   "arteria collateralis ulnaris inferior"
+  ],
+  "paired": true,
+  "fn": "Horní a dolní tepna sestupují po vnitřní straně paže k lokti. Tvoří část cévní sítě, která udrží průtok krve i při ohnutém lokti.",
+  "from": "Z pažní tepny.",
+  "supplies": "Vnitřní stranu lokte a okolní svaly paže.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "radial-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Radial artery",
+  "cs": "vřetenní tepna",
+  "csAlt": [
+   "tepna vřetenní",
+   "radiální tepna"
+  ],
+  "la": "Arteria radialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Její tep se běžně hmatá na zápěstí na palcové straně. Odebírá se z ní krev na krevní plyny, zavádí se do ní arteriální kanyla a vede se jí katetrizace srdce.",
+  "from": "Z pažní tepny v loketní jamce.",
+  "supplies": "Palcovou stranu předloktí, zápěstí, palec a hluboký dlaňový oblouk.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ulnar-artery",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Ulnar artery",
+  "cs": "loketní tepna",
+  "csAlt": [
+   "tepna loketní",
+   "ulnární tepna"
+  ],
+  "la": "Arteria ulnaris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Běží na malíkové straně předloktí. Před odběrem z vřetenní tepny se zkouší, zda sama dokáže prokrvit ruku (Allenův test).",
+  "from": "Z pažní tepny v loketní jamce.",
+  "supplies": "Malíkovou stranu předloktí, hluboké svaly předloktí a povrchový dlaňový oblouk.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "interosseous-arteries-of-forearm",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Interosseous arteries of forearm",
+  "cs": "mezikostní tepny předloktí",
+  "csAlt": [],
+  "la": "Arteriae interosseae antebrachii",
+  "laAlt": [
+   "arteria interossea communis",
+   "arteria interossea posterior",
+   "arteria interossea recurrens"
+  ],
+  "paired": true,
+  "fn": "Běží podél vazivové blány mezi vřetenní a loketní kostí. V modelu je společná a zadní mezikostní tepna a zpětná větev k lokti.",
+  "from": "Z loketní tepny.",
+  "supplies": "Hluboké svaly předloktí, natahovače ruky a prstů a okolí lokte.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "la"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "deep-palmar-arch",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Deep palmar arch",
+  "cs": "hluboký dlaňový oblouk",
+  "csAlt": [
+   "hluboký dlaňový tepenný oblouk"
+  ],
+  "la": "Arcus palmaris profundus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží hluboko pod šlachami na záprstních kostech, v modelu i s dlaňovými záprstními tepnami. Spolu s povrchovým obloukem zajišťuje dvojí přívod krve do ruky.",
+  "from": "Hlavně z vřetenní tepny, spojuje se s hlubokou větví loketní tepny.",
+  "supplies": "Hluboké svaly dlaně, záprstní kosti a část prstů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superficial-palmar-arch",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Superficial palmar arch",
+  "cs": "povrchový dlaňový oblouk",
+  "csAlt": [
+   "povrchový dlaňový tepenný oblouk"
+  ],
+  "la": "Arcus palmaris superficialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží pod dlaňovou vazivovou blánou a vydává tepny pro prsty.",
+  "from": "Hlavně z loketní tepny, obvykle se spojuje s větví vřetenní tepny.",
+  "supplies": "Dlaň a prsty.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "palmar-digital-arteries",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Palmar digital arteries",
+  "cs": "dlaňové prstové tepny",
+  "csAlt": [
+   "dlaňové tepny prstů"
+  ],
+  "la": "Arteriae digitales palmares",
+  "laAlt": [
+   "arteriae digitales palmares communes",
+   "arteriae digitales palmares propriae"
+  ],
+  "paired": true,
+  "fn": "Běží po obou stranách prstů. Spolu s nimi vedou nervy, ke kterým se píchá místní znecitlivění prstu.",
+  "from": "Hlavně z povrchového dlaňového oblouku.",
+  "supplies": "Prsty ruky včetně bříšek a nehtových lůžek.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "dorsal-arteries-of-hand",
+  "system": "arterial",
+  "group": "horni-koncetina",
+  "tissue": "artery",
+  "en": "Dorsal arteries of hand",
+  "cs": "hřbetní tepny ruky",
+  "csAlt": [],
+  "la": "Arteriae dorsales manus",
+  "laAlt": [
+   "rete carpale dorsale",
+   "arteriae metacarpeae dorsales",
+   "arteriae digitales dorsales manus"
+  ],
+  "paired": true,
+  "fn": "Skupina tenkých tepen: hřbetní síť zápěstí, hřbetní záprstní a prstové tepny.",
+  "from": "Z hřbetních větví vřetenní a loketní tepny v oblasti zápěstí.",
+  "supplies": "Hřbet ruky a hřbetní stranu prstů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "la"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "abdominal-aorta",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Abdominal aorta",
+  "cs": "břišní aorta",
+  "csAlt": [
+   "břišní srdečnice"
+  ],
+  "la": "Aorta abdominalis",
+  "laAlt": [
+   "pars abdominalis aortae"
+  ],
+  "paired": false,
+  "fn": "Sestupuje před páteří a ve výši 4. bederního obratle se dělí na společné kyčelní tepny. Je nejčastějším místem výdutě (aneuryzmatu) aorty.",
+  "from": "Pokračuje z hrudní aorty pod bránicí.",
+  "supplies": "Břišní orgány, břišní stěnu a přes kyčelní tepny pánev a dolní končetiny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "coeliac-trunk",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Coeliac trunk",
+  "cs": "útrobní kmen",
+  "csAlt": [
+   "celiakální kmen",
+   "břišní tepenný kmen"
+  ],
+  "la": "Truncus coeliacus",
+  "laAlt": [
+   "tripus Halleri"
+  ],
+  "paired": false,
+  "fn": "Krátký silný kmen, který se dělí na levou žaludeční, slezinnou a společnou jaterní tepnu.",
+  "from": "Z břišní aorty těsně pod bránicí.",
+  "supplies": "Žaludek, játra, žlučník, slezinu, část slinivky a dvanáctníku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": true
+ },
+ {
+  "id": "left-gastric-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Left gastric artery",
+  "cs": "levá žaludeční tepna",
+  "csAlt": [],
+  "la": "Arteria gastrica sinistra",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Nejtenčí z větví útrobního kmene, běží po malém zakřivení žaludku.",
+  "from": "Z útrobního kmene.",
+  "supplies": "Malé zakřivení žaludku a dolní část jícnu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "splenic-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Splenic artery",
+  "cs": "slezinná tepna",
+  "csAlt": [
+   "tepna slezinná"
+  ],
+  "la": "Arteria splenica",
+  "laAlt": [
+   "arteria lienalis"
+  ],
+  "paired": false,
+  "fn": "Vine se podél horního okraje slinivky břišní ke slezině.",
+  "from": "Z útrobního kmene.",
+  "supplies": "Slezinu, tělo a ocas slinivky a část žaludku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "common-hepatic-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Common hepatic artery",
+  "cs": "společná jaterní tepna",
+  "csAlt": [],
+  "la": "Arteria hepatica communis",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Vede doprava k játrům a dělí se na vlastní jaterní a gastroduodenální tepnu.",
+  "from": "Z útrobního kmene.",
+  "supplies": "Játra, žlučník, část žaludku, dvanáctník a hlavu slinivky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "proper-hepatic-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Proper hepatic artery",
+  "cs": "vlastní jaterní tepna",
+  "csAlt": [],
+  "la": "Arteria hepatica propria",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Přivádí do jater okysličenou krev. Většinu krve ale játra dostávají z vrátnicové žíly.",
+  "from": "Ze společné jaterní tepny.",
+  "supplies": "Játra a žlučník, větví také část žaludku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "gastroduodenal-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Gastroduodenal artery",
+  "cs": "gastroduodenální tepna",
+  "csAlt": [
+   "tepna gastroduodenální",
+   "žaludkodvanáctníková tepna"
+  ],
+  "la": "Arteria gastroduodenalis",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Probíhá za začátkem dvanáctníku. Při vředu dvanáctníku se může narušit a silně krvácet.",
+  "from": "Ze společné jaterní tepny.",
+  "supplies": "Část žaludku, dvanáctník a hlavu slinivky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pancreaticoduodenal-arteries",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Pancreaticoduodenal arteries",
+  "cs": "pankreatikoduodenální tepny",
+  "csAlt": [],
+  "la": "Arteriae pancreaticoduodenales",
+  "laAlt": [
+   "arteria pancreaticoduodenalis inferior"
+  ],
+  "paired": false,
+  "fn": "Obloukovitě obtáčejí hlavu slinivky podél dvanáctníku. V modelu je dolní pankreatikoduodenální tepna se svou přední větví.",
+  "from": "Dolní, zobrazená v modelu, z horní okružní tepny (horní z gastroduodenální tepny).",
+  "supplies": "Hlavu slinivky a dvanáctník.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-mesenteric-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Superior mesenteric artery",
+  "cs": "horní okružní tepna",
+  "csAlt": [
+   "horní mezenterická tepna"
+  ],
+  "la": "Arteria mesenterica superior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Hlavní tepna střeva, vede v závěsu tenkého střeva. Její náhlý uzávěr způsobí odumření střeva.",
+  "from": "Z břišní aorty těsně pod útrobním kmenem.",
+  "supplies": "Tenké střevo, slepé střevo s červovitým přívěskem, vzestupný a většinu příčného tračníku, část slinivky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "middle-colic-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Middle colic artery",
+  "cs": "střední tračníková tepna",
+  "csAlt": [
+   "střední kolická tepna"
+  ],
+  "la": "Arteria colica media",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Vede v závěsu příčného tračníku a spojuje se s pravou a levou tračníkovou tepnou.",
+  "from": "Z horní okružní tepny.",
+  "supplies": "Příčný tračník.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "right-colic-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Right colic artery",
+  "cs": "pravá tračníková tepna",
+  "csAlt": [
+   "pravá kolická tepna"
+  ],
+  "la": "Arteria colica dextra",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Vede doprava ke vzestupnému tračníku. U části lidí chybí nebo odstupuje společně s jinou tračníkovou tepnou.",
+  "from": "Z horní okružní tepny.",
+  "supplies": "Vzestupný tračník.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "ileocolic-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Ileocolic artery",
+  "cs": "ileokolická tepna",
+  "csAlt": [
+   "tepna ileokolická"
+  ],
+  "la": "Arteria ileocolica",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Míří do pravé kyčelní krajiny. Její větev pro červovitý přívěsek se podvazuje při jeho odstranění (apendektomii).",
+  "from": "Z horní okružní tepny.",
+  "supplies": "Konec kyčelníku, slepé střevo, červovitý přívěsek a začátek vzestupného tračníku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-suprarenal-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Inferior suprarenal artery",
+  "cs": "dolní nadledvinová tepna",
+  "csAlt": [
+   "dolní tepna nadledviny"
+  ],
+  "la": "Arteria suprarenalis inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Jedna ze tří tepen, které zásobují nadledvinu.",
+  "from": "Z ledvinové tepny.",
+  "supplies": "Nadledvinu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "renal-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Renal artery",
+  "cs": "ledvinová tepna",
+  "csAlt": [
+   "tepna ledvinová",
+   "ledvinná tepna",
+   "renální tepna"
+  ],
+  "la": "Arteria renalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přivádí do ledviny velké množství krve k filtraci. Její zúžení může způsobit vysoký krevní tlak.",
+  "from": "Z břišní aorty.",
+  "supplies": "Ledvinu, větvemi také nadledvinu a začátek močovodu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "testicular-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Testicular artery",
+  "cs": "varletní tepna",
+  "csAlt": [
+   "tepna varletní",
+   "tepna varlete"
+  ],
+  "la": "Arteria testicularis",
+  "laAlt": [
+   "arteria spermatica interna"
+  ],
+  "paired": true,
+  "fn": "Dlouhá tenká tepna, která sestupuje do pánve a tříselným kanálem do šourku.",
+  "from": "Z břišní aorty pod ledvinovými tepnami.",
+  "supplies": "Varle a nadvarle, cestou část močovodu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-mesenteric-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Inferior mesenteric artery",
+  "cs": "dolní okružní tepna",
+  "csAlt": [
+   "dolní mezenterická tepna"
+  ],
+  "la": "Arteria mesenterica inferior",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Zásobuje poslední úsek tlustého střeva. Pokračuje jako horní konečníková tepna.",
+  "from": "Z břišní aorty nad jejím rozdělením.",
+  "supplies": "Konec příčného tračníku, sestupný tračník, esovitou kličku a horní část konečníku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "left-colic-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Left colic artery",
+  "cs": "levá tračníková tepna",
+  "csAlt": [
+   "levá kolická tepna"
+  ],
+  "la": "Arteria colica sinistra",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Dělí se na vzestupnou a sestupnou větev podél sestupného tračníku.",
+  "from": "Z dolní okružní tepny.",
+  "supplies": "Sestupný tračník a oblast levého ohbí tračníku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "sigmoid-arteries",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Sigmoid arteries",
+  "cs": "tepny esovité kličky",
+  "csAlt": [
+   "esovité tepny"
+  ],
+  "la": "Arteriae sigmoideae",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Několik tepen, které vedou v závěsu esovité kličky a navzájem se spojují oblouky.",
+  "from": "Z dolní okružní tepny.",
+  "supplies": "Esovitou kličku tlustého střeva.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-anorectal-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Superior anorectal artery",
+  "cs": "horní konečníková tepna",
+  "csAlt": [
+   "horní rektální tepna"
+  ],
+  "la": "Arteria anorectalis superior",
+  "laAlt": [
+   "arteria rectalis superior"
+  ],
+  "paired": false,
+  "fn": "Sestupuje do malé pánve za konečník a větví se v jeho stěně.",
+  "from": "Pokračování dolní okružní tepny.",
+  "supplies": "Horní část konečníku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lumbar-arteries",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Lumbar arteries",
+  "cs": "bederní tepny",
+  "csAlt": [],
+  "la": "Arteriae lumbales",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Párové tepny, obvykle čtyři na každé straně. Odpovídají mezižeberním tepnám hrudníku.",
+  "from": "Z břišní aorty.",
+  "supplies": "Svaly zad, břišní stěnu, bederní obratle a část páteřního kanálu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-epigastric-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Superior epigastric artery",
+  "cs": "horní nadbřišková tepna",
+  "csAlt": [
+   "horní epigastrická tepna"
+  ],
+  "la": "Arteria epigastrica superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Sestupuje v pochvě přímého svalu břišního a spojuje se s dolní nadbřiškovou tepnou.",
+  "from": "Pokračování vnitřní hrudní tepny.",
+  "supplies": "Horní část přímého svalu břišního a přilehlou břišní stěnu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-epigastric-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Inferior epigastric artery",
+  "cs": "dolní nadbřišková tepna",
+  "csAlt": [
+   "dolní epigastrická tepna"
+  ],
+  "la": "Arteria epigastrica inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Stoupá po zadní ploše přímého svalu břišního. Je třeba se jí vyhnout při punkcích břicha a laparoskopických vpiších.",
+  "from": "Ze zevní kyčelní tepny nad tříselným vazem.",
+  "supplies": "Dolní část přímého svalu břišního a přední břišní stěnu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superficial-epigastric-artery",
+  "system": "arterial",
+  "group": "bricho",
+  "tissue": "artery",
+  "en": "Superficial epigastric artery",
+  "cs": "povrchová nadbřišková tepna",
+  "csAlt": [
+   "povrchová epigastrická tepna"
+  ],
+  "la": "Arteria epigastrica superficialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Tenká tepna, která stoupá v podkoží od třísla směrem k pupku.",
+  "from": "Ze stehenní tepny pod tříselným vazem.",
+  "supplies": "Kůži a podkoží dolní části břicha.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "common-iliac-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "Common iliac artery",
+  "cs": "společná kyčelní tepna",
+  "csAlt": [],
+  "la": "Arteria iliaca communis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vzniká rozdělením břišní aorty a sama se dělí na zevní a vnitřní kyčelní tepnu.",
+  "from": "Z břišní aorty ve výši 4. bederního obratle.",
+  "supplies": "Pánev, hýždě a dolní končetinu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "external-iliac-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "External iliac artery",
+  "cs": "zevní kyčelní tepna",
+  "csAlt": [],
+  "la": "Arteria iliaca externa",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hlavní přívod krve pro dolní končetinu. Pod tříselným vazem se mění ve stehenní tepnu.",
+  "from": "Ze společné kyčelní tepny.",
+  "supplies": "Dolní končetinu a část přední břišní stěny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "internal-iliac-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "Internal iliac artery",
+  "cs": "vnitřní kyčelní tepna",
+  "csAlt": [],
+  "la": "Arteria iliaca interna",
+  "laAlt": [
+   "arteria hypogastrica"
+  ],
+  "paired": true,
+  "fn": "Hlavní tepna pánve, dělí se na přední a zadní kmen.",
+  "from": "Ze společné kyčelní tepny.",
+  "supplies": "Orgány pánve, hýždě, hráz, zevní pohlavní orgány a vnitřní stranu stehna.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "median-sacral-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "Median sacral artery",
+  "cs": "střední křížová tepna",
+  "csAlt": [],
+  "la": "Arteria sacralis mediana",
+  "laAlt": [
+   "arteria sacralis media"
+  ],
+  "paired": false,
+  "fn": "Tenká nepárová tepna, která sestupuje středem přední plochy křížové kosti.",
+  "from": "Ze zadní strany břišní aorty u jejího rozdělení.",
+  "supplies": "Oblast křížové kosti a kostrče a zadní stěnu konečníku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "iliolumbar-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "Iliolumbar artery",
+  "cs": "iliolumbální tepna",
+  "csAlt": [
+   "tepna iliolumbální"
+  ],
+  "la": "Arteria iliolumbalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Stoupá zpět z pánve do kyčelní jámy a k bederní páteři.",
+  "from": "Z vnitřní kyčelní tepny (zadní kmen).",
+  "supplies": "Velký bederní a kyčelní sval, kyčelní kost a dolní bederní páteř.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-gluteal-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "Superior gluteal artery",
+  "cs": "horní hýžďová tepna",
+  "csAlt": [],
+  "la": "Arteria glutea superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Největší větev vnitřní kyčelní tepny. Z pánve vystupuje nad hruškovitým svalem.",
+  "from": "Z vnitřní kyčelní tepny (zadní kmen).",
+  "supplies": "Hýžďové svaly, hlavně střední a malý, a kyčelní kloub.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-gluteal-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "Inferior gluteal artery",
+  "cs": "dolní hýžďová tepna",
+  "csAlt": [],
+  "la": "Arteria glutea inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Z pánve vystupuje pod hruškovitým svalem blízko sedacího nervu. Kvůli cévám a nervům v této oblasti se nitrosvalové injekce dávají do horního zevního kvadrantu hýždě.",
+  "from": "Z vnitřní kyčelní tepny (přední kmen).",
+  "supplies": "Velký sval hýžďový a horní část zadní strany stehna.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "obturator-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "Obturator artery",
+  "cs": "obturatorní tepna",
+  "csAlt": [
+   "tepna obturatorní",
+   "obturátorová tepna"
+  ],
+  "la": "Arteria obturatoria",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Opouští pánev ucpaným otvorem spolu se stejnojmenným nervem.",
+  "from": "Obvykle z vnitřní kyčelní tepny (přední kmen).",
+  "supplies": "Přitahovače stehna a okolí kyčelního kloubu, malou větví i hlavici stehenní kosti.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "internal-pudendal-artery",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "Internal pudendal artery",
+  "cs": "vnitřní stydká tepna",
+  "csAlt": [],
+  "la": "Arteria pudendalis interna",
+  "laAlt": [
+   "arteria pudenda interna"
+  ],
+  "paired": true,
+  "fn": "Vede do hráze podél sedací kosti, v modelu i s tepnami penisu. Její větve zajišťují krev potřebnou k erekci.",
+  "from": "Z vnitřní kyčelní tepny (přední kmen).",
+  "supplies": "Hráz, zevní pohlavní orgány, svěrač a okolí řitního otvoru.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "external-pudendal-arteries",
+  "system": "arterial",
+  "group": "panev",
+  "tissue": "artery",
+  "en": "External pudendal arteries",
+  "cs": "zevní stydké tepny",
+  "csAlt": [],
+  "la": "Arteriae pudendales externae",
+  "laAlt": [
+   "arteria pudendalis externa superficialis",
+   "arteria pudendalis externa profunda",
+   "arteriae pudendae externae"
+  ],
+  "paired": true,
+  "fn": "Povrchová a hluboká tepna, které z horní části stehna směřují k zevním pohlavním orgánům.",
+  "from": "Ze stehenní tepny.",
+  "supplies": "Kůži třísla, šourek (u žen velké stydké pysky) a kůži nad sponou stydkou.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "femoral-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Femoral artery",
+  "cs": "stehenní tepna",
+  "csAlt": [
+   "tepna stehenní",
+   "femorální tepna"
+  ],
+  "la": "Arteria femoralis",
+  "laAlt": [
+   "arteria femoralis superficialis",
+   "arteria femoralis communis"
+  ],
+  "paired": true,
+  "fn": "Její tep se hmatá v třísle uprostřed pod tříselným vazem, zevně od stehenní žíly. Používá se k zavádění katétrů a při krvácení z končetiny ji lze v třísle stlačit.",
+  "from": "Pokračuje ze zevní kyčelní tepny pod tříselným vazem.",
+  "supplies": "Stehno a celou dolní končetinu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "deep-femoral-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Deep femoral artery",
+  "cs": "hluboká stehenní tepna",
+  "csAlt": [
+   "hluboká tepna stehna"
+  ],
+  "la": "Arteria profunda femoris",
+  "laAlt": [
+   "arteria femoralis profunda"
+  ],
+  "paired": true,
+  "fn": "Největší větev stehenní tepny a hlavní zdroj krve pro svaly stehna. Při uzávěru stehenní tepny pomáhá udržet prokrvení končetiny.",
+  "from": "Ze stehenní tepny několik centimetrů pod tříselným vazem.",
+  "supplies": "Svaly stehna, stehenní kost a kyčelní kloub.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "circumflex-femoral-arteries",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Circumflex femoral arteries",
+  "cs": "tepny obkružující stehenní kost",
+  "csAlt": [
+   "vnitřní a zevní obkružující stehenní tepna"
+  ],
+  "la": "Arteriae circumflexae femoris",
+  "laAlt": [
+   "arteria circumflexa medialis femoris",
+   "arteria circumflexa lateralis femoris",
+   "arteria circumflexa femoris medialis",
+   "arteria circumflexa femoris lateralis"
+  ],
+  "paired": true,
+  "fn": "Vnitřní a zevní tepna obkružují horní konec stehenní kosti. Při zlomenině krčku se mohou poškodit jejich větve pro hlavici, která pak odumírá.",
+  "from": "Obvykle z hluboké stehenní tepny, někdy přímo ze stehenní tepny.",
+  "supplies": "Hlavici a krček stehenní kosti, kyčelní kloub a svaly stehna.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "perforating-femoral-arteries",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Perforating femoral arteries",
+  "cs": "perforující stehenní tepny",
+  "csAlt": [
+   "probodávající tepny stehna"
+  ],
+  "la": "Arteriae perforantes femoris",
+  "laAlt": [
+   "arteriae perforantes"
+  ],
+  "paired": true,
+  "fn": "Obvykle tři tepny, které prostupují úpony přitahovačů na zadní stranu stehna.",
+  "from": "Z hluboké stehenní tepny.",
+  "supplies": "Svaly zadní strany stehna, přitahovače a stehenní kost.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "popliteal-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Popliteal artery",
+  "cs": "zákolenní tepna",
+  "csAlt": [
+   "tepna zákolenní",
+   "podkolenní tepna",
+   "popliteální tepna"
+  ],
+  "la": "Arteria poplitea",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží hluboko v zákolenní jámě, tep se hmatá při mírně pokrčeném koleni. Může se poranit při vykloubení kolena.",
+  "from": "Pokračuje ze stehenní tepny.",
+  "supplies": "Koleno, bérec a nohu; dělí se na přední a zadní holenní tepnu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "genicular-arteries",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Genicular arteries",
+  "cs": "kolenní tepny",
+  "csAlt": [
+   "tepny kolena"
+  ],
+  "la": "Arteriae genus",
+  "laAlt": [
+   "arteria superior lateralis genus",
+   "arteria superior medialis genus",
+   "arteria media genus",
+   "arteria inferior lateralis genus",
+   "arteria inferior medialis genus",
+   "rete patellare"
+  ],
+  "paired": true,
+  "fn": "Pět tepen kolem kolena, které se vpředu spojují v síť kolem čéšky. Síť pomáhá udržet průtok krve při ohnutí kolena.",
+  "from": "Ze zákolenní tepny.",
+  "supplies": "Kolenní kloub, čéšku a zkřížené vazy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "anterior-tibial-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Anterior tibial artery",
+  "cs": "přední holenní tepna",
+  "csAlt": [
+   "přední bércová tepna"
+  ],
+  "la": "Arteria tibialis anterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Přechází na přední stranu bérce a sestupuje mezi svaly k hlezennímu kloubu. Na nártu pokračuje jako hřbetní tepna nohy.",
+  "from": "Ze zákolenní tepny.",
+  "supplies": "Přední stranu bérce a hřbet nohy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "posterior-tibial-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Posterior tibial artery",
+  "cs": "zadní holenní tepna",
+  "csAlt": [
+   "zadní bércová tepna"
+  ],
+  "la": "Arteria tibialis posterior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Sestupuje hluboko v lýtku. Její tep se hmatá za vnitřním kotníkem, což je důležité při kontrole prokrvení nohy, například u diabetiků.",
+  "from": "Ze zákolenní tepny.",
+  "supplies": "Zadní stranu bérce a chodidlo.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fibular-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Fibular artery",
+  "cs": "lýtková tepna",
+  "csAlt": [
+   "tepna lýtková",
+   "fibulární tepna",
+   "peroneální tepna"
+  ],
+  "la": "Arteria fibularis",
+  "laAlt": [
+   "arteria peronea"
+  ],
+  "paired": true,
+  "fn": "Sestupuje hluboko v lýtku podél lýtkové kosti k zevnímu kotníku a patě.",
+  "from": "Ze zadní holenní tepny.",
+  "supplies": "Hluboké a boční svaly bérce, lýtkovou kost a zevní stranu paty.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "dorsalis-pedis-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Dorsalis pedis artery",
+  "cs": "hřbetní tepna nohy",
+  "csAlt": [
+   "tepna hřbetu nohy"
+  ],
+  "la": "Arteria dorsalis pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Její tep se hmatá na nártu zevně od šlachy natahovače palce. Kontroluje se při ischemické chorobě dolních končetin a u nohy v sádře, u části lidí ale hmatná není.",
+  "from": "Pokračuje z přední holenní tepny.",
+  "supplies": "Hřbet nohy a prsty, hlubokou větví se napojuje na oblouk chodidla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "dorsal-arteries-of-foot",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Dorsal arteries of foot",
+  "cs": "hřbetní tepny nártu a prstů",
+  "csAlt": [
+   "hřbetní nártní a prstové tepny nohy"
+  ],
+  "la": "Arteriae dorsales pedis",
+  "laAlt": [
+   "arteria tarsea lateralis",
+   "arteria arcuata pedis",
+   "arteriae metatarseae dorsales",
+   "arteriae digitales dorsales pedis",
+   "arteria plantaris profunda"
+  ],
+  "paired": true,
+  "fn": "Skupina větví na hřbetu nohy: boční zánártní, oblouková, hřbetní nártní a prstové tepny a hluboká spojka do chodidla.",
+  "from": "Z hřbetní tepny nohy.",
+  "supplies": "Hřbet nohy a hřbetní stranu prstů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "la"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "medial-plantar-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Medial plantar artery",
+  "cs": "vnitřní chodidlová tepna",
+  "csAlt": [
+   "vnitřní plosková tepna",
+   "mediální plantární tepna"
+  ],
+  "la": "Arteria plantaris medialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Slabší z obou tepen chodidla, běží po palcové straně.",
+  "from": "Ze zadní holenní tepny za vnitřním kotníkem.",
+  "supplies": "Svaly a kůži palcové strany chodidla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lateral-plantar-artery",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Lateral plantar artery",
+  "cs": "zevní chodidlová tepna",
+  "csAlt": [
+   "zevní plosková tepna",
+   "laterální plantární tepna"
+  ],
+  "la": "Arteria plantaris lateralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Silnější z obou tepen chodidla. Směřuje k malíkové straně a stáčí se do tepenného oblouku chodidla.",
+  "from": "Ze zadní holenní tepny za vnitřním kotníkem.",
+  "supplies": "Svaly a kůži chodidla, hlavně malíkové strany, a prsty.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "plantar-arch",
+  "system": "arterial",
+  "group": "dolni-koncetina",
+  "tissue": "artery",
+  "en": "Plantar arch",
+  "cs": "tepenný oblouk chodidla",
+  "csAlt": [
+   "chodidlový oblouk",
+   "ploskový oblouk"
+  ],
+  "la": "Arcus plantaris",
+  "laAlt": [
+   "arcus plantaris profundus"
+  ],
+  "paired": true,
+  "fn": "Příčný oblouk hluboko v chodidle, v modelu i s nártními a prstovými tepnami. Spojuje cévy chodidla a hřbetu nohy.",
+  "from": "Ze zevní chodidlové tepny, spojuje se s hlubokou větví hřbetní tepny nohy.",
+  "supplies": "Přední část chodidla a prsty nohy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ }
+]

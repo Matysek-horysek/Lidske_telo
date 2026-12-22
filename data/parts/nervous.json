@@ -1,0 +1,2203 @@
+[
+ {
+  "id": "frontal-lobe",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Frontal lobe",
+  "cs": "čelní lalok",
+  "csAlt": [
+   "frontální lalok"
+  ],
+  "la": "Lobus frontalis",
+  "laAlt": [],
+  "color": "#f4a6a0",
+  "paired": true,
+  "fn": "Řídí volní pohyb, plánování, rozhodování a chování. Většinou v levém čelním laloku leží Brocovo centrum, které řídí tvorbu řeči.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "precentral-gyrus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Precentral gyrus",
+  "cs": "precentrální závit",
+  "csAlt": [
+   "předcentrální závit",
+   "motorická kůra",
+   "primární motorická kůra"
+  ],
+  "la": "Gyrus precentralis",
+  "laAlt": [],
+  "color": "#e36a63",
+  "paired": true,
+  "fn": "Hlavní motorická oblast kůry, vychází odtud povel k volním pohybům. Každá hemisféra ovládá hlavně opačnou polovinu těla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "central-sulcus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Central sulcus",
+  "cs": "centrální rýha",
+  "csAlt": [
+   "středová rýha",
+   "Rolandova rýha"
+  ],
+  "la": "Sulcus centralis",
+  "laAlt": [],
+  "color": "#56657a",
+  "paired": true,
+  "fn": "Odděluje čelní lalok od temenního. Před ní leží motorická a za ní senzitivní oblast kůry.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "postcentral-gyrus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Postcentral gyrus",
+  "cs": "postcentrální závit",
+  "csAlt": [
+   "senzitivní kůra",
+   "primární senzitivní kůra"
+  ],
+  "la": "Gyrus postcentralis",
+  "laAlt": [],
+  "color": "#6fa8dc",
+  "paired": true,
+  "fn": "Hlavní senzitivní oblast kůry, zpracovává dotek, tlak, bolest, teplo a polohocit z opačné poloviny těla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "parietal-lobe",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Parietal lobe",
+  "cs": "temenní lalok",
+  "csAlt": [
+   "parietální lalok"
+  ],
+  "la": "Lobus parietalis",
+  "laAlt": [],
+  "color": "#a9d18e",
+  "paired": true,
+  "fn": "Zpracovává tělové vjemy a orientaci v prostoru. Podílí se také na čtení, psaní a počítání.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "temporal-lobe",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Temporal lobe",
+  "cs": "spánkový lalok",
+  "csAlt": [
+   "temporální lalok"
+  ],
+  "la": "Lobus temporalis",
+  "laAlt": [],
+  "color": "#f7cf7a",
+  "paired": true,
+  "fn": "Je v něm sluchová kůra a podílí se na paměti a emocích. Většinou v levém spánkovém laloku leží Wernickeovo centrum pro porozumění řeči.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "occipital-lobe",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Occipital lobe",
+  "cs": "týlní lalok",
+  "csAlt": [
+   "okcipitální lalok"
+  ],
+  "la": "Lobus occipitalis",
+  "laAlt": [],
+  "color": "#c3a6e0",
+  "paired": true,
+  "fn": "Je v něm zraková kůra, která zpracovává obraz přicházející z očí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "insula",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Insula",
+  "cs": "ostrovní lalok",
+  "csAlt": [
+   "inzula",
+   "ostrov",
+   "Reilův ostrov"
+  ],
+  "la": "Insula",
+  "laAlt": [
+   "Lobus insularis"
+  ],
+  "color": "#7fc8c2",
+  "paired": true,
+  "fn": "Část kůry skrytá v hloubce boční rýhy pod čelním, temenním a spánkovým lalokem. Podílí se na vnímání chuti, bolesti a vnitřních orgánů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "cingulate-gyrus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Cingulate gyrus",
+  "cs": "cingulární závit",
+  "csAlt": [
+   "gyrus cinguli",
+   "pletencový závit",
+   "opaskový závit"
+  ],
+  "la": "Gyrus cinguli",
+  "laAlt": [],
+  "color": "#f0a868",
+  "paired": true,
+  "fn": "Obloukovitý závit na vnitřní ploše hemisféry nad kalózním tělesem. Patří k limbickému systému, podílí se na emocích, motivaci a vnímání bolesti.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "hippocampus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Hippocampus",
+  "cs": "hipokampus",
+  "csAlt": [
+   "hippocampus"
+  ],
+  "la": "Hippocampus",
+  "laAlt": [],
+  "color": "#4db6ac",
+  "paired": true,
+  "fn": "Část limbického systému v hloubce spánkového laloku. Je nezbytný pro ukládání nových vzpomínek a pro prostorovou paměť.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "amygdaloid-body",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Amygdaloid body",
+  "cs": "mandlové jádro",
+  "csAlt": [
+   "amygdala",
+   "mandlové těleso"
+  ],
+  "la": "Corpus amygdaloideum",
+  "laAlt": [
+   "Amygdala"
+  ],
+  "color": "#ec6f9a",
+  "paired": true,
+  "fn": "Skupina jader na předním konci hipokampu ve spánkovém laloku. Podílí se na emocích, hlavně na strachu, a na emoční paměti.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "corpus-callosum",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Corpus callosum",
+  "cs": "kalózní těleso",
+  "csAlt": [
+   "kalozní těleso",
+   "mozkový trámec",
+   "corpus callosum"
+  ],
+  "la": "Corpus callosum",
+  "laAlt": [],
+  "color": "#f6e7c1",
+  "paired": false,
+  "fn": "Největší spojení pravé a levé mozkové hemisféry, tvoří ho bílá hmota.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fornix",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Fornix",
+  "cs": "mozková klenba",
+  "csAlt": [
+   "klenba",
+   "fornix"
+  ],
+  "la": "Fornix",
+  "laAlt": [],
+  "color": "#dba62c",
+  "paired": true,
+  "fn": "Svazek nervových vláken pod kalózním tělesem. Spojuje hipokampus s bradavkovými tělesy a dalšími částmi limbického systému.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "caudate-nucleus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Caudate nucleus",
+  "cs": "ocasaté jádro",
+  "csAlt": [],
+  "la": "Nucleus caudatus",
+  "laAlt": [],
+  "color": "#7986cb",
+  "paired": true,
+  "fn": "Jedno z bazálních ganglií, leží podél postranní mozkové komory. Podílí se na řízení a plánování pohybů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lentiform-nucleus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Lentiform nucleus",
+  "cs": "čočkovité jádro",
+  "csAlt": [
+   "putamen",
+   "globus pallidus"
+  ],
+  "la": "Nucleus lentiformis",
+  "laAlt": [],
+  "color": "#9ccc65",
+  "paired": true,
+  "fn": "Patří k bazálním gangliím, skládá se z putamen a globus pallidus. Pomáhá řídit pohyby a svalové napětí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lateral-ventricle",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Lateral ventricle",
+  "cs": "postranní mozková komora",
+  "csAlt": [
+   "postranní komora",
+   "boční mozková komora"
+  ],
+  "la": "Ventriculus lateralis",
+  "laAlt": [],
+  "color": "#4a90d9",
+  "paired": true,
+  "fn": "Dutina uvnitř mozkové hemisféry vyplněná mozkomíšním mokem. Je propojená s třetí mozkovou komorou.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "third-ventricle",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Third ventricle",
+  "cs": "třetí mozková komora",
+  "csAlt": [
+   "III. mozková komora"
+  ],
+  "la": "Ventriculus tertius",
+  "laAlt": [],
+  "color": "#2c66b0",
+  "paired": false,
+  "fn": "Úzká štěrbina mezi pravým a levým talamem, vyplněná mozkomíšním mokem. Se čtvrtou komorou ji spojuje mokovod (Sylviův kanálek).",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "fourth-ventricle",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Fourth ventricle",
+  "cs": "čtvrtá mozková komora",
+  "csAlt": [
+   "IV. mozková komora"
+  ],
+  "la": "Ventriculus quartus",
+  "laAlt": [],
+  "color": "#6bb5e8",
+  "paired": false,
+  "fn": "Leží mezi mozkovým kmenem a mozečkem. Mozkomíšní mok z ní odtéká do prostoru pod pavučnicí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "choroid-plexus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Choroid plexus",
+  "cs": "cévnatá pleteň",
+  "csAlt": [
+   "chorioidální plexus",
+   "cévnatá pleteň mozkových komor"
+  ],
+  "la": "Plexus chorioideus",
+  "laAlt": [
+   "Plexus choroideus"
+  ],
+  "color": "#d1495b",
+  "paired": true,
+  "fn": "Síť vlásečnic v mozkových komorách, která tvoří mozkomíšní mok.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "thalamus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Thalamus",
+  "cs": "talamus",
+  "csAlt": [
+   "thalamus"
+  ],
+  "la": "Thalamus",
+  "laAlt": [],
+  "color": "#b57edc",
+  "paired": true,
+  "fn": "Párové vejčité jádro mezimozku po stranách třetí komory. Přepojuje většinu smyslových informací na cestě do mozkové kůry (kromě čichu).",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "hypothalamus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Hypothalamus",
+  "cs": "hypotalamus",
+  "csAlt": [
+   "hypothalamus",
+   "podhrbolí"
+  ],
+  "la": "Hypothalamus",
+  "laAlt": [],
+  "color": "#ff8a65",
+  "paired": false,
+  "fn": "Spodní část mezimozku nad podvěskem mozkovým. Řídí tělesnou teplotu, hlad, žízeň, spánek a činnost hypofýzy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "habenula",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Habenula",
+  "cs": "habenula",
+  "csAlt": [],
+  "la": "Habenula",
+  "laAlt": [],
+  "color": "#8d6e63",
+  "paired": false,
+  "fn": "Drobná část mezimozku u šišinky. Spojuje limbický systém s mozkovým kmenem.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "mamillary-body",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Mamillary body",
+  "cs": "bradavkové těleso",
+  "csAlt": [
+   "mamilární těleso"
+  ],
+  "la": "Corpus mammillare",
+  "laAlt": [
+   "Corpus mamillare"
+  ],
+  "color": "#ffd54f",
+  "paired": true,
+  "fn": "Drobný párový hrbolek na spodině mezimozku. Patří k limbickému systému a podílí se na paměti.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "geniculate-bodies",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Geniculate bodies",
+  "cs": "kolínkovitá tělesa",
+  "csAlt": [
+   "kolínkatá tělesa",
+   "metathalamus",
+   "zevní a vnitřní kolínkovité těleso"
+  ],
+  "la": "Corpora geniculata",
+  "laAlt": [
+   "Metathalamus",
+   "Corpus geniculatum laterale",
+   "Corpus geniculatum mediale"
+  ],
+  "color": "#5c9ead",
+  "paired": true,
+  "fn": "Přepojovací místa pod zadní částí talamu. Zevní těleso patří ke zrakové dráze, vnitřní ke sluchové.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "midbrain",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Midbrain",
+  "cs": "střední mozek",
+  "csAlt": [
+   "mezencefalon",
+   "mesencephalon"
+  ],
+  "la": "Mesencephalon",
+  "laAlt": [],
+  "color": "#e58fb0",
+  "paired": true,
+  "fn": "Nejvyšší část mozkového kmene. Vedou jím dráhy mezi mozkem a míchou a řídí se v něm pohyby očí a reakce zornic.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "colliculi-of-midbrain",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Colliculi of midbrain",
+  "cs": "čtverohrbolí",
+  "csAlt": [
+   "hrbolky středního mozku",
+   "horní a dolní hrbolek"
+  ],
+  "la": "Colliculus superior et colliculus inferior",
+  "laAlt": [
+   "Lamina tecti",
+   "Lamina quadrigemina",
+   "Corpora quadrigemina"
+  ],
+  "color": "#a35bb5",
+  "paired": true,
+  "fn": "Čtyři hrbolky na zadní straně středního mozku. Horní pár slouží zrakovým reflexům, dolní pár patří ke sluchové dráze.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "red-nucleus",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Red nucleus",
+  "cs": "červené jádro",
+  "csAlt": [],
+  "la": "Nucleus ruber",
+  "laAlt": [],
+  "color": "#c62828",
+  "paired": true,
+  "fn": "Párové jádro ve středním mozku. Podílí se na řízení svalového napětí a pohybů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pons",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Pons",
+  "cs": "Varolův most",
+  "csAlt": [
+   "most",
+   "mozkový most"
+  ],
+  "la": "Pons",
+  "laAlt": [
+   "Pons Varoli"
+  ],
+  "color": "#e39a5f",
+  "paired": true,
+  "fn": "Střední část mozkového kmene mezi středním mozkem a prodlouženou míchou. Spojuje mozek s mozečkem a podílí se na řízení dýchání.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "medulla-oblongata",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Medulla oblongata",
+  "cs": "prodloužená mícha",
+  "csAlt": [],
+  "la": "Medulla oblongata",
+  "laAlt": [
+   "Bulbus",
+   "Myelencephalon"
+  ],
+  "color": "#c3cf6a",
+  "paired": true,
+  "fn": "Dolní část mozkového kmene, která přechází v míchu. Jsou v ní životně důležitá centra pro dýchání, srdeční činnost a krevní tlak.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "cerebellar-hemisphere",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Cerebellar hemisphere",
+  "cs": "mozečková hemisféra",
+  "csAlt": [
+   "hemisféra mozečku",
+   "mozeček",
+   "polokoule mozečku"
+  ],
+  "la": "Hemisphaerium cerebelli",
+  "laAlt": [
+   "Hemispherium cerebelli",
+   "Cerebellum"
+  ],
+  "color": "#7ec4cf",
+  "paired": true,
+  "fn": "Postranní část mozečku. Zajišťuje přesnost a souhru pohybů na stejné straně těla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vermis-of-cerebellum",
+  "system": "nervous",
+  "group": "mozek",
+  "tissue": "nerve",
+  "en": "Vermis of cerebellum",
+  "cs": "mozečkový červ",
+  "csAlt": [
+   "červ mozečku",
+   "mozeček"
+  ],
+  "la": "Vermis cerebelli",
+  "laAlt": [],
+  "color": "#3f8fa3",
+  "paired": false,
+  "fn": "Střední část mozečku mezi oběma hemisférami. Podílí se na udržování rovnováhy a vzpřímeného postoje.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "olfactory-nerve-i",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Olfactory nerve (I)",
+  "cs": "čichový nerv",
+  "csAlt": [
+   "I. mozkový nerv",
+   "první mozkový nerv"
+  ],
+  "la": "Nervus olfactorius (I)",
+  "laAlt": [
+   "Nervi olfactorii"
+  ],
+  "paired": true,
+  "fn": "Smyslový nerv, vede čichové vjemy ze sliznice horní části nosní dutiny do mozku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "optic-nerve-ii",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Optic nerve (II)",
+  "cs": "zrakový nerv",
+  "csAlt": [
+   "II. mozkový nerv",
+   "druhý mozkový nerv"
+  ],
+  "la": "Nervus opticus (II)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Smyslový nerv, vede zrakové vjemy ze sítnice do mozku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "optic-chiasm-and-tract",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Optic chiasm and tract",
+  "cs": "zrakové křížení a zrakový trakt",
+  "csAlt": [
+   "chiasma opticum",
+   "zrakové křížení",
+   "překřížení zrakových nervů"
+  ],
+  "la": "Chiasma opticum et tractus opticus",
+  "laAlt": [
+   "Chiasma opticum",
+   "Tractus opticus"
+  ],
+  "color": "#f2c14e",
+  "paired": true,
+  "fn": "V křížení nad podvěskem mozkovým přechází část zrakových vláken na opačnou stranu. Zrakový trakt pak vede vjemy dál k zevnímu kolínkovitému tělesu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "oculomotor-nerve-iii",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Oculomotor nerve (III)",
+  "cs": "okohybný nerv",
+  "csAlt": [
+   "III. mozkový nerv",
+   "třetí mozkový nerv"
+  ],
+  "la": "Nervus oculomotorius (III)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorický nerv, ovládá většinu okohybných svalů a zvedá horní víčko. Parasympatická vlákna zužují zornici a zaostřují čočku na blízko.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "trochlear-nerve-iv",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Trochlear nerve (IV)",
+  "cs": "kladkový nerv",
+  "csAlt": [
+   "IV. mozkový nerv",
+   "čtvrtý mozkový nerv"
+  ],
+  "la": "Nervus trochlearis (IV)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorický nerv pro horní šikmý sval oka. Pomáhá stáčet oko dolů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "trigeminal-nerve-v",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Trigeminal nerve (V)",
+  "cs": "trojklaný nerv",
+  "csAlt": [
+   "V. mozkový nerv",
+   "pátý mozkový nerv",
+   "trigeminus"
+  ],
+  "la": "Nervus trigeminus (V)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Smíšený nerv se třemi větvemi: oční, horní čelistní a dolní čelistní. Vede cit z obličeje a ovládá žvýkací svaly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ophthalmic-nerve",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Ophthalmic nerve",
+  "cs": "oční nerv",
+  "csAlt": [
+   "první větev trojklaného nervu",
+   "V/1"
+  ],
+  "la": "Nervus ophthalmicus",
+  "laAlt": [
+   "Nervus ophthalmicus (V/1)",
+   "Nervus ophthalmicus (Va)"
+  ],
+  "paired": true,
+  "fn": "První větev trojklaného nervu, senzitivní. Vede cit z čela, horního víčka, oka včetně rohovky a hřbetu nosu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "maxillary-nerve",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Maxillary nerve",
+  "cs": "horní čelistní nerv",
+  "csAlt": [
+   "nerv horní čelisti",
+   "druhá větev trojklaného nervu",
+   "V/2"
+  ],
+  "la": "Nervus maxillaris",
+  "laAlt": [
+   "Nervus maxillaris (V/2)",
+   "Nervus maxillaris (Vb)"
+  ],
+  "paired": true,
+  "fn": "Druhá větev trojklaného nervu, senzitivní. Vede cit ze střední části obličeje, horních zubů, patra a nosní dutiny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "mandibular-nerve",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Mandibular nerve",
+  "cs": "dolní čelistní nerv",
+  "csAlt": [
+   "nerv dolní čelisti",
+   "třetí větev trojklaného nervu",
+   "V/3"
+  ],
+  "la": "Nervus mandibularis",
+  "laAlt": [
+   "Nervus mandibularis (V/3)",
+   "Nervus mandibularis (Vc)"
+  ],
+  "paired": true,
+  "fn": "Třetí větev trojklaného nervu, smíšená. Ovládá žvýkací svaly a vede cit z dolní části obličeje, dolních zubů a jazyka.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inferior-alveolar-nerve",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Inferior alveolar nerve",
+  "cs": "dolní alveolární nerv",
+  "csAlt": [
+   "dolní zubní nerv",
+   "dolní dásňový nerv"
+  ],
+  "la": "Nervus alveolaris inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Větev dolního čelistního nervu, prochází kanálem dolní čelisti. Vede cit z dolních zubů, dásní, brady a dolního rtu; zubní lékař ho znecitlivuje při ošetření dolních zubů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lingual-nerve",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Lingual nerve",
+  "cs": "jazykový nerv",
+  "csAlt": [
+   "lingvální nerv"
+  ],
+  "la": "Nervus lingualis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Větev dolního čelistního nervu, vede cit z předních dvou třetin jazyka. Připojuje se k ní bubínková struna s chuťovými vlákny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "chorda-tympani",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Chorda tympani",
+  "cs": "bubínková struna",
+  "csAlt": [
+   "struna bubínková"
+  ],
+  "la": "Chorda tympani",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Větev lícního nervu, prochází středoušní dutinou. Vede chuť z předních dvou třetin jazyka a podněcuje podčelistní a podjazykovou slinnou žlázu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "abducens-nerve-vi",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Abducens nerve (VI)",
+  "cs": "odtahující nerv",
+  "csAlt": [
+   "VI. mozkový nerv",
+   "šestý mozkový nerv",
+   "odtahovací nerv"
+  ],
+  "la": "Nervus abducens (VI)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorický nerv pro zevní přímý sval oka, stáčí oko zevně. Při jeho obrně oko šilhá dovnitř.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "facial-nerve-vii",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Facial nerve (VII)",
+  "cs": "lícní nerv",
+  "csAlt": [
+   "VII. mozkový nerv",
+   "sedmý mozkový nerv",
+   "obličejový nerv"
+  ],
+  "la": "Nervus facialis (VII)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ovládá mimické svaly, vede chuť z předních dvou třetin jazyka a podněcuje slzné a slinné žlázy (kromě příušní). Při jeho obrně poklesne koutek a nejde dovřít oko.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vestibulocochlear-nerve-viii",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Vestibulocochlear nerve (VIII)",
+  "cs": "sluchově-rovnovážný nerv",
+  "csAlt": [
+   "VIII. mozkový nerv",
+   "osmý mozkový nerv",
+   "předsíňohlemýžďový nerv",
+   "sluchový nerv",
+   "statoakustický nerv"
+  ],
+  "la": "Nervus vestibulocochlearis (VIII)",
+  "laAlt": [
+   "Nervus statoacusticus"
+  ],
+  "paired": true,
+  "fn": "Smyslový nerv, vede sluchové vjemy z hlemýždě a informace o rovnováze z vnitřního ucha.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "glossopharyngeal-nerve-ix",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Glossopharyngeal nerve (IX)",
+  "cs": "jazykohltanový nerv",
+  "csAlt": [
+   "IX. mozkový nerv",
+   "devátý mozkový nerv"
+  ],
+  "la": "Nervus glossopharyngeus (IX)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Smíšený nerv, vede cit a chuť ze zadní třetiny jazyka a cit z hltanu. Podílí se na polykání a podněcuje příušní slinnou žlázu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vagus-nerve-x",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Vagus nerve (X)",
+  "cs": "bloudivý nerv",
+  "csAlt": [
+   "X. mozkový nerv",
+   "desátý mozkový nerv",
+   "vagus"
+  ],
+  "la": "Nervus vagus (X)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Hlavní parasympatický nerv pro orgány hrudníku a většinu břicha: zpomaluje srdce a podporuje trávení. Ovládá také svaly hltanu a hrtanu. V modelu je zakreslený jen jeho průběh krkem a horní částí hrudníku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "accessory-nerve-xi",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Accessory nerve (XI)",
+  "cs": "přídatný nerv",
+  "csAlt": [
+   "XI. mozkový nerv",
+   "jedenáctý mozkový nerv"
+  ],
+  "la": "Nervus accessorius (XI)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorický nerv pro zdvihač hlavy a trapézový sval. Umožňuje otáčet hlavu a zvedat ramena.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "hypoglossal-nerve-xii",
+  "system": "nervous",
+  "group": "mozkove-nervy",
+  "tissue": "nerve",
+  "en": "Hypoglossal nerve (XII)",
+  "cs": "podjazykový nerv",
+  "csAlt": [
+   "XII. mozkový nerv",
+   "dvanáctý mozkový nerv"
+  ],
+  "la": "Nervus hypoglossus (XII)",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorický nerv pro svaly jazyka. Při jeho obrně se vyplazený jazyk uchyluje k postižené straně.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "spinal-cord",
+  "system": "nervous",
+  "group": "micha",
+  "tissue": "nerve",
+  "en": "Spinal cord",
+  "cs": "hřbetní mícha",
+  "csAlt": [
+   "mícha",
+   "páteřní mícha"
+  ],
+  "la": "Medulla spinalis",
+  "laAlt": [],
+  "color": "#f2e3b3",
+  "paired": false,
+  "fn": "Leží v páteřním kanálu a u dospělého končí ve výši obratlů L1–L2. Vede vzruchy mezi mozkem a tělem a je centrem míšních reflexů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "roots-of-spinal-nerves",
+  "system": "nervous",
+  "group": "micha",
+  "tissue": "nerve",
+  "en": "Roots of spinal nerves",
+  "cs": "kořeny míšních nervů",
+  "csAlt": [
+   "míšní kořeny"
+  ],
+  "la": "Radices nervorum spinalium",
+  "laAlt": [
+   "Radix anterior nervi spinalis",
+   "Radix posterior nervi spinalis"
+  ],
+  "color": "#ecc04a",
+  "paired": true,
+  "fn": "Přední kořeny vedou motorická vlákna z míchy, zadní přivádějí do míchy senzitivní vlákna a mají míšní uzlinu (ganglion). Jejich spojením vzniká míšní nerv.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "cauda-equina",
+  "system": "nervous",
+  "group": "micha",
+  "tissue": "nerve",
+  "en": "Cauda equina",
+  "cs": "koňský ohon",
+  "csAlt": [
+   "cauda equina"
+  ],
+  "la": "Cauda equina",
+  "laAlt": [],
+  "color": "#b8672c",
+  "paired": false,
+  "fn": "Svazek kořenů bederních, křížových a kostrčních nervů pod koncem míchy. Mícha tu už není, proto se lumbální punkce dělá pod úrovní L2, nejčastěji mezi obratli L3–L5.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "spinal-dura",
+  "system": "nervous",
+  "group": "micha",
+  "tissue": "nerve",
+  "en": "Spinal dura",
+  "cs": "tvrdá plena míšní",
+  "csAlt": [
+   "tvrdá plena",
+   "míšní tvrdá plena"
+  ],
+  "la": "Dura spinalis",
+  "laAlt": [
+   "Dura mater spinalis"
+  ],
+  "color": "#a9b7c0",
+  "paired": false,
+  "fn": "Zevní obal míchy. Mezi ní a stěnou páteřního kanálu je epidurální prostor, kam se podává epidurální analgezie. V modelu končí spolu s míchou, ve skutečnosti sahá až ke křížové kosti.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "falx-cerebri",
+  "system": "nervous",
+  "group": "micha",
+  "tissue": "nerve",
+  "en": "Falx cerebri",
+  "cs": "mozkový srp",
+  "csAlt": [
+   "srp mozkový"
+  ],
+  "la": "Falx cerebri",
+  "laAlt": [],
+  "color": "#cfd8dc",
+  "paired": false,
+  "fn": "Řasa tvrdé pleny mozkové ve střední rovině, odděluje pravou a levou mozkovou hemisféru.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "tentorium-cerebelli",
+  "system": "nervous",
+  "group": "micha",
+  "tissue": "nerve",
+  "en": "Tentorium cerebelli",
+  "cs": "mozečkový stan",
+  "csAlt": [
+   "stan mozečku"
+  ],
+  "la": "Tentorium cerebelli",
+  "laAlt": [],
+  "color": "#86b0a4",
+  "paired": true,
+  "fn": "Příčná řasa tvrdé pleny mozkové, odděluje týlní laloky mozku od mozečku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "sympathetic-trunk",
+  "system": "nervous",
+  "group": "trup",
+  "tissue": "nerve",
+  "en": "Sympathetic trunk",
+  "cs": "kmen sympatiku",
+  "csAlt": [
+   "sympatický kmen",
+   "sympatikus"
+  ],
+  "la": "Truncus sympathicus",
+  "laAlt": [
+   "Truncus sympatheticus"
+  ],
+  "paired": true,
+  "fn": "Řetězec nervových uzlin po obou stranách páteře. Sympatikus připravuje tělo na zátěž: zrychluje srdce, rozšiřuje průdušky a zornice a tlumí trávení. V modelu je zakreslená hlavně krční a hrudní část.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "intercostal-nerves",
+  "system": "nervous",
+  "group": "trup",
+  "tissue": "nerve",
+  "en": "Intercostal nerves",
+  "cs": "mezižeberní nervy",
+  "csAlt": [
+   "interkostální nervy"
+  ],
+  "la": "Nervi intercostales",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Smíšené nervy probíhající mezi žebry. Ovládají mezižeberní svaly a část břišních svalů a vedou cit z kůže hrudníku a břicha.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "iliohypogastric-nerve",
+  "system": "nervous",
+  "group": "trup",
+  "tissue": "nerve",
+  "en": "Iliohypogastric nerve",
+  "cs": "iliohypogastrický nerv",
+  "csAlt": [
+   "kyčlopodbřišní nerv"
+  ],
+  "la": "Nervus iliohypogastricus",
+  "laAlt": [
+   "Nervus iliopubicus"
+  ],
+  "paired": true,
+  "fn": "Smíšený nerv z bederní pleteně. Podílí se na inervaci břišních svalů a vede cit z kůže nad stydkou sponou a kyčlí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "ilio-inguinal-nerve",
+  "system": "nervous",
+  "group": "trup",
+  "tissue": "nerve",
+  "en": "Ilio-inguinal nerve",
+  "cs": "ilioinguinální nerv",
+  "csAlt": [
+   "kyčlotříselný nerv"
+  ],
+  "la": "Nervus ilioinguinalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Smíšený nerv z bederní pleteně, probíhá tříselným kanálem. Vede cit z třísla, vnitřní strany stehna a části zevního genitálu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "genitofemoral-nerve",
+  "system": "nervous",
+  "group": "trup",
+  "tissue": "nerve",
+  "en": "Genitofemoral nerve",
+  "cs": "genitofemorální nerv",
+  "csAlt": [
+   "pohlavně-stehenní nerv"
+  ],
+  "la": "Nervus genitofemoralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Smíšený nerv z bederní pleteně. Ovládá zdvihač varlete a vede cit z části zevního genitálu a z kůže pod tříslem.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pudendal-nerve",
+  "system": "nervous",
+  "group": "trup",
+  "tissue": "nerve",
+  "en": "Pudendal nerve",
+  "cs": "stydký nerv",
+  "csAlt": [
+   "pudendální nerv",
+   "ohanbní nerv"
+  ],
+  "la": "Nervus pudendalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Smíšený nerv z křížové pleteně pro hráz a zevní genitál. Ovládá zevní svěrače řitě a močové trubice, takže je důležitý pro udržení stolice a moči.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "brachial-plexus",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Brachial plexus",
+  "cs": "pažní pleteň",
+  "csAlt": [
+   "brachiální plexus",
+   "pažní nervová pleteň"
+  ],
+  "la": "Plexus brachialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Pleteň z předních větví míšních nervů C5–Th1, prochází krkem do podpaží. Vycházejí z ní nervy celé horní končetiny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "dorsal-scapular-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Dorsal scapular nerve",
+  "cs": "hřbetní nerv lopatky",
+  "csAlt": [
+   "zadní lopatkový nerv"
+  ],
+  "la": "Nervus dorsalis scapulae",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorický nerv pro rombické svaly a zdvihač lopatky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "long-thoracic-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Long thoracic nerve",
+  "cs": "dlouhý hrudní nerv",
+  "csAlt": [],
+  "la": "Nervus thoracicus longus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorický nerv pro přední pilovitý sval. Při jeho poškození lopatka odstává od hrudníku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "suprascapular-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Suprascapular nerve",
+  "cs": "nadlopatkový nerv",
+  "csAlt": [
+   "supraskapulární nerv"
+  ],
+  "la": "Nervus suprascapularis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ovládá nadhřebenový a podhřebenový sval a vede cit z ramenního kloubu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "subscapular-nerves",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Subscapular nerves",
+  "cs": "podlopatkové nervy",
+  "csAlt": [
+   "subskapulární nervy"
+  ],
+  "la": "Nervi subscapulares",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorické nervy pro podlopatkový a velký oblý sval, které otáčejí paži dovnitř.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pectoral-nerves",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Pectoral nerves",
+  "cs": "prsní nervy",
+  "csAlt": [
+   "pektorální nervy",
+   "zevní a vnitřní prsní nerv"
+  ],
+  "la": "Nervi pectorales",
+  "laAlt": [
+   "Nervus pectoralis lateralis",
+   "Nervus pectoralis medialis"
+  ],
+  "paired": true,
+  "fn": "Dva motorické nervy (zevní a vnitřní) pro velký a malý prsní sval.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "thoracodorsal-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Thoracodorsal nerve",
+  "cs": "torakodorzální nerv",
+  "csAlt": [
+   "hrudohřbetní nerv"
+  ],
+  "la": "Nervus thoracodorsalis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Motorický nerv pro široký sval zádový.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "axillary-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Axillary nerve",
+  "cs": "podpažní nerv",
+  "csAlt": [
+   "axilární nerv"
+  ],
+  "la": "Nervus axillaris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ovládá deltový a malý oblý sval a vede cit z kůže na zevní straně ramene. Obtáčí krček pažní kosti, proto ho může poškodit zlomenina krčku nebo vykloubení ramene.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "musculocutaneous-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Musculocutaneous nerve",
+  "cs": "muskulokutánní nerv",
+  "csAlt": [
+   "svalově-kožní nerv",
+   "svalověkožní nerv"
+  ],
+  "la": "Nervus musculocutaneus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ovládá ohýbače lokte na přední straně paže, hlavně dvojhlavý a hluboký pažní sval. Vede cit ze zevní strany předloktí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "median-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Median nerve",
+  "cs": "středový nerv",
+  "csAlt": [
+   "střední nerv",
+   "mediánní nerv",
+   "medianus"
+  ],
+  "la": "Nervus medianus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ovládá většinu ohýbačů předloktí a svaly palce; vede cit z dlaňové strany palce, ukazováku, prostředníku a poloviny prsteníku. V zápěstí prochází karpálním tunelem, kde může být utlačený.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ulnar-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Ulnar nerve",
+  "cs": "loketní nerv",
+  "csAlt": [
+   "ulnární nerv"
+  ],
+  "la": "Nervus ulnaris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ovládá většinu drobných svalů ruky a vede cit z malíku a poloviny prsteníku. Za vnitřním výběžkem lokte leží těsně pod kůží („brňavka“); jeho obrna způsobuje drápovitou ruku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "radial-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Radial nerve",
+  "cs": "vřetenní nerv",
+  "csAlt": [
+   "radiální nerv"
+  ],
+  "la": "Nervus radialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ovládá natahovače lokte, zápěstí a prstů a vede cit ze zadní strany paže, předloktí a z části hřbetu ruky. Při zlomenině těla pažní kosti může být poraněn, pak ruka přepadává v zápěstí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "medial-brachial-cutaneous-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Medial brachial cutaneous nerve",
+  "cs": "vnitřní kožní nerv paže",
+  "csAlt": [],
+  "la": "Nervus cutaneus brachii medialis",
+  "laAlt": [
+   "Nervus cutaneus medialis brachii"
+  ],
+  "paired": true,
+  "fn": "Senzitivní nerv, vede cit z kůže na vnitřní straně paže.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "medial-antebrachial-cutaneous-nerve",
+  "system": "nervous",
+  "group": "horni-koncetina",
+  "tissue": "nerve",
+  "en": "Medial antebrachial cutaneous nerve",
+  "cs": "vnitřní kožní nerv předloktí",
+  "csAlt": [],
+  "la": "Nervus cutaneus antebrachii medialis",
+  "laAlt": [
+   "Nervus cutaneus medialis antebrachii"
+  ],
+  "paired": true,
+  "fn": "Senzitivní nerv, vede cit z kůže na vnitřní (malíkové) straně předloktí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "femoral-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Femoral nerve",
+  "cs": "stehenní nerv",
+  "csAlt": [
+   "femorální nerv"
+  ],
+  "la": "Nervus femoralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Největší nerv bederní pleteně. Ovládá čtyřhlavý sval stehenní, který natahuje koleno, a vede cit z přední strany stehna. Zajišťuje čéškový (patelární) reflex.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "saphenous-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Saphenous nerve",
+  "cs": "safénní nerv",
+  "csAlt": [
+   "skrytý nerv"
+  ],
+  "la": "Nervus saphenus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Senzitivní větev stehenního nervu. Vede cit z vnitřní strany bérce a vnitřního okraje nohy, na bérci provází velkou skrytou žílu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "obturator-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Obturator nerve",
+  "cs": "obturatorní nerv",
+  "csAlt": [
+   "obturátorový nerv"
+  ],
+  "la": "Nervus obturatorius",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Smíšený nerv z bederní pleteně. Ovládá přitahovače stehna a vede cit z části kůže na jeho vnitřní straně.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lateral-femoral-cutaneous-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Lateral femoral cutaneous nerve",
+  "cs": "zevní kožní nerv stehna",
+  "csAlt": [
+   "boční kožní nerv stehna"
+  ],
+  "la": "Nervus cutaneus femoris lateralis",
+  "laAlt": [
+   "Nervus cutaneus lateralis femoris"
+  ],
+  "paired": true,
+  "fn": "Senzitivní nerv, vede cit z kůže na zevní straně stehna. Může být utlačený pod tříselným vazem.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "posterior-femoral-cutaneous-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Posterior femoral cutaneous nerve",
+  "cs": "zadní kožní nerv stehna",
+  "csAlt": [],
+  "la": "Nervus cutaneus femoris posterior",
+  "laAlt": [
+   "Nervus cutaneus posterior femoris"
+  ],
+  "paired": true,
+  "fn": "Senzitivní nerv, vede cit z dolní části hýždě a ze zadní strany stehna.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "superior-gluteal-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Superior gluteal nerve",
+  "cs": "horní hýžďový nerv",
+  "csAlt": [
+   "horní gluteální nerv"
+  ],
+  "la": "Nervus gluteus superior",
+  "laAlt": [
+   "Nervus glutaeus superior"
+  ],
+  "paired": true,
+  "fn": "Motorický nerv pro střední a malý hýžďový sval a napínač stehenní povázky. Tyto svaly drží pánev rovně při chůzi; při obrně pánev klesá na opačnou stranu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "nerves-to-deep-gluteal-muscles",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Nerves to deep gluteal muscles",
+  "cs": "nervy hlubokých hýžďových svalů",
+  "csAlt": [
+   "nerv hruškovitého svalu",
+   "nerv čtyřhranného svalu stehenního"
+  ],
+  "la": "Nervus musculi piriformis et nervus musculi quadrati femoris",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Drobné motorické větve křížové pleteně pro hruškovitý a čtyřhranný sval stehenní, které otáčejí stehno zevně.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "sciatic-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Sciatic nerve",
+  "cs": "sedací nerv",
+  "csAlt": [
+   "ischiadický nerv",
+   "ischiatický nerv"
+  ],
+  "la": "Nervus ischiadicus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Nejsilnější nerv těla. Ovládá svaly zadní strany stehna a svými větvemi celý bérec a nohu. Probíhá dolní vnitřní částí hýždě, proto se injekce do hýžďového svalu píchá do horního zevního kvadrantu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "tibial-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Tibial nerve",
+  "cs": "holenní nerv",
+  "csAlt": [
+   "tibiální nerv"
+  ],
+  "la": "Nervus tibialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Větev sedacího nervu. Ovládá svaly lýtka a chodidla, umožňuje stoj na špičkách a vede cit z plosky nohy. Zajišťuje reflex Achillovy šlachy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "common-fibular-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Common fibular nerve",
+  "cs": "společný lýtkový nerv",
+  "csAlt": [
+   "společný peroneální nerv",
+   "společný fibulární nerv"
+  ],
+  "la": "Nervus fibularis communis",
+  "laAlt": [
+   "Nervus peroneus communis",
+   "Nervus peronaeus communis"
+  ],
+  "paired": true,
+  "fn": "Větev sedacího nervu, obtáčí krček lýtkové kosti těsně pod kůží. Snadno ho utlačí sádra nebo tvrdá podložka, pak špička nohy přepadává.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "superficial-fibular-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Superficial fibular nerve",
+  "cs": "povrchový lýtkový nerv",
+  "csAlt": [
+   "povrchový peroneální nerv",
+   "povrchový fibulární nerv"
+  ],
+  "la": "Nervus fibularis superficialis",
+  "laAlt": [
+   "Nervus peroneus superficialis",
+   "Nervus peronaeus superficialis"
+  ],
+  "paired": true,
+  "fn": "Ovládá dlouhý a krátký lýtkový sval a vede cit z většiny hřbetu nohy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "deep-fibular-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Deep fibular nerve",
+  "cs": "hluboký lýtkový nerv",
+  "csAlt": [
+   "hluboký peroneální nerv",
+   "hluboký fibulární nerv"
+  ],
+  "la": "Nervus fibularis profundus",
+  "laAlt": [
+   "Nervus peroneus profundus",
+   "Nervus peronaeus profundus"
+  ],
+  "paired": true,
+  "fn": "Ovládá svaly přední strany bérce, které zvedají špičku nohy a natahují prsty. Vede cit z kůže mezi palcem a druhým prstem.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sural-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Sural nerve",
+  "cs": "surální nerv",
+  "csAlt": [
+   "kožní nerv lýtka"
+  ],
+  "la": "Nervus suralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Senzitivní nerv, vede cit ze zadní zevní strany dolní části bérce a ze zevního okraje nohy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "medial-plantar-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Medial plantar nerve",
+  "cs": "vnitřní chodidlový nerv",
+  "csAlt": [
+   "mediální plantární nerv"
+  ],
+  "la": "Nervus plantaris medialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Větev holenního nervu. Vede cit z vnitřní části chodidla a zhruba tří a půl prstů od palce a ovládá některé drobné svaly u palce.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lateral-plantar-nerve",
+  "system": "nervous",
+  "group": "dolni-koncetina",
+  "tissue": "nerve",
+  "en": "Lateral plantar nerve",
+  "cs": "zevní chodidlový nerv",
+  "csAlt": [
+   "laterální plantární nerv"
+  ],
+  "la": "Nervus plantaris lateralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Větev holenního nervu. Ovládá většinu drobných svalů chodidla a vede cit z jeho zevní části, malíčku a poloviny čtvrtého prstu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "sclera",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Sclera",
+  "cs": "bělima",
+  "csAlt": [
+   "skléra"
+  ],
+  "la": "Sclera",
+  "laAlt": [],
+  "color": "#f5f3ee",
+  "paired": true,
+  "fn": "Pevný bílý obal oka. Udržuje jeho tvar, chrání ho a upínají se na ni okohybné svaly.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "cornea",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Cornea",
+  "cs": "rohovka",
+  "csAlt": [],
+  "la": "Cornea",
+  "laAlt": [],
+  "color": "#a9dcf0",
+  "paired": true,
+  "fn": "Průhledná přední část oka, která láme světlo. Nemá cévy, ale je velmi citlivá.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "iris",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Iris",
+  "cs": "duhovka",
+  "csAlt": [],
+  "la": "Iris",
+  "laAlt": [],
+  "color": "#3f8f6b",
+  "paired": true,
+  "fn": "Barevná část oka s otvorem uprostřed, zornicí. Svaly duhovky mění velikost zornice a tím množství světla v oku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lens",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Lens",
+  "cs": "čočka",
+  "csAlt": [
+   "oční čočka"
+  ],
+  "la": "Lens",
+  "laAlt": [
+   "Lens cristallina"
+  ],
+  "color": "#e4ec9c",
+  "paired": true,
+  "fn": "Průhledné pružné těleso za duhovkou, které mění tvar a zaostřuje obraz na sítnici. Její zákal se nazývá šedý zákal (katarakta).",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "retina",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Retina",
+  "cs": "sítnice",
+  "csAlt": [],
+  "la": "Retina",
+  "laAlt": [],
+  "color": "#e07a5f",
+  "paired": true,
+  "fn": "Vnitřní vrstva oka citlivá na světlo. Tyčinky slouží vidění za šera, čípky barevnému a ostrému vidění.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lacrimal-gland",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Lacrimal gland",
+  "cs": "slzná žláza",
+  "csAlt": [],
+  "la": "Glandula lacrimalis",
+  "laAlt": [],
+  "color": "#e6a5b8",
+  "paired": true,
+  "fn": "Leží v horním zevním rohu očnice. Tvoří slzy, které zvlhčují a chrání oko.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lacrimal-ducts",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Lacrimal ducts",
+  "cs": "slzné cesty",
+  "csAlt": [
+   "slzné kanálky",
+   "slzný vak",
+   "slzovod"
+  ],
+  "la": "Canaliculus lacrimalis, saccus lacrimalis et ductus nasolacrimalis",
+  "laAlt": [
+   "Canaliculus lacrimalis",
+   "Saccus lacrimalis",
+   "Ductus nasolacrimalis"
+  ],
+  "color": "#6faed3",
+  "paired": true,
+  "fn": "Slzné kanálky, slzný vak a slzovod. Odvádějí slzy z vnitřního koutku oka do nosní dutiny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "tympanic-membrane",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Tympanic membrane",
+  "cs": "bubínek",
+  "csAlt": [
+   "ušní bubínek",
+   "bubínková blána"
+  ],
+  "la": "Membrana tympanica",
+  "laAlt": [
+   "Membrana tympani"
+  ],
+  "color": "#d9b98a",
+  "paired": true,
+  "fn": "Tenká blána mezi zevním zvukovodem a středním uchem. Zvukem se rozechvívá a přenáší chvění na sluchové kůstky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "auditory-tube",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Auditory tube",
+  "cs": "sluchová trubice",
+  "csAlt": [
+   "Eustachova trubice"
+  ],
+  "la": "Tuba auditiva",
+  "laAlt": [
+   "Tuba auditoria",
+   "Tuba Eustachii"
+  ],
+  "color": "#e39b8b",
+  "paired": true,
+  "fn": "Spojuje střední ucho s nosohltanem a vyrovnává v něm tlak vzduchu. U malých dětí je krátká a vodorovná, proto se jí snadno šíří záněty do středního ucha.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "internal-ear",
+  "system": "nervous",
+  "group": "smysly",
+  "tissue": "organ",
+  "en": "Internal ear",
+  "cs": "vnitřní ucho",
+  "csAlt": [
+   "hlemýžď a předsíň",
+   "labyrint"
+  ],
+  "la": "Auris interna",
+  "laAlt": [],
+  "color": "#9b7fc4",
+  "paired": true,
+  "fn": "Uložené v kosti spánkové. V hlemýždi je sluchové ústrojí, v předsíni a polokruhových kanálcích ústrojí rovnováhy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ }
+]

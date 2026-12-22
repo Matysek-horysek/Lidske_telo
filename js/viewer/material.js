@@ -3,14 +3,16 @@ import { Color, DoubleSide, FrontSide, GreaterDepth, LessEqualDepth, ShaderMater
 const vertexShader = /* glsl */`
 attribute float partIndex;
 uniform sampler2D uState;
-uniform vec3 uUp;
+uniform float uPass;
 varying vec3 vNormal;
 varying vec3 vView;
 varying vec4 vColor;
 void main() {
   int i = int(partIndex + 0.5);
   vColor = texelFetch(uState, ivec2(i & 255, i >> 8), 0);
-  if (vColor.a < 0.002) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
+  // A: 0 skryto, 100 zprůhledněné okolí, 200 zvýrazněno, 255 běžně. uPass 1 kreslí jen okolí, 0 všechno ostatní.
+  float faded = step(abs(vColor.a - 100.0 / 255.0), 0.05);
+  if (vColor.a < 0.002 || (uPass < 1.5 && faded != uPass)) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
   vColor.rgb = pow(vColor.rgb, vec3(2.2));
   vec4 mv = modelViewMatrix * vec4(position, 1.0);
   vNormal = mat3(viewMatrix) * normal.xyz;
@@ -31,8 +33,8 @@ void main() {
   #else
   vec3 n = normalize(vNormal);
   vec3 v = normalize(vView);
-  if (dot(n, v) < 0.0 && !gl_FrontFacing) n = -n;
-  float marked = step(vColor.a, 0.9);
+  if (dot(n, v) < 0.0) n = -n;   // některé zdrojové sítě mají normály obráceně
+  float marked = step(vColor.a, 0.9) * step(0.6, vColor.a);
   float sky = dot(n, uUp) * 0.5 + 0.5;
   vec3 light = mix(vec3(0.24, 0.205, 0.22), vec3(0.47, 0.50, 0.55), sky);
   light += vec3(0.80, 0.76, 0.70) * max(dot(n, normalize(vec3(-0.5, 0.6, 0.62))), 0.0);
@@ -59,17 +61,24 @@ void main() {
   #include <colorspace_fragment>
 }`;
 
-export function createMaterials(state, up) {
-  const uniforms = { uState: { value: state }, uUp: { value: up }, uOpacity: { value: 1 } };
-  const solid = new ShaderMaterial({ uniforms, vertexShader, fragmentShader, side: DoubleSide, depthFunc: LessEqualDepth });
-  const depth = new ShaderMaterial({ uniforms, vertexShader, fragmentShader, side: DoubleSide, defines: { DEPTH_ONLY: '' }, colorWrite: false });
-  return { solid, depth, uniforms };
+/** Čtyři průchody téže geometrie: hloubka a barva soustavy, hloubka a barva zprůhledněného okolí. */
+export function createMaterials(state, up, fadeOpacity) {
+  const shared = { uState: { value: state }, uUp: { value: up } };
+  const make = (pass, opacity, extra) => new ShaderMaterial({
+    uniforms: { ...shared, uPass: { value: pass }, uOpacity: opacity }, vertexShader, fragmentShader, side: DoubleSide, depthFunc: LessEqualDepth, ...extra,
+  });
+  const opacity = { value: 1 }, faint = { value: fadeOpacity }, onlyDepth = { defines: { DEPTH_ONLY: '' }, colorWrite: false };
+  return {
+    opacity,
+    solid: make(0, opacity), depth: make(0, opacity, onlyDepth),
+    fade: make(1, faint, { transparent: true, depthWrite: false }), fadeDepth: make(1, faint, { ...onlyDepth, transparent: true }),
+  };
 }
 
 /** Kreslí jen zakryté kusy vybrané části, takže je poznat, kde leží. */
 export function createGhostMaterial(state, up, color) {
   return new ShaderMaterial({
-    uniforms: { uState: { value: state }, uUp: { value: up }, uColor: { value: new Color(color) } },
+    uniforms: { uState: { value: state }, uUp: { value: up }, uPass: { value: 2 }, uColor: { value: new Color(color) } },
     vertexShader, fragmentShader: ghostFragment, side: FrontSide,
     transparent: true, depthWrite: false, depthFunc: GreaterDepth,
   });

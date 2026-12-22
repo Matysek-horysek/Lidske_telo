@@ -11,9 +11,13 @@ AX = Matrix(((1, 0, 0, 0), (0, 0, 1, 0), (0, -1, 0, 0), (0, 0, 0, 1)))
 parts = json.load(open(lst))
 objs = bpy.data.objects
 
-wanted = [n for p in parts for side in p['obj'].values() for n in ([side[0]] if isinstance(side[-1], (int, float)) else side)]
+for p in parts:                             # [název, počet ploch] ze starého formátu -> [název]
+    p['obj'] = {s: [n for n in v if isinstance(n, str)] for s, v in p['obj'].items()}
+wanted = [n for p in parts for v in p['obj'].values() for n in v]
 for n in wanted:
     o = objs[n]
+    if o.type == 'CURVE' and max(len(q.points) + len(q.bezier_points) for q in o.data.splines) > 2:
+        o.data.resolution_u = min(o.data.resolution_u, 4); o.data.bevel_resolution = min(o.data.bevel_resolution, 1); o.data.use_fill_caps = True
     o.hide_viewport = False
     for m in o.modifiers:
         if m.type == 'SUBSURF':
@@ -29,6 +33,7 @@ def evalmesh(name):
     v = np.empty(len(me.vertices) * 3, np.float32); me.vertices.foreach_get('co', v)
     t = np.empty(len(me.loop_triangles) * 3, np.int32); me.loop_triangles.foreach_get('vertices', t)
     ev.to_mesh_clear()
+    if len(t): return v.reshape(-1, 3), t.reshape(-1, 3)
     return v.reshape(-1, 3), t.reshape(-1, 3)
 
 def key(name):
@@ -39,8 +44,26 @@ arr, meta, empty = {}, [], []
 for p in parts:
     seen = {}
     for side in sorted(p['obj']):
-        val = p['obj'][side]
-        name = val[0]
+        names = p['obj'][side]
+        if len(names) > 1:                  # víc objektů pod jedním názvem -> jedna síť
+            vs, ts, n0 = [], [], 0
+            mirrored = side == 'r' and 'l' in p['obj'] and sorted(map(key, names)) == sorted(map(key, p['obj']['l']))
+            if mirrored:
+                a, b = (next(n for n in p['obj'][s] if key(n) == key(names[0])) for s in 'lr')
+                R = (AX @ objs[b].matrix_world) @ (AX @ objs[a].matrix_world).inverted()
+                if abs(R[0][0] + 1) < 1e-3 and abs(R[1][1] - 1) < 1e-3 and abs(R[2][2] - 1) < 1e-3:
+                    meta.append(dict(id=p['id'], side=side, mesh=f"{p['id']}__l", matrix=[list(r) for r in R])); continue
+            for name in names:
+                v, t = evalmesh(name)
+                if not len(t): empty.append(name); continue
+                m = np.array(AX @ objs[name].matrix_world); v = v @ m[:3, :3].T + m[:3, 3]
+                if np.linalg.det(m[:3, :3]) < 0: t = t[:, ::-1]
+                vs.append(v); ts.append(t + n0); n0 += len(v)
+            if not vs: continue
+            mid = f"{p['id']}__{side}"
+            arr[mid + '/v'] = np.concatenate(vs).astype(np.float32); arr[mid + '/t'] = np.concatenate(ts).astype(np.uint32)
+            meta.append(dict(id=p['id'], side=side, mesh=mid, matrix=None)); continue
+        name = names[0]
         o = objs[name]; M = AX @ o.matrix_world
         k = key(name)
         if k in seen:                       # sdílená síť -> jen transformace

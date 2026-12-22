@@ -1,0 +1,1511 @@
+[
+ {
+  "id": "right-atrium",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Right atrium",
+  "cs": "pravá síň",
+  "csAlt": [
+   "pravá srdeční síň",
+   "pravá předsíň"
+  ],
+  "la": "Atrium dextrum",
+  "laAlt": [
+   "Atrium cordis dextrum"
+  ],
+  "color": "#8fb1e6",
+  "paired": false,
+  "fn": "Přijímá odkysličenou krev z horní a dolní duté žíly a ze stěny srdce a posílá ji do pravé komory. V její stěně leží sinusový uzel, který udává srdeční rytmus.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "right-ventricle",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Right ventricle",
+  "cs": "pravá komora",
+  "csAlt": [
+   "pravá srdeční komora"
+  ],
+  "la": "Ventriculus dexter",
+  "laAlt": [
+   "Ventriculus cordis dexter"
+  ],
+  "color": "#5674c0",
+  "paired": false,
+  "fn": "Vypuzuje odkysličenou krev do plicnice a plic (malý oběh). Tvoří většinu přední plochy srdce.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "left-atrium",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Left atrium",
+  "cs": "levá síň",
+  "csAlt": [
+   "levá srdeční síň",
+   "levá předsíň"
+  ],
+  "la": "Atrium sinistrum",
+  "laAlt": [
+   "Atrium cordis sinistrum"
+  ],
+  "color": "#f08a7e",
+  "paired": false,
+  "fn": "Přijímá okysličenou krev z plicních žil a posílá ji do levé komory. Leží na zadní straně srdce.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "left-ventricle",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Left ventricle",
+  "cs": "levá komora",
+  "csAlt": [
+   "levá srdeční komora"
+  ],
+  "la": "Ventriculus sinister",
+  "laAlt": [
+   "Ventriculus cordis sinister"
+  ],
+  "color": "#c93f44",
+  "paired": false,
+  "fn": "Vypuzuje okysličenou krev do aorty a celého těla (velký oběh). Má nejsilnější svalovinu ze všech srdečních oddílů a tvoří srdeční hrot.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "right-atrioventricular-valve",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Right atrioventricular valve",
+  "cs": "trojcípá chlopeň",
+  "csAlt": [
+   "trikuspidální chlopeň",
+   "pravá síňokomorová chlopeň"
+  ],
+  "la": "Valva atrioventricularis dextra",
+  "laAlt": [
+   "Valva tricuspidalis"
+  ],
+  "color": "#c2d9f7",
+  "paired": false,
+  "fn": "Leží mezi pravou síní a pravou komorou. Brání návratu krve do síně při stahu komory.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "left-atrioventricular-valve",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Left atrioventricular valve",
+  "cs": "dvojcípá chlopeň",
+  "csAlt": [
+   "mitrální chlopeň",
+   "levá síňokomorová chlopeň",
+   "bikuspidální chlopeň"
+  ],
+  "la": "Valva atrioventricularis sinistra",
+  "laAlt": [
+   "Valva mitralis",
+   "Valva bicuspidalis"
+  ],
+  "color": "#ffd0b5",
+  "paired": false,
+  "fn": "Leží mezi levou síní a levou komorou. Brání návratu krve do síně při stahu komory. V modelu je zakreslený jen jeden ze dvou cípů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pulmonary-valve",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Pulmonary valve",
+  "cs": "chlopeň plicnice",
+  "csAlt": [
+   "pulmonální chlopeň",
+   "pulmonální poloměsíčitá chlopeň"
+  ],
+  "la": "Valva trunci pulmonalis",
+  "laAlt": [],
+  "color": "#7fd0e8",
+  "paired": false,
+  "fn": "Poloměsíčitá chlopeň mezi pravou komorou a plicnicí. Brání návratu krve z plicnice do srdce.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "aortic-valve",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Aortic valve",
+  "cs": "aortální chlopeň",
+  "csAlt": [
+   "chlopeň aorty",
+   "aortální poloměsíčitá chlopeň"
+  ],
+  "la": "Valva aortae",
+  "laAlt": [],
+  "color": "#ffb347",
+  "paired": false,
+  "fn": "Poloměsíčitá chlopeň mezi levou komorou a aortou. Brání návratu krve z aorty do srdce. Těsně nad ní odstupují věnčité tepny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "papillary-muscles",
+  "system": "organs",
+  "group": "srdce",
+  "tissue": "organ",
+  "en": "Papillary muscles",
+  "cs": "bradavkové svaly",
+  "csAlt": [
+   "papilární svaly"
+  ],
+  "la": "Musculi papillares",
+  "laAlt": [],
+  "color": "#8e3b46",
+  "paired": false,
+  "fn": "Svalové výběžky uvnitř srdečních komor. Přes šlašinky drží cípy síňokomorových chlopní, aby se při stahu nevyvrátily do síní.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "epiglottis",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Epiglottis",
+  "cs": "hrtanová příklopka",
+  "csAlt": [
+   "příklopka hrtanová",
+   "epiglotis"
+  ],
+  "la": "Epiglottis",
+  "laAlt": [],
+  "color": "#f0dfa8",
+  "paired": false,
+  "fn": "Pohyblivá chrupavčitá záklopka nad vchodem do hrtanu. Při polykání ho zakrývá, aby se jídlo a pití nedostaly do dýchacích cest.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "trachea",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Trachea",
+  "cs": "průdušnice",
+  "csAlt": [
+   "trachea"
+  ],
+  "la": "Trachea",
+  "laAlt": [],
+  "color": "#cfe3ea",
+  "paired": false,
+  "fn": "Trubice vyztužená chrupavkami ve tvaru podkovy, vede vzduch z hrtanu do průdušek. Leží před jícnem a zavádí se do ní tracheostomická kanyla.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "bronchi-of-right-lung",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Bronchi of right lung",
+  "cs": "průdušky pravé plíce",
+  "csAlt": [
+   "pravá průduška",
+   "bronchy pravé plíce",
+   "pravý bronchus"
+  ],
+  "la": "Bronchi pulmonis dextri",
+  "laAlt": [
+   "Bronchus principalis dexter"
+  ],
+  "color": "#8fc3d1",
+  "paired": false,
+  "fn": "Rozvádějí vzduch do tří laloků pravé plíce. Pravá hlavní průduška je širší a strmější než levá, proto do ní častěji zapadne vdechnuté těleso.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "la"
+  ],
+  "quiz": true
+ },
+ {
+  "id": "bronchi-of-left-lung",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Bronchi of left lung",
+  "cs": "průdušky levé plíce",
+  "csAlt": [
+   "levá průduška",
+   "bronchy levé plíce",
+   "levý bronchus"
+  ],
+  "la": "Bronchi pulmonis sinistri",
+  "laAlt": [
+   "Bronchus principalis sinister"
+  ],
+  "color": "#74a9c4",
+  "paired": false,
+  "fn": "Rozvádějí vzduch do dvou laloků levé plíce. Levá hlavní průduška je delší, užší a vodorovnější než pravá.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "la"
+  ],
+  "quiz": true
+ },
+ {
+  "id": "superior-lobe-of-right-lung",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Superior lobe of right lung",
+  "cs": "horní lalok pravé plíce",
+  "csAlt": [
+   "pravý horní plicní lalok"
+  ],
+  "la": "Lobus superior pulmonis dextri",
+  "laAlt": [],
+  "color": "#f6b7bd",
+  "paired": false,
+  "fn": "Jeden ze tří laloků pravé plíce. V plicních sklípcích přechází kyslík do krve a oxid uhličitý z krve do vzduchu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "middle-lobe-of-right-lung",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Middle lobe of right lung",
+  "cs": "střední lalok pravé plíce",
+  "csAlt": [
+   "pravý střední plicní lalok"
+  ],
+  "la": "Lobus medius pulmonis dextri",
+  "laAlt": [],
+  "color": "#fbd9c4",
+  "paired": false,
+  "fn": "Nejmenší lalok pravé plíce, leží vpředu. Levá plíce střední lalok nemá.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "inferior-lobe-of-right-lung",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Inferior lobe of right lung",
+  "cs": "dolní lalok pravé plíce",
+  "csAlt": [
+   "pravý dolní plicní lalok"
+  ],
+  "la": "Lobus inferior pulmonis dextri",
+  "laAlt": [],
+  "color": "#e08d9c",
+  "paired": false,
+  "fn": "Leží hlavně vzadu a dole nad bránicí, proto se poslouchá ze zad. Probíhá v něm výměna kyslíku a oxidu uhličitého.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "superior-lobe-of-left-lung",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Superior lobe of left lung",
+  "cs": "horní lalok levé plíce",
+  "csAlt": [
+   "levý horní plicní lalok"
+  ],
+  "la": "Lobus superior pulmonis sinistri",
+  "laAlt": [],
+  "color": "#f3aecb",
+  "paired": false,
+  "fn": "Jeden ze dvou laloků levé plíce. Na jeho předním okraji je zářez pro srdce. Probíhá v něm výměna kyslíku a oxidu uhličitého.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "inferior-lobe-of-left-lung",
+  "system": "organs",
+  "group": "dychaci",
+  "tissue": "organ",
+  "en": "Inferior lobe of left lung",
+  "cs": "dolní lalok levé plíce",
+  "csAlt": [
+   "levý dolní plicní lalok"
+  ],
+  "la": "Lobus inferior pulmonis sinistri",
+  "laAlt": [],
+  "color": "#d384ab",
+  "paired": false,
+  "fn": "Leží hlavně vzadu a dole nad bránicí, proto se poslouchá ze zad. Probíhá v něm výměna kyslíku a oxidu uhličitého.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "gingiva",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Gingiva",
+  "cs": "dáseň",
+  "csAlt": [
+   "dásně"
+  ],
+  "la": "Gingiva",
+  "laAlt": [],
+  "color": "#ef9aa5",
+  "paired": false,
+  "fn": "Sliznice kryjící čelisti kolem krčků zubů. Chrání závěsný aparát zubů, při nedostatečné hygieně se zanítí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "tongue",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Tongue",
+  "cs": "jazyk",
+  "csAlt": [],
+  "la": "Lingua",
+  "laAlt": [],
+  "color": "#d9646e",
+  "paired": false,
+  "fn": "Svalový orgán pokrytý sliznicí s chuťovými pohárky. Slouží k chuti, zpracování potravy, polykání a řeči.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "soft-palate",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Soft palate",
+  "cs": "měkké patro",
+  "csAlt": [],
+  "la": "Palatum molle",
+  "laAlt": [
+   "Velum palatinum"
+  ],
+  "color": "#e8b09a",
+  "paired": false,
+  "fn": "Zadní pohyblivá část patra. Při polykání se zvedá a uzavírá nosohltan, aby potrava nevnikla do nosu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "uvula-of-palate",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Uvula of palate",
+  "cs": "čípek",
+  "csAlt": [
+   "patrový čípek",
+   "čípek měkkého patra"
+  ],
+  "la": "Uvula palatina",
+  "laAlt": [],
+  "color": "#c4596a",
+  "paired": false,
+  "fn": "Výběžek uprostřed zadního okraje měkkého patra. Pomáhá uzavřít nosohltan při polykání.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "parotid-gland",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Parotid gland",
+  "cs": "příušní žláza",
+  "csAlt": [
+   "příušní slinná žláza"
+  ],
+  "la": "Glandula parotidea",
+  "laAlt": [
+   "Glandula parotis"
+  ],
+  "color": "#e9b872",
+  "paired": true,
+  "fn": "Největší slinná žláza, leží před uchem a pod ním. Její vývod ústí do dutiny ústní proti horním stoličkám. Prochází jí lícní nerv; při příušnicích oteče.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "submandibular-gland",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Submandibular gland",
+  "cs": "podčelistní žláza",
+  "csAlt": [
+   "podčelistní slinná žláza"
+  ],
+  "la": "Glandula submandibularis",
+  "laAlt": [],
+  "color": "#d08f45",
+  "paired": true,
+  "fn": "Párová slinná žláza pod okrajem dolní čelisti, její vývod ústí pod jazykem. Vytváří velkou část slin.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sublingual-gland",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Sublingual gland",
+  "cs": "podjazyková žláza",
+  "csAlt": [
+   "podjazyková slinná žláza"
+  ],
+  "la": "Glandula sublingualis",
+  "laAlt": [],
+  "color": "#f1cf8a",
+  "paired": true,
+  "fn": "Nejmenší z velkých slinných žláz, leží pod sliznicí na spodině ústní. Tvoří převážně hlenovité sliny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pharynx",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Pharynx",
+  "cs": "hltan",
+  "csAlt": [
+   "farynx"
+  ],
+  "la": "Pharynx",
+  "laAlt": [],
+  "color": "#d98880",
+  "paired": false,
+  "fn": "Svalová trubice za nosní dutinou, dutinou ústní a hrtanem. Dělí se na nosohltan, ústní a hrtanovou část a kříží se v něm dýchací a polykací cesty.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "oesophagus",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Oesophagus",
+  "cs": "jícen",
+  "csAlt": [
+   "ezofagus"
+  ],
+  "la": "Oesophagus",
+  "laAlt": [
+   "Esophagus"
+  ],
+  "color": "#c98f74",
+  "paired": false,
+  "fn": "Svalová trubice dlouhá asi 25 cm, posouvá sousta z hltanu do žaludku. Vede za průdušnicí a prochází bránicí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "stomach",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Stomach",
+  "cs": "žaludek",
+  "csAlt": [],
+  "la": "Gaster",
+  "laAlt": [
+   "Ventriculus",
+   "Stomachus"
+  ],
+  "color": "#f2a0a8",
+  "paired": false,
+  "fn": "Leží v horní části břicha vlevo pod bránicí. Shromažďuje potravu, mísí ji s kyselou žaludeční šťávou a začíná v něm trávení bílkovin.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "duodenum",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Duodenum",
+  "cs": "dvanáctník",
+  "csAlt": [
+   "duodenum"
+  ],
+  "la": "Duodenum",
+  "laAlt": [],
+  "color": "#e8b05c",
+  "paired": false,
+  "fn": "První část tenkého střeva, ve tvaru písmene C obkružuje hlavu slinivky. Ústí do něj žlučovod a vývod slinivky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "jejunum",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Jejunum",
+  "cs": "lačník",
+  "csAlt": [
+   "jejunum"
+  ],
+  "la": "Jejunum",
+  "laAlt": [
+   "Intestinum jejunum"
+  ],
+  "color": "#f5c3ad",
+  "paired": false,
+  "fn": "Střední část tenkého střeva, jeho kličky leží hlavně v levé horní části břicha. Vstřebává se v něm většina živin.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ileum",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Ileum",
+  "cs": "kyčelník",
+  "csAlt": [
+   "ileum"
+  ],
+  "la": "Ileum",
+  "laAlt": [
+   "Intestinum ileum"
+  ],
+  "color": "#dd9482",
+  "paired": false,
+  "fn": "Poslední část tenkého střeva, ústí do tlustého střeva v pravé dolní části břicha. Vstřebává se v něm vitamin B12 a žlučové kyseliny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vermiform-appendix",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Vermiform appendix",
+  "cs": "červovitý přívěsek",
+  "csAlt": [
+   "apendix",
+   "slepé střevo (lidově)",
+   "červovitý výběžek slepého střeva"
+  ],
+  "la": "Appendix vermiformis",
+  "laAlt": [
+   "Processus vermiformis"
+  ],
+  "color": "#a8462f",
+  "paired": false,
+  "fn": "Úzký výběžek slepého střeva v pravé dolní části břicha, obsahuje mízní tkáň. Jeho zánět (apendicitida) se lidově nazývá zánět slepého střeva.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ascending-colon",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Ascending colon",
+  "cs": "vzestupný tračník",
+  "csAlt": [
+   "vzestupná část tračníku"
+  ],
+  "la": "Colon ascendens",
+  "laAlt": [],
+  "color": "#c98a5e",
+  "paired": false,
+  "fn": "Část tlustého střeva v pravé části břicha, vede vzhůru k játrům. Vstřebává vodu a soli ze střevního obsahu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "transverse-colon",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Transverse colon",
+  "cs": "příčný tračník",
+  "csAlt": [
+   "příčná část tračníku"
+  ],
+  "la": "Colon transversum",
+  "laAlt": [],
+  "color": "#e0b080",
+  "paired": false,
+  "fn": "Část tlustého střeva, která vede napříč břichem od jater ke slezině. Vstřebává vodu a zahušťuje střevní obsah.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "descending-colon",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Descending colon",
+  "cs": "sestupný tračník",
+  "csAlt": [
+   "sestupná část tračníku"
+  ],
+  "la": "Colon descendens",
+  "laAlt": [],
+  "color": "#b06f48",
+  "paired": false,
+  "fn": "Část tlustého střeva v levé části břicha, vede od sleziny dolů. Zahušťuje a posouvá stolici. V modelu tato část zahrnuje i začátek esovité kličky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "fn"
+  ],
+  "quiz": true
+ },
+ {
+  "id": "sigmoid-colon",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Sigmoid colon",
+  "cs": "esovitá klička",
+  "csAlt": [
+   "sigmoideum",
+   "esovitý tračník"
+  ],
+  "la": "Colon sigmoideum",
+  "laAlt": [
+   "Colon sigmoides"
+  ],
+  "color": "#8f5636",
+  "paired": false,
+  "fn": "Esovitě prohnutá část tlustého střeva v levé dolní části břicha, přechází v konečník. V modelu tato část zahrnuje i konečník.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [
+   "fn"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "liver",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Liver",
+  "cs": "játra",
+  "csAlt": [],
+  "la": "Hepar",
+  "laAlt": [
+   "Iecur"
+  ],
+  "color": "#8e3b2e",
+  "paired": false,
+  "fn": "Největší žláza těla, leží vpravo pod bránicí. Zpracovávají živiny, tvoří žluč a krevní bílkoviny, ukládají glykogen a odbourávají léky a škodlivé látky.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "gallbladder",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Gallbladder",
+  "cs": "žlučník",
+  "csAlt": [],
+  "la": "Vesica biliaris",
+  "laAlt": [
+   "Vesica fellea"
+  ],
+  "color": "#5f9e3f",
+  "paired": false,
+  "fn": "Vak na spodní straně jater, kde se shromažďuje a zahušťuje žluč. Po jídle se stáhne a žluč odteče do dvanáctníku. Mohou v něm vznikat žlučové kameny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "bile-duct",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Bile duct",
+  "cs": "žlučovod",
+  "csAlt": [
+   "společný žlučovod",
+   "hlavní žlučovod"
+  ],
+  "la": "Ductus biliaris",
+  "laAlt": [
+   "Ductus choledochus"
+  ],
+  "color": "#9ccb4a",
+  "paired": false,
+  "fn": "Odvádí žluč z jater a žlučníku do dvanáctníku. Když ho ucpe kámen, vzniká žloutenka.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pancreas",
+  "system": "organs",
+  "group": "travici",
+  "tissue": "organ",
+  "en": "Pancreas",
+  "cs": "slinivka břišní",
+  "csAlt": [
+   "slinivka",
+   "pankreas"
+  ],
+  "la": "Pancreas",
+  "laAlt": [],
+  "color": "#f0cf7d",
+  "paired": false,
+  "fn": "Leží napříč za žaludkem. Tvoří trávicí šťávu, která odtéká do dvanáctníku, a v Langerhansových ostrůvcích inzulin a glukagon, které řídí hladinu cukru v krvi.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "kidney",
+  "system": "organs",
+  "group": "mocova",
+  "tissue": "organ",
+  "en": "Kidney",
+  "cs": "ledvina",
+  "csAlt": [],
+  "la": "Ren",
+  "laAlt": [],
+  "color": "#9c4a3c",
+  "paired": true,
+  "fn": "Párový orgán za pobřišnicí po stranách bederní páteře, pravá bývá o něco níže. Filtruje krev a tvoří moč, řídí množství vody a solí a tvoří erytropoetin.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ureter",
+  "system": "organs",
+  "group": "mocova",
+  "tissue": "organ",
+  "en": "Ureter",
+  "cs": "močovod",
+  "csAlt": [
+   "uretera",
+   "ureter"
+  ],
+  "la": "Ureter",
+  "laAlt": [],
+  "color": "#e6c34a",
+  "paired": true,
+  "fn": "Tenká svalová trubice dlouhá asi 25–30 cm. Stahy její stěny posouvají moč z ledviny do močového měchýře; uvíznutý kámen způsobuje ledvinovou koliku.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "urinary-bladder",
+  "system": "organs",
+  "group": "mocova",
+  "tissue": "organ",
+  "en": "Urinary bladder",
+  "cs": "močový měchýř",
+  "csAlt": [],
+  "la": "Vesica urinaria",
+  "laAlt": [],
+  "color": "#f7dc7c",
+  "paired": false,
+  "fn": "Svalový vak v malé pánvi za stydkou sponou, shromažďuje moč. Nucení na močení přichází obvykle při náplni asi 150–300 ml.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "urethra",
+  "system": "organs",
+  "group": "mocova",
+  "tissue": "organ",
+  "en": "Urethra",
+  "cs": "močová trubice",
+  "csAlt": [
+   "uretra"
+  ],
+  "la": "Urethra",
+  "laAlt": [
+   "Urethra masculina"
+  ],
+  "color": "#cf9a1c",
+  "paired": false,
+  "fn": "Odvádí moč z močového měchýře ven z těla. V modelu je mužská močová trubice, která odvádí i sperma; ženská je mnohem kratší (asi 3–5 cm), proto mají ženy častěji záněty močových cest.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "testis",
+  "system": "organs",
+  "group": "pohlavni",
+  "tissue": "organ",
+  "en": "Testis",
+  "cs": "varle",
+  "csAlt": [],
+  "la": "Testis",
+  "laAlt": [
+   "Orchis"
+  ],
+  "color": "#e6c9b8",
+  "paired": true,
+  "fn": "Párová mužská pohlavní žláza v šourku. Tvoří spermie a mužský hormon testosteron.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "epididymis",
+  "system": "organs",
+  "group": "pohlavni",
+  "tissue": "organ",
+  "en": "Epididymis",
+  "cs": "nadvarle",
+  "csAlt": [],
+  "la": "Epididymis",
+  "laAlt": [],
+  "color": "#c27d96",
+  "paired": true,
+  "fn": "Přiléhá k zadnímu okraji varlete. Dozrávají v něm a shromažďují se spermie.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "ductus-deferens",
+  "system": "organs",
+  "group": "pohlavni",
+  "tissue": "organ",
+  "en": "Ductus deferens",
+  "cs": "chámovod",
+  "csAlt": [
+   "semenovod"
+  ],
+  "la": "Ductus deferens",
+  "laAlt": [
+   "Vas deferens"
+  ],
+  "color": "#a98fd0",
+  "paired": true,
+  "fn": "Odvádí spermie z nadvarlete tříselným kanálem do pánve. V prostatě ústí jako vystřikovací vývod do močové trubice.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "seminal-gland",
+  "system": "organs",
+  "group": "pohlavni",
+  "tissue": "organ",
+  "en": "Seminal gland",
+  "cs": "semenný váček",
+  "csAlt": [
+   "měchýřková žláza",
+   "semenný měchýřek"
+  ],
+  "la": "Glandula seminalis",
+  "laAlt": [
+   "Vesicula seminalis",
+   "Glandula vesiculosa"
+  ],
+  "color": "#dcb95e",
+  "paired": true,
+  "fn": "Párová žláza za močovým měchýřem. Tvoří velkou část tekutiny spermatu, která vyživuje spermie.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "prostate",
+  "system": "organs",
+  "group": "pohlavni",
+  "tissue": "organ",
+  "en": "Prostate",
+  "cs": "předstojná žláza",
+  "csAlt": [
+   "prostata"
+  ],
+  "la": "Prostata",
+  "laAlt": [],
+  "color": "#b9785f",
+  "paired": false,
+  "fn": "Leží pod močovým měchýřem a obklopuje začátek močové trubice. Její výměšek je součástí spermatu. Zvětšená prostata ve vyšším věku ztěžuje močení; vyšetřuje se přes konečník.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "penis",
+  "system": "organs",
+  "group": "pohlavni",
+  "tissue": "organ",
+  "en": "Penis",
+  "cs": "penis",
+  "csAlt": [
+   "pyj",
+   "mužský pohlavní úd"
+  ],
+  "la": "Penis",
+  "laAlt": [],
+  "color": "#e3a892",
+  "paired": false,
+  "fn": "Zevní mužský pohlavní orgán, prochází jím močová trubice. Tvoří ho topořivá tělesa, která se při erekci naplní krví.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "hypophysis",
+  "system": "organs",
+  "group": "zlazy",
+  "tissue": "organ",
+  "en": "Hypophysis",
+  "cs": "podvěsek mozkový",
+  "csAlt": [
+   "hypofýza",
+   "mozkový podvěsek"
+  ],
+  "la": "Hypophysis",
+  "laAlt": [
+   "Glandula pituitaria"
+  ],
+  "color": "#f08a5d",
+  "paired": false,
+  "fn": "Malá žláza na spodině mozku v tureckém sedle klínové kosti. Jejími hormony se řídí růst, štítná žláza, nadledviny a pohlavní žlázy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pineal-gland",
+  "system": "organs",
+  "group": "zlazy",
+  "tissue": "organ",
+  "en": "Pineal gland",
+  "cs": "šišinka",
+  "csAlt": [
+   "epifýza",
+   "nadvěsek mozkový",
+   "šišinka mozková"
+  ],
+  "la": "Glandula pinealis",
+  "laAlt": [
+   "Corpus pineale",
+   "Epiphysis cerebri"
+  ],
+  "color": "#7d6bb5",
+  "paired": false,
+  "fn": "Drobná žláza v zadní části mezimozku. Tvoří melatonin, který řídí střídání spánku a bdění.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "thyroid-gland",
+  "system": "organs",
+  "group": "zlazy",
+  "tissue": "organ",
+  "en": "Thyroid gland",
+  "cs": "štítná žláza",
+  "csAlt": [],
+  "la": "Glandula thyreoidea",
+  "laAlt": [
+   "Glandula thyroidea"
+  ],
+  "color": "#b5434c",
+  "paired": false,
+  "fn": "Leží na přední straně krku pod hrtanem, má dva laloky spojené můstkem. Její hormony řídí látkovou přeměnu, tvoří také kalcitonin. K tvorbě hormonů potřebuje jod.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "parathyroid-glands",
+  "system": "organs",
+  "group": "zlazy",
+  "tissue": "organ",
+  "en": "Parathyroid glands",
+  "cs": "příštítná tělíska",
+  "csAlt": [
+   "příštítné žlázy"
+  ],
+  "la": "Glandulae parathyreoideae",
+  "laAlt": [
+   "Glandulae parathyroideae"
+  ],
+  "color": "#f2c641",
+  "paired": true,
+  "fn": "Obvykle čtyři drobné žlázy na zadní straně štítné žlázy. Tvoří parathormon, který zvyšuje hladinu vápníku v krvi.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "suprarenal-gland",
+  "system": "organs",
+  "group": "zlazy",
+  "tissue": "organ",
+  "en": "Suprarenal gland",
+  "cs": "nadledvina",
+  "csAlt": [],
+  "la": "Glandula suprarenalis",
+  "laAlt": [
+   "Glandula adrenalis"
+  ],
+  "color": "#f0a63a",
+  "paired": true,
+  "fn": "Leží na horním pólu ledviny. Kůra tvoří kortizol a aldosteron, dřeň adrenalin a noradrenalin.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "spleen",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Spleen",
+  "cs": "slezina",
+  "csAlt": [],
+  "la": "Lien",
+  "laAlt": [
+   "Splen"
+  ],
+  "color": "#7a4a8f",
+  "paired": false,
+  "fn": "Leží vlevo pod bránicí ve výši 9.–11. žebra. Odstraňuje staré červené krvinky a podílí se na obraně těla. Při úrazu břicha může prasknout a silně krvácet.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "thymus",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Thymus",
+  "cs": "brzlík",
+  "csAlt": [
+   "thymus"
+  ],
+  "la": "Thymus",
+  "laAlt": [],
+  "color": "#d9c27e",
+  "paired": false,
+  "fn": "Leží za hrudní kostí před velkými cévami. Dozrávají v něm T-lymfocyty; největší význam má v dětství, po pubertě se postupně mění v tukovou tkáň.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "palatine-tonsil",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Palatine tonsil",
+  "cs": "patrová mandle",
+  "csAlt": [
+   "krční mandle",
+   "mandle"
+  ],
+  "la": "Tonsilla palatina",
+  "laAlt": [],
+  "color": "#e07b52",
+  "paired": true,
+  "fn": "Párová mízní tkáň mezi patrovými oblouky na přechodu úst a hltanu. Chrání před infekcí; její zánět je angína.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lymph-nodes-of-head",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Lymph nodes of head",
+  "cs": "mízní uzliny hlavy",
+  "csAlt": [
+   "lymfatické uzliny hlavy"
+  ],
+  "la": "Nodi lymphoidei capitis",
+  "laAlt": [
+   "Nodi lymphatici capitis"
+  ],
+  "color": "#7fbf5a",
+  "paired": true,
+  "fn": "Skupiny uzlin za uchem, před uchem, v týle a na tváři. Filtrují mízu z obličeje a vlasové části hlavy.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "lymph-nodes-of-neck",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Lymph nodes of neck",
+  "cs": "krční mízní uzliny",
+  "csAlt": [
+   "krční lymfatické uzliny",
+   "mízní uzliny krku"
+  ],
+  "la": "Nodi lymphoidei colli",
+  "laAlt": [
+   "Nodi lymphatici colli",
+   "Nodi lymphatici cervicales"
+  ],
+  "color": "#4f9e4a",
+  "paired": false,
+  "fn": "Uzliny na krku včetně podčelistních, podbradkových a nadklíčkových. Filtrují mízu z hlavy a krku, při infekci v krku bývají hmatné a bolestivé.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "axillary-lymph-nodes",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Axillary lymph nodes",
+  "cs": "podpažní mízní uzliny",
+  "csAlt": [
+   "axilární uzliny",
+   "podpažní lymfatické uzliny"
+  ],
+  "la": "Nodi axillares",
+  "laAlt": [
+   "Nodi lymphoidei axillares",
+   "Nodi lymphatici axillares"
+  ],
+  "color": "#5fae6e",
+  "paired": true,
+  "fn": "Uzliny v podpaží, filtrují mízu z horní končetiny, prsu a horní části hrudníku. Vyšetřují se při rakovině prsu.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lymph-nodes-of-upper-limb",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Lymph nodes of upper limb",
+  "cs": "mízní uzliny horní končetiny",
+  "csAlt": [
+   "loketní a pažní uzliny",
+   "lymfatické uzliny horní končetiny"
+  ],
+  "la": "Nodi lymphoidei membri superioris",
+  "laAlt": [
+   "Nodi lymphatici membri superioris"
+  ],
+  "color": "#8ccf7e",
+  "paired": true,
+  "fn": "Uzliny v loketní jamce a podél pažních cév. Filtrují mízu z ruky a předloktí, která pak teče do podpažních uzlin.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "thoracic-lymph-nodes",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Thoracic lymph nodes",
+  "cs": "mízní uzliny hrudníku",
+  "csAlt": [
+   "hrudní mízní uzliny",
+   "lymfatické uzliny hrudníku",
+   "nitrohrudní uzliny"
+  ],
+  "la": "Nodi lymphoidei thoracis",
+  "laAlt": [
+   "Nodi lymphatici thoracis"
+  ],
+  "color": "#3f8f5e",
+  "paired": false,
+  "fn": "Uzliny podél průdušnice, průdušek, jícnu a hrudní kosti. Filtrují mízu z plic a dalších orgánů hrudníku a z jeho stěny.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "abdominal-lymph-nodes",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Abdominal lymph nodes",
+  "cs": "mízní uzliny břicha",
+  "csAlt": [
+   "břišní mízní uzliny",
+   "lymfatické uzliny břicha"
+  ],
+  "la": "Nodi lymphoidei abdominis",
+  "laAlt": [
+   "Nodi lymphatici abdominis"
+  ],
+  "color": "#9acb52",
+  "paired": false,
+  "fn": "Uzliny podél břišní aorty, dolní duté žíly a tepen žaludku, střev, slinivky a sleziny. Filtrují mízu z břišních orgánů.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "pelvic-lymph-nodes",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Pelvic lymph nodes",
+  "cs": "mízní uzliny pánve",
+  "csAlt": [
+   "pánevní mízní uzliny",
+   "lymfatické uzliny pánve"
+  ],
+  "la": "Nodi lymphoidei pelvis",
+  "laAlt": [
+   "Nodi lymphatici pelvis"
+  ],
+  "color": "#6b9e3a",
+  "paired": false,
+  "fn": "Uzliny podél kyčelních cév a u pánevních orgánů. Filtrují mízu z močového měchýře, konečníku, vnitřních pohlavních orgánů a z dolních končetin.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "inguinal-lymph-nodes",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Inguinal lymph nodes",
+  "cs": "tříselné mízní uzliny",
+  "csAlt": [
+   "tříselné uzliny",
+   "inguinální uzliny",
+   "tříselné lymfatické uzliny"
+  ],
+  "la": "Nodi inguinales",
+  "laAlt": [
+   "Nodi lymphoidei inguinales",
+   "Nodi lymphatici inguinales"
+  ],
+  "color": "#57b894",
+  "paired": true,
+  "fn": "Uzliny v třísle, filtrují mízu z dolní končetiny, zevního genitálu, hráze a hýždí. Bývají hmatné i u zdravých lidí.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lymph-nodes-of-lower-limb",
+  "system": "organs",
+  "group": "lymfaticka",
+  "tissue": "organ",
+  "en": "Lymph nodes of lower limb",
+  "cs": "mízní uzliny dolní končetiny",
+  "csAlt": [
+   "podkolenní uzliny",
+   "lymfatické uzliny dolní končetiny"
+  ],
+  "la": "Nodi lymphoidei membri inferioris",
+  "laAlt": [
+   "Nodi lymphatici membri inferioris"
+  ],
+  "color": "#a5d06b",
+  "paired": true,
+  "fn": "Uzliny v podkolenní jamce a podél bércových cév. Filtrují mízu z nohy a bérce, která pak teče do tříselných uzlin.",
+  "sources": [
+   "ta2"
+  ],
+  "unsure": [],
+  "quiz": false
+ }
+]

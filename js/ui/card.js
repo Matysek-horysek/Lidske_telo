@@ -49,6 +49,7 @@ export class Card {
       const also = [...(e.csAlt || []), ...(e.laAlt || [])];
       if (also.length) rows.push(el('p', { class: 'also' }, el('span', { text: 'Také: ' }), also.join(', ')));
     }
+    if (!e.missing && e.system !== 'skeletal') rows.push(el('p', { class: 'caveat', text: 'Orientační popis, údaje si ověř v učebnici.' }));
     if (pair) {
       const make = (value, label) => el('button', { type: 'button', 'aria-pressed': String(state === value), onclick: () => this.actions.side(value), text: label });
       rows.unshift(el('div', { class: 'seg', role: 'group', 'aria-label': 'Strana těla' }, make('r', 'Pravá'), make('l', 'Levá'), make('both', 'Obě strany')));

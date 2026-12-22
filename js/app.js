@@ -1,5 +1,6 @@
-import { DEFAULT_TISSUE, START_SYSTEM } from './config.js';
+import { COVERS, PRESETS, START_SYSTEM } from './config.js';
 import { AtlasData, download, nameOf } from './data.js';
+import { Quiz } from './quiz.js';
 import { Router } from './router.js';
 import { Viewer } from './viewer/viewer.js';
 import { $, el } from './ui/dom.js';
@@ -14,7 +15,7 @@ const isSheet = () => !WIDE.matches && !SHORT.matches;
 const keyOf = (id, side) => `${id}__${side}`;
 
 const data = new AtlasData();
-let viewer, card, cardSheet, systemsSheet, systems, search, router;
+let viewer, card, cardSheet, systemsSheet, systems, search, router, quiz;
 let selection = null;          // { id, sides: ['l'] }
 let anchor = null;             // bod v modelu, ke kterému vede čára z karty
 const undoStack = [];          // skryté části po krocích
@@ -53,7 +54,7 @@ async function loadSystem(id, onProgress) {
     const m = data.manifest[id];
     loading.set(id, (async () => {
       const [buffer] = await Promise.all([download(m.file, m.bytes, onProgress), data.loadParts(id)]);
-      await viewer.addSystem(id, buffer, (part) => data.entry(part)?.tissue || DEFAULT_TISSUE[id]);
+      await viewer.addSystem(id, buffer, (part) => data.entry(part));
       for (const k of viewer.keys(id)) { const p = viewer.part(k); data.entryOrStub(p.id, id, p.side); }
     })().finally(() => loading.delete(id)));
   }
@@ -66,6 +67,7 @@ async function setSystem(id, on) {
     viewer.setSystemVisible(id, false);
     systems.set(id, { on: false });
     if (selection && data.entry(selection.id)?.system === id) closeCard();
+    offerUncover();
     return true;
   }
   wanted.add(id);
@@ -85,7 +87,66 @@ async function setSystem(id, on) {
   const show = wanted.has(id);
   viewer.setSystemVisible(id, show);
   systems.set(id, { on: show });
+  offerUncover();
   return show;
+}
+
+function setOpacity(id, opacity) {
+  viewer.setSystemOpacity(id, opacity);
+  systems.show(id, opacity);
+  offerUncover();
+}
+
+/** Plné soustavy, které zakrývají soustavu `id`. */
+const covering = (id) => Object.keys(COVERS).filter((c) => COVERS[c].includes(id) && viewer.getSystem(c).visible && viewer.getSystem(c).opacity > 0.5);
+
+function offerUncover() {
+  for (const s of data.systems) systems.setCovered(s.id, viewer.getSystem(s.id).visible ? covering(s.id).map((c) => data.system(c).short) : []);
+}
+
+/** Zapne přesně dané soustavy s daným krytím; ostatní vypne. Vrací false, když se některá nenačte. */
+async function showSystems(wantedOpacity) {
+  for (const s of data.systems) {
+    const o = wantedOpacity[s.id];
+    if (!o && viewer.getSystem(s.id).visible) await setSystem(s.id, false);
+  }
+  const done = await Promise.all(Object.entries(wantedOpacity).map(async ([id, o]) => {
+    if (!viewer.getSystem(id).visible && !(await setSystem(id, true))) return false;
+    if (viewer.getSystem(id).opacity !== o) setOpacity(id, o);
+    return true;
+  }));
+  return done.every(Boolean);
+}
+
+/** Klíče částí skupiny; bez popisů dat prázdné. */
+const groupKeys = (system, group) => data.parts({ system, group }).flatMap((e) => viewer.sidesOf(e.id).map((s) => keyOf(e.id, s)));
+
+async function applyPreset(p) {
+  closeSystems();
+  if (selection) closeCard();
+  restoreAll();
+  await showSystems(p.systems);
+  const keys = p.focus ? groupKeys(p.main, p.focus) : [];
+  if (keys.length) viewer.focus(keys, { theta: p.theta, margin: 1.25 }); else viewer.resetCamera();
+}
+
+/** Stav zobrazení, ke kterému se vrátí ukončený kvíz. */
+function snapshot() {
+  const g = viewer.controls.goal;
+  return {
+    systems: Object.fromEntries(data.systems.filter((s) => viewer.getSystem(s.id).visible).map((s) => [s.id, viewer.getSystem(s.id).opacity])),
+    hidden: [...viewer.hidden], isolated: viewer.isolated && [...viewer.isolated], undo: [...undoStack], home: viewer.home,
+    camera: { target: g.target.clone(), theta: g.theta, phi: g.phi, dist: g.dist },
+  };
+}
+
+async function restore(s) {
+  restoreAll();
+  await showSystems(s.systems);
+  undoStack.push(...s.undo);
+  if (s.hidden.length) viewer.setVisible(s.hidden, false);
+  if (s.isolated) viewer.isolate(s.isolated);
+  if (s.home) viewer.resetCamera(); else viewer.controls.animateTo(s.camera, 500, true);
 }
 
 // -------------------------------------------------------------------- výběr
@@ -107,6 +168,7 @@ function select(id, sides, { point = null, focus = false, push = true } = {}) {
   if (viewer.isolated && !keys.every((k) => viewer.isolated.has(k))) viewer.isolate(null);
   if (keys.some((k) => viewer.hidden.has(k))) viewer.setVisible(keys, true);
   viewer.select(keys);
+  if (point) viewer.setXray(null); else if (viewer.xray && !focus) viewer.setXray(keys);
   anchor = point || viewer.part(keys[0]).anchor;
   const entry = data.entry(id);
   card.show(entry, real, sides);
@@ -116,13 +178,14 @@ function select(id, sides, { point = null, focus = false, push = true } = {}) {
   cardSheet.set(!isSheet() || (cardSheet.state === 'full' && !focus) ? 'full' : 'peek');
   document.title = `${nameOf(entry)} | Atlas lidského těla`;
   hideHint();
-  if (focus) viewer.focus(keys, { orient: true });
+  if (focus) viewer.focus(keys, { orient: true, reveal: true });
   else viewer.ensureVisible(keys, point);
 }
 
 function clearSelection() {
   selection = null; anchor = null;
   viewer.select([]);
+  viewer.setXray(null);
   cardSheet.set('closed');
   document.body.classList.remove('has-card');
   document.title = 'Atlas lidského těla';
@@ -174,11 +237,13 @@ function restoreAll() { undoStack.length = 0; viewer.restoreAll(); }
 
 /** Štítek se stavem: co je skryté nebo izolované a jak to vrátit. */
 function renderState() {
+  if (quiz?.active) return;
   const box = $('#state'), chips = [];
   if (viewer.isolated) {
     const ids = [...new Set([...viewer.isolated].map((k) => viewer.part(k)?.id))];
     chips.push(el('div', { class: 'chip' }, el('span', { text: `Izolováno: ${nameOf(data.entry(ids[0])).toLocaleLowerCase('cs')}` }), el('button', { type: 'button', text: 'Zrušit', onclick: () => viewer.isolate(null) })));
   }
+  if (viewer.xray) chips.push(el('div', { class: 'chip' }, el('span', { text: 'Okolí je průhledné' }), el('button', { type: 'button', text: 'Zrušit', onclick: () => viewer.setXray(null) })));
   if (viewer.hidden.size) {
     chips.push(el('div', { class: 'chip' }, el('span', { text: `Skryto: ${viewer.hidden.size}` }),
       el('button', { type: 'button', text: 'Zpět', 'aria-label': 'Vrátit naposledy skrytou část', onclick: undoHide }),
@@ -195,6 +260,7 @@ function layout() {
   const h = innerHeight;
   document.body.dataset.layout = WIDE.matches ? 'wide' : SHORT.matches ? 'short' : 'sheet';
   if (WIDE.matches && systemsSheet.state !== 'full') { systemsSheet.set('full'); return; }
+  if (quiz?.active) { quiz.arrange(); return; }
   const covered = Math.max(cardSheet.covered(), systemsSheet.covered());
   document.documentElement.style.setProperty('--covered', `${covered}px`);
   document.body.classList.toggle('tall-sheet', isSheet() && covered > h * 0.52);
@@ -312,6 +378,7 @@ function bindControls() {
   document.addEventListener('keydown', keys);
   for (const q of [WIDE, SHORT]) q.addEventListener('change', relayout);
   addEventListener('resize', layout);
+  addEventListener('scroll', () => { if (scrollX || scrollY) scrollTo(0, 0); });   // starší prohlížeče bez overflow: clip
 }
 
 /** Přechod mezi mobilem na výšku, na šířku a počítačem. */
@@ -325,6 +392,7 @@ function relayout() {
 }
 
 function keys(e) {
+  if (quiz?.active) { quiz.key(e); return; }
   if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]')) return;
   if (e.key === 'Escape') {
     if (!$('#menu').hidden) toggleMenu(false);
@@ -418,11 +486,12 @@ function buildUi() {
     onLayers: (layer) => {
       if (layer !== 'search') search.close();
       if (layer !== 'systems') closeSystems(false);
+      if (layer !== 'quiz') quiz.leave();
     },
   });
   card = new Card($('#card'), data, {
     close: closeCard, hide: hideSelected, isolate: toggleIsolate, share,
-    focus: () => { if (isSheet() && cardSheet.state === 'full') cardSheet.set('peek'); viewer.focus(selectedKeys(), { orient: true }); },
+    focus: () => { if (isSheet() && cardSheet.state === 'full') cardSheet.set('peek'); viewer.focus(selectedKeys(), { orient: true, reveal: true }); },
     side: (s) => select(selection.id, s === 'both' ? ['r', 'l'] : [s]),
   });
   const changed = () => { layout(); viewer.invalidate(); };
@@ -439,13 +508,22 @@ function buildUi() {
     },
   });
   systemsSheet = new Sheet($('#systems'), { isSheet, onChange: changed, onClose: () => { router.closeLayer('systems'); if (selection) cardSheet.set('peek'); } });
-  systems = new SystemsPanel($('#systems-list'), data, { onToggle: setSystem, onOpacity: (id, o) => viewer.setSystemOpacity(id, o) });
+  systems = new SystemsPanel($('#systems-list'), data, { 
+    presets: PRESETS, onPreset: applyPreset, onToggle: setSystem, onOpacity: setOpacity,
+    onUncover: (id) => { for (const c of covering(id)) setOpacity(c, 0.2); },
+  });
   search = new SearchBox(data, {
     exists: (e) => !viewer.hasSystem(e.system) || viewer.sidesOf(e.id).length > 0,
     onOpen: () => { if (!WIDE.matches) { closeSystems(false); router.openLayer('search'); } },
     onClose: (user) => { if (user) router.closeLayer('search'); },
     onPick: (e) => openPart(e.id),
   });
+  quiz = new Quiz({
+    data, viewer, toast, store, openPart, showSystems, snapshot, restore,
+    prepare: () => { closeSystems(false); search.close(); if (selection) closeCard(); restoreAll(); $('#state').replaceChildren(); router.openLayer('quiz'); },
+    finish: (back) => { if (back) router.closeLayer('quiz'); layout(); viewer.reframe(); renderState(); },
+  });
+  $('#btn-quiz').addEventListener('click', () => quiz.open());
   bindControls();
   if (WIDE.matches) systemsSheet.set('full');
   layout();
@@ -461,4 +539,4 @@ try {
 }
 
 /** Rozhraní pro další moduly (kvíz). */
-export const atlas = { data, get viewer() { return viewer; }, openPart, closeCard, setSystem, restoreAll, toast };
+export const atlas = { data, get viewer() { return viewer; }, get quiz() { return quiz; }, openPart, closeCard, setSystem, showSystems, restoreAll, toast };

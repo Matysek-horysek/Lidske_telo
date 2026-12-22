@@ -15,6 +15,9 @@ export function el(tag, props = {}, ...children) {
   return n;
 }
 
+/** Vymění obsah prvku a prázdné položky vynechá. */
+export const fill = (node, ...children) => node.replaceChildren(...children.flat().filter((c) => c !== null && c !== undefined && c !== false));
+
 /** Ikona ze sady v index.html. */
 export function icon(name) {
   const NS = 'http://www.w3.org/2000/svg';

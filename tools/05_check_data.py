@@ -7,7 +7,7 @@ extra = {'muscular': {'origin', 'insertion', 'innervation'}, 'arterial': {'from'
 for f in sorted(glob.glob(R + '/data/parts/*.json')):
     sy = os.path.basename(f)[:-5]; d = json.load(open(f)); names = collections.Counter(); nul = 0
     for p in d:
-        i = p.get('id'); keys = base | extra.get(sy, set())
+        i = p.get('id'); keys = base | extra.get(sy, set()) | ({'color'} & set(p))
         if set(p) != keys: err.append((i, 'klíče', set(p) ^ keys))
         if i in ids: err.append((i, 'duplicitní id'))
         ids.add(i)
