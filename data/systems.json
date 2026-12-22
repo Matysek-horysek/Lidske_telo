@@ -1,0 +1,22 @@
+[
+  { "id": "skeletal", "cs": "Kosterní soustava", "short": "Kosti", "la": "Systema skeletale", "color": "#e9dcc3",
+    "groups": [
+      { "id": "lebka", "cs": "Lebka" },
+      { "id": "zuby", "cs": "Zuby" },
+      { "id": "sluchove-kustky", "cs": "Sluchové kůstky" },
+      { "id": "hrtan-nos", "cs": "Chrupavky hrtanu a nosu" },
+      { "id": "pater", "cs": "Páteř" },
+      { "id": "plotenky", "cs": "Meziobratlové ploténky" },
+      { "id": "hrudnik", "cs": "Hrudník" },
+      { "id": "horni-koncetina", "cs": "Horní končetina" },
+      { "id": "ruka", "cs": "Ruka" },
+      { "id": "panev", "cs": "Pánev" },
+      { "id": "dolni-koncetina", "cs": "Dolní končetina" },
+      { "id": "noha", "cs": "Noha" }
+    ] },
+  { "id": "muscular", "cs": "Svalová soustava", "short": "Svaly", "la": "Systema musculare", "color": "#c8453b", "groups": [] },
+  { "id": "arterial", "cs": "Tepny", "short": "Tepny", "la": "Arteriae", "color": "#e0202b", "groups": [] },
+  { "id": "venous", "cs": "Žíly", "short": "Žíly", "la": "Venae", "color": "#2f62d9", "groups": [] },
+  { "id": "nervous", "cs": "Nervová soustava", "short": "Nervy", "la": "Systema nervosum", "color": "#f0b429", "groups": [] },
+  { "id": "organs", "cs": "Vnitřní orgány", "short": "Orgány", "la": "Viscera", "color": "#b5698f", "groups": [] }
+]
