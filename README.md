@@ -35,4 +35,4 @@ Stačí libovolný statický server ve složce projektu, například `python3 -m
 
 Potřeba je Python s balíčky `bpy` a `numpy`, Node.js a soubor `Startup.blend` ze Z-Anatomy.
 V `tools/` se po `npm install` spouští postupně `01_export_blend.py`, `01b_detail_bodyparts3d.py`, `02_weld.py`, `03_glb.mjs`
-a `04_check_glb.mjs`; data kontroluje `05_check_data.py`.
+a `04_check_glb.mjs`; data kontroluje `05_check_data.py`. Před každým nasazením se spouští `06_version.py`.
