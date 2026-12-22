@@ -12,6 +12,8 @@ export class Sheet {
     this.offset = 0;
     this.apply();
     this.handle.addEventListener('click', () => { if (!this.dragged) this.set(this.state === 'peek' ? 'full' : this.canPeek ? 'peek' : 'closed', true); });
+    // Klepnutí na název kartu rozbalí nebo sbalí, nejen úzké držátko.
+    if (peek) this.head.addEventListener('click', (e) => { if (!this.dragged && this.isSheet() && !e.target.closest('button, a, input')) this.set(this.state === 'peek' ? 'full' : 'peek', true); });
     for (const n of new Set([this.handle, this.head])) {
       n.addEventListener('pointerdown', (e) => this.start(e));
       n.addEventListener('pointermove', (e) => this.drag(e));

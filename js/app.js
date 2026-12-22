@@ -8,7 +8,7 @@ import { SearchBox } from './ui/searchbox.js';
 import { Sheet } from './ui/sheet.js';
 import { SystemsPanel } from './ui/systems.js';
 
-const WIDE = matchMedia('(min-width: 1000px) and (min-height: 501px)');
+const WIDE = matchMedia('(min-width: 1200px) and (min-height: 501px)');
 const SHORT = matchMedia('(max-height: 500px) and (orientation: landscape)');
 const isSheet = () => !WIDE.matches && !SHORT.matches;
 const keyOf = (id, side) => `${id}__${side}`;

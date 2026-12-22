@@ -215,15 +215,19 @@ export class Viewer extends EventTarget {
     this.emit('change');
   }
 
+  /** Vybraná část je jediná na obrazovce; nechá si přirozenou barvu, aby byl vidět její reliéf. */
+  get alone() { return !!this.isolated && this.isolated.size === this.selected.length && this.selected.every((k) => this.isolated.has(k)); }
+
   /** Přepíše stavovou texturu: RGB = barva, A = 0 skryto / 200 zvýrazněno / 255 běžně. */
   paint(s) {
-    const selected = new Set(this.selected);
+    const selected = new Set(this.selected), alone = this.alone;
     for (const p of s.baked.parts) {
       let mark = 255, rgb;
       if (this.marks.has(p.key)) { rgb = toBytes(this.marks.get(p.key)); mark = MARKED; }
-      else if (selected.has(p.key)) { rgb = toBytes(SELECT_COLOR); mark = MARKED; }
+      else if (selected.has(p.key) && !alone) { rgb = toBytes(SELECT_COLOR); mark = MARKED; }
       else if (this.colorMode === 'distinct') rgb = distinctColor(s.order.get(p.id));
       else rgb = tissueColor(TISSUE_COLORS[s.tissueOf(p.id)] || TISSUE_COLORS[DEFAULT_TISSUE[s.id]] || '#cccccc', p.id);
+      if (alone && selected.has(p.key)) mark = MARKED;   // plně krytá i v průhledné soustavě
       s.texels.set([rgb[0], rgb[1], rgb[2], this.partShown(p) ? mark : 0], p.index * 4);
     }
     s.texture.needsUpdate = true;
@@ -233,7 +237,7 @@ export class Viewer extends EventTarget {
   updateGhosts() {
     for (const g of this.ghosts) { this.scene.remove(g); g.material.dispose(); }
     this.ghosts = [];
-    for (const key of new Set([...this.selected, ...this.marks.keys()])) {
+    for (const key of new Set([...(this.alone ? [] : this.selected), ...this.marks.keys()])) {
       if (!this.isVisible(key)) continue;
       const p = this.part(key), s = this.systems.get(p.system);
       const g = new BufferGeometry();
