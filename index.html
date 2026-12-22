@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas lidského těla</title>
+<meta name="description" content="Interaktivní 3D atlas lidského těla v češtině: kosti s českými a latinskými názvy, vyhledávání, skrývání a izolování částí. Funguje v mobilu i na počítači.">
+<meta name="theme-color" content="#d3e6f1">
+<meta property="og:title" content="Atlas lidského těla">
+<meta property="og:description" content="Interaktivní 3D atlas s českými a latinskými názvy.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d5c50'/%3E%3Cpath d='M9.3 6.2a3.2 3.2 0 0 1 4.6 3.4l8.5 8.5a3.2 3.2 0 1 1 1.5 4.3 3.2 3.2 0 1 1-4.3-1.5l-8.5-8.5a3.2 3.2 0 1 1-1.5-4.3 3.2 3.2 0 0 1-.3-1.9z' fill='%23fff6df'/%3E%3C/svg%3E">
+<!-- Verze celého webu je jen tady: zvyš ji při každém nasazení, které mění css/, data/ nebo models/. -->
+<link rel="stylesheet" id="app-css" href="css/app.css?v=1">
+<script>
+  window.ATLAS_VERSION = document.getElementById('app-css').href.split('?v=')[1];
+  // Kostra a její popisy se začnou stahovat hned, ještě než naběhne aplikace.
+  ['data/systems.json', 'models/manifest.json', 'data/parts/skeletal.json', 'models/skeletal.glb'].forEach(function (file) {
+    var link = document.createElement('link');
+    link.rel = 'preload'; link.as = 'fetch'; link.crossOrigin = 'anonymous';
+    link.href = file + '?v=' + window.ATLAS_VERSION;
+    document.head.appendChild(link);
+  });
+</script>
+<link rel="modulepreload" href="vendor/three/three.min.js">
+<link rel="modulepreload" href="js/viewer/viewer.js">
+<style>html{background:#c3dcea}body{margin:0}body:not(.ready)>:not(#loading):not(#error):not(#stage){visibility:hidden}</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="i-search"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></g>
+    <g id="i-menu"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+    <g id="i-close"><path d="m6 6 12 12M18 6 6 18"/></g>
+    <g id="i-layers"><path d="m12 3.5 8.5 4.6L12 12.7 3.5 8.1zM4 12.3l8 4.4 8-4.4M4 16.3l8 4.4 8-4.4"/></g>
+    <g id="i-turn"><path d="M12 5.2c4.7 0 8.5 2 8.5 4.5s-3.8 4.5-8.5 4.5-8.5-2-8.5-4.5c0-1.4 1.2-2.7 3-3.5"/><path d="M12 9.7v10.8m-3.2-3 3.2 3 3.2-3"/></g>
+    <g id="i-colors"><circle cx="8.5" cy="9" r="4.8"/><circle cx="15.5" cy="9" r="4.8"/><circle cx="12" cy="15" r="4.8"/></g>
+    <g id="i-body"><circle cx="12" cy="4.8" r="2.3"/><path d="M5 9.5c4.5 1.3 9.5 1.3 14 0M12 10.5v4.5M9 10.4V15l-1 6M15 10.4V15l1 6M9 15h6"/></g>
+    <g id="i-hide"><path d="M4 4.5 20 20M9.8 6.1A9.6 9.6 0 0 1 12 5.8c4.8 0 8 4 9.2 6.2a14 14 0 0 1-2.7 3.4M6.2 8A14.5 14.5 0 0 0 2.8 12C4 14.2 7.2 18.2 12 18.2a9 9 0 0 0 3.7-.8M9.9 10a2.9 2.9 0 0 0 4.1 4.1"/></g>
+    <g id="i-isolate"><path d="M4 8.5V4h4.5M15.5 4H20v4.5M20 15.5V20h-4.5M8.5 20H4v-4.5"/><circle cx="12" cy="12" r="3.4"/></g>
+    <g id="i-focus"><circle cx="12" cy="12" r="6.5"/><path d="M12 2.5v5M12 16.5v5M2.5 12h5M16.5 12h5"/></g>
+    <g id="i-link"><path d="M10 14a4 4 0 0 0 5.7 0l3.1-3.1a4 4 0 0 0-5.7-5.7L12 6.3M14 10a4 4 0 0 0-5.7 0l-3.1 3.1a4 4 0 0 0 5.7 5.7l1.1-1.1"/></g>
+  </defs>
+</svg>
+
+<canvas id="stage" tabindex="0" aria-label="3D model lidského těla. Šipkami otáčíš, klávesami plus a minus přibližuješ."></canvas>
+
+<svg id="leader" aria-hidden="true"><polyline class="halo"/><polyline/><circle r="4.5"/></svg>
+
+<header class="topbar">
+  <div id="search-panel" role="search">
+    <div class="field">
+      <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="search" type="text" inputmode="search" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="results" aria-label="Hledat česky nebo latinsky" placeholder="Hledat česky i latinsky" autocomplete="off" autocapitalize="none" spellcheck="false">
+      <button id="search-clear" type="button" class="icon-btn" aria-label="Smazat text" hidden><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <button id="search-cancel" type="button">Zavřít</button>
+    <div id="results"></div>
+  </div>
+  <button id="btn-menu" type="button" class="icon-btn" aria-label="Nabídka" aria-expanded="false" aria-controls="menu"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  <div id="menu" hidden>
+    <button id="menu-share" type="button">Zkopírovat odkaz</button>
+    <button id="menu-help" type="button">Ovládání</button>
+    <button id="menu-about" type="button">O atlasu a licencích</button>
+  </div>
+</header>
+
+<div id="state" aria-live="polite"></div>
+
+<nav class="tools" aria-label="Zobrazení modelu">
+  <button id="btn-systems" type="button"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg><span>Soustavy</span></button>
+  <button id="btn-view" type="button" aria-expanded="false" aria-controls="views"><svg class="ico" aria-hidden="true"><use href="#i-turn"/></svg><span>Pohled</span></button>
+  <div id="views" role="group" aria-label="Pohled">
+    <button type="button" data-view="front">Zepředu</button>
+    <button type="button" data-view="back">Zezadu</button>
+    <button type="button" data-view="left">Zleva</button>
+    <button type="button" data-view="right">Zprava</button>
+  </div>
+  <button id="btn-reset" type="button"><svg class="ico" aria-hidden="true"><use href="#i-body"/></svg><span>Celé tělo</span></button>
+  <button id="btn-colors" type="button" aria-pressed="false" aria-label="Rozlišit barvami"><svg class="ico" aria-hidden="true"><use href="#i-colors"/></svg><span><span class="long">Rozlišit barvami</span><span class="brief">Barvy</span></span></button>
+</nav>
+
+<button id="credit" type="button">Modely: BodyParts3D, Z-Anatomy</button>
+
+<div id="hint" role="note" hidden>
+  <p class="for-touch">Klepni na kost a uvidíš její název. Jedním prstem otáčíš, dvěma přibližuješ a posouváš.</p>
+  <p class="for-mouse">Klikni na kost a uvidíš její název. Tažením otáčíš, kolečkem přibližuješ, pravým tlačítkem posouváš.</p>
+  <button id="hint-close" type="button">Rozumím</button>
+</div>
+
+<section id="systems" class="panel" aria-label="Soustavy">
+  <button class="handle" type="button" data-handle aria-label="Zavřít panel soustav"></button>
+  <div class="panel-head" data-peek>
+    <h2>Soustavy</h2>
+    <button id="systems-close" type="button" class="icon-btn" aria-label="Zavřít"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="panel-body" data-body id="systems-list"></div>
+</section>
+
+<section id="card" class="panel" aria-label="Vybraná část">
+  <button class="handle" type="button" data-handle aria-label="Rozbalit nebo sbalit popis"></button>
+  <div class="card-head" data-peek>
+    <p id="card-tag"></p>
+    <h2 id="card-title"></h2>
+    <p id="card-latin" lang="la"></p>
+    <button id="card-close" type="button" class="icon-btn" aria-label="Zavřít kartu"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="actions">
+      <button id="act-hide" type="button"><svg class="ico" aria-hidden="true"><use href="#i-hide"/></svg><span>Skrýt</span></button>
+      <button id="act-isolate" type="button" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-isolate"/></svg><span>Izolovat</span></button>
+      <button id="act-focus" type="button"><svg class="ico" aria-hidden="true"><use href="#i-focus"/></svg><span>Zaostřit</span></button>
+    </div>
+  </div>
+  <div class="panel-body" data-body id="card-body"></div>
+</section>
+
+<div id="loading" role="status">
+  <p>Načítám kostru</p>
+  <div id="loading-bar" role="progressbar" aria-label="Načítání modelu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+</div>
+
+<div id="error" role="alert" hidden>
+  <h2 id="error-title"></h2>
+  <p id="error-text"></p>
+  <button id="error-retry" type="button">Zkusit znovu</button>
+</div>
+
+<div id="toast" role="status"></div>
+
+<dialog id="help" aria-labelledby="help-title">
+  <h2 id="help-title">Ovládání</h2>
+  <h3>Dotykem</h3>
+  <dl class="keys">
+    <div><dt>Jeden prst</dt><dd>otáčení</dd></div>
+    <div><dt>Dva prsty</dt><dd>přiblížení a posun</dd></div>
+    <div><dt>Klepnutí</dt><dd>výběr části</dd></div>
+    <div><dt>Dvojí klepnutí</dt><dd>přiblížení na část</dd></div>
+  </dl>
+  <h3>Myší a klávesnicí</h3>
+  <dl class="keys">
+    <div><dt>Levé tlačítko</dt><dd>otáčení</dd></div>
+    <div><dt>Pravé tlačítko</dt><dd>posun</dd></div>
+    <div><dt>Kolečko</dt><dd>přiblížení</dd></div>
+    <div><dt><kbd>/</kbd></dt><dd>hledání</dd></div>
+    <div><dt><kbd>H</kbd></dt><dd>skrýt vybranou část</dd></div>
+    <div><dt><kbd>I</kbd></dt><dd>izolovat ji nebo izolaci zrušit</dd></div>
+    <div><dt><kbd>F</kbd></dt><dd>zaostřit na ni</dd></div>
+    <div><dt><kbd>Z</kbd></dt><dd>vrátit naposledy skrytou</dd></div>
+    <div><dt><kbd>Esc</kbd></dt><dd>zavřít kartu nebo panel</dd></div>
+  </dl>
+  <button type="button" class="primary" data-close>Zavřít</button>
+</dialog>
+
+<dialog id="about" aria-labelledby="about-title">
+  <h2 id="about-title">O atlasu</h2>
+  <p>Atlas je studijní pomůcka. Model ukazuje tělo jednoho muže, skutečná těla se liší.</p>
+  <p>Část údajů se ještě ověřuje. Jejich seznam je v souboru <a href="https://github.com/Matysek-horysek/Lidske_telo/blob/main/docs/K_OVERENI.md" target="_blank" rel="noopener">docs/K_OVERENI.md</a>.</p>
+  <h3>3D modely</h3>
+  <ul>
+    <li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" target="_blank" rel="noopener">BodyParts3D, © The Database Center for Life Science, licencováno pod CC BY-SA 2.1 Japan</a></li>
+    <li><a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noopener">Z-Anatomy – The libre 3D atlas of anatomy, CC BY-SA 4.0 (Gauthier Kervyn, Marcin Zielinski, Lluís Vinent a další)</a></li>
+  </ul>
+  <p>Modely byly pro tento web převedeny, zjednodušeny a zkomprimovány. Upravené modely jsou sdíleny pod licencí <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.cs" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+  <h3>Software a písma</h3>
+  <ul>
+    <li><a href="https://threejs.org" target="_blank" rel="noopener">three.js</a>, <a href="vendor/three/LICENSE.txt" target="_blank">licence MIT</a></li>
+    <li>meshoptimizer, <a href="vendor/three/LICENSE-meshoptimizer.txt" target="_blank">licence MIT</a></li>
+    <li>Písma <a href="vendor/fonts/OFL-SchibstedGrotesk.txt" target="_blank">Schibsted Grotesk</a> a <a href="vendor/fonts/OFL-Literata.txt" target="_blank">Literata</a>, SIL OFL 1.1</li>
+  </ul>
+  <button type="button" class="primary" data-close>Zavřít</button>
+</dialog>
+
+<noscript>Atlas potřebuje zapnutý JavaScript.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

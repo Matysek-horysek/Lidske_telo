@@ -1,0 +1,194 @@
+{
+ "ta2": {
+  "title": "Terminologia Anatomica 2, část 2 (FIPAT)",
+  "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf"
+ },
+ "za": {
+  "title": "Z-Anatomy – popisy částí převzaté z anglické Wikipedie (CC BY-SA 4.0)",
+  "url": "https://github.com/Z-Anatomy/models-of-human-anatomy"
+ },
+ "upol-hk": {
+  "title": "Atlas člověka, Univerzita Palackého – Kostra horní končetiny",
+  "url": "https://www.atlascloveka.upol.cz/cs/cs02/cs0201/cs020101.html"
+ },
+ "upol-dk": {
+  "title": "Atlas člověka, Univerzita Palackého – Kostra dolní končetiny",
+  "url": "https://www.atlascloveka.upol.cz/cs/cs02/cs0201/cs020102.html"
+ },
+ "upol-hrudnik": {
+  "title": "Atlas člověka, Univerzita Palackého – Kostra hrudníku",
+  "url": "https://www.atlascloveka.upol.cz/cs/cs02/cs0201/cs020103.html"
+ },
+ "upol-pater": {
+  "title": "Atlas člověka, Univerzita Palackého – Páteř",
+  "url": "https://www.atlascloveka.upol.cz/cs/csdwnl/cs020104.pdf"
+ },
+ "upol-spoje-dk": {
+  "title": "Atlas člověka, Univerzita Palackého – Spoje dolní končetiny",
+  "url": "https://www.atlascloveka.upol.cz/cs/cs02/cs0201/cs020106.html"
+ },
+ "upol-neuro": {
+  "title": "Atlas člověka, Univerzita Palackého – Neurocranium",
+  "url": "https://www.atlascloveka.upol.cz/cs/cs02/cs0201/cs020114.html"
+ },
+ "upol-splanchno": {
+  "title": "Atlas člověka, Univerzita Palackého – Splanchnocranium",
+  "url": "https://www.atlascloveka.upol.cz/cs/cs02/cs0201/cs020115.html"
+ },
+ "upol-hrtan": {
+  "title": "Atlas člověka, Univerzita Palackého – Hrtan",
+  "url": "https://www.atlascloveka.upol.cz/cs/cs02/cs0204/cs020402.html"
+ },
+ "upol-nos": {
+  "title": "Atlas člověka, Univerzita Palackého – Nos a nosní dutina",
+  "url": "https://www.atlascloveka.upol.cz/cs/cs02/cs0204/cs020401.html"
+ },
+ "lfp-ruka": {
+  "title": "LF UK v Plzni – Kosti ruky",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/112870/mod_resource/content/1/Kosti_ruky_bonus.pdf"
+ },
+ "lfp-ruka2": {
+  "title": "LF UK v Plzni – Ossa manus (2023)",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/99058/mod_resource/content/1/05_kosti_ruky%202023.pdf"
+ },
+ "lfp-noha": {
+  "title": "LF UK v Plzni – Kosti nohy (2023)",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/116585/mod_resource/content/2/09_kosti_nohy%202023.pdf"
+ },
+ "lfp-spoje-hk": {
+  "title": "LF UK v Plzni – Klouby a vazy horní končetiny (2024)",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/111734/mod_resource/content/2/01_KLOUBY_VAZY_HK_2024.pdf"
+ },
+ "lfp-spoje-dk": {
+  "title": "LF UK v Plzni – Klouby a vazy dolní končetiny (2024)",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/136413/mod_resource/content/3/KLOUBY_VAZY_DK_2024.pdf"
+ },
+ "lfp-pater": {
+  "title": "LF UK v Plzni – Columna vertebralis, vertebrae (2025)",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/118064/mod_resource/content/5/10_11_collumna_vertebralis_vertebraet_%202025.pdf"
+ },
+ "lfp-hrudnik": {
+  "title": "LF UK v Plzni – Žebra a sternum (2023)",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/118065/mod_resource/content/1/13_zebra_et_sternum%202023.pdf"
+ },
+ "lfp-hrtan": {
+  "title": "LF UK v Plzni – Hrtan (2024)",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/120080/mod_resource/content/3/07_HRTAN_LARYNX_2024.pdf"
+ },
+ "lfp-nos": {
+  "title": "LF UK v Plzni – Dutina nosní (2024)",
+  "url": "https://moodle.lfp.cuni.cz/pluginfile.php/119829/mod_resource/content/3/01_Dutina_nosni_2024.pdf"
+ },
+ "lf2-lebka": {
+  "title": "2. LF UK – Lebka (2018)",
+  "url": "https://anatomie.lf2.cuni.cz/files/page/files/2018/lebka.pdf"
+ },
+ "lf2-pater": {
+  "title": "2. LF UK – Páteř a hrudník (2018)",
+  "url": "https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2018/pater.pdf"
+ },
+ "lf2-hk": {
+  "title": "2. LF UK – Obecná osteologie, kosti horní končetiny (2016)",
+  "url": "https://www.lf2.cuni.cz/files/page/files/2016/prvni_prednaska_-_uvod_obecna_osteologie_kosti_hk_0.pdf"
+ },
+ "lf2-dk": {
+  "title": "2. LF UK – Kosti dolní končetiny (2024)",
+  "url": "https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2024/kostidk2024.pdf"
+ },
+ "lf2-spoje-hk": {
+  "title": "2. LF UK – Klouby horní končetiny (Hudák, 2022)",
+  "url": "https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2022/kosterni-spoje-hk-hudak-2022.pdf"
+ },
+ "lf2-spoje-dk": {
+  "title": "2. LF UK – Kosterní spoje dolní končetiny (Hudák, 2022)",
+  "url": "https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2022/kosterni-spoje-dk-hudak-2022.pdf"
+ },
+ "lf2-dychani": {
+  "title": "2. LF UK – Dýchací soustava (2020)",
+  "url": "https://www.lf2.cuni.cz/sites/anatomie/files/page/files/2020/dychani1.pdf"
+ },
+ "ws-hk": {
+  "title": "WikiSkripta – Kosti horní končetiny",
+  "url": "https://www.wikiskripta.eu/w/Kosti_horn%C3%AD_kon%C4%8Detiny"
+ },
+ "ws-carpus": {
+  "title": "WikiSkripta – Carpus",
+  "url": "https://www.wikiskripta.eu/w/Carpus"
+ },
+ "ws-dk": {
+  "title": "WikiSkripta – Kosti dolní končetiny",
+  "url": "https://www.wikiskripta.eu/w/Kosti_doln%C3%AD_kon%C4%8Detiny"
+ },
+ "ws-lebka": {
+  "title": "WikiSkripta – Kosti lebky",
+  "url": "https://www.wikiskripta.eu/w/Kosti_lebky"
+ },
+ "ws-prostory": {
+  "title": "WikiSkripta – Prostory lebky",
+  "url": "https://www.wikiskripta.eu/w/Prostory_lebky"
+ },
+ "ws-osovy": {
+  "title": "WikiSkripta – Osový skelet",
+  "url": "https://www.wikiskripta.eu/w/Osov%C3%BD_skelet"
+ },
+ "ws-obratle": {
+  "title": "WikiSkripta – Obratle",
+  "url": "https://www.wikiskripta.eu/w/Obratle"
+ },
+ "ws-spoje-pater": {
+  "title": "WikiSkripta – Spojení na páteři",
+  "url": "https://www.wikiskripta.eu/w/Spojen%C3%AD_na_p%C3%A1te%C5%99i"
+ },
+ "ws-hrudni-kos": {
+  "title": "WikiSkripta – Hrudní koš",
+  "url": "https://www.wikiskripta.eu/w/Hrudn%C3%AD_ko%C5%A1"
+ },
+ "ws-zuby": {
+  "title": "WikiSkripta – Zuby",
+  "url": "https://www.wikiskripta.eu/w/Zuby"
+ },
+ "ws-morf-zubu": {
+  "title": "WikiSkripta – Morfologie zubů",
+  "url": "https://www.wikiskripta.eu/w/Morfologie_zub%C5%AF"
+ },
+ "ws-stredousi": {
+  "title": "WikiSkripta – Středoušní dutina",
+  "url": "https://www.wikiskripta.eu/w/St%C5%99edou%C5%A1n%C3%AD_dutina"
+ },
+ "ws-meniscus": {
+  "title": "WikiSkripta – Meniscus",
+  "url": "https://www.wikiskripta.eu/w/Meniscus"
+ },
+ "ws-symfyza": {
+  "title": "WikiSkripta – Symphysis pubica",
+  "url": "https://www.wikiskripta.eu/w/Symphysis_pubica"
+ },
+ "cswiki-kosti": {
+  "title": "Wikipedie – Seznam kostí lidského těla",
+  "url": "https://cs.wikipedia.org/wiki/Seznam_kost%C3%AD_lidsk%C3%A9ho_t%C4%9Bla"
+ },
+ "cswiki-prst": {
+  "title": "Wikipedie – Prst",
+  "url": "https://cs.wikipedia.org/wiki/Prst"
+ },
+ "enwiki-ribcage": {
+  "title": "Wikipedia (EN) – Rib cage",
+  "url": "https://en.wikipedia.org/wiki/Rib_cage"
+ },
+ "enwiki-costal": {
+  "title": "Wikipedia (EN) – Costal cartilage",
+  "url": "https://en.wikipedia.org/wiki/Costal_cartilage"
+ },
+ "enwiki-ossicles": {
+  "title": "Wikipedia (EN) – Ossicles",
+  "url": "https://en.wikipedia.org/wiki/Ossicles"
+ },
+ "enwiki-patella": {
+  "title": "Wikipedia (EN) – Patella",
+  "url": "https://en.wikipedia.org/wiki/Patella"
+ },
+ "radiopaedia-sesamoid": {
+  "title": "Radiopaedia – Hallux sesamoid",
+  "url": "https://images.radiopaedia.org/articles/hallux-sesamoid?lang=gb"
+ }
+}

@@ -1,0 +1,4662 @@
+[
+ {
+  "id": "frontal-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Frontal bone",
+  "cs": "kost čelní",
+  "csAlt": [
+   "čelní kost"
+  ],
+  "la": "Os frontale",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Tvoří čelo, strop očnic a velkou část přední jámy lební. Uvnitř má čelní dutinu, která patří k vedlejším dutinám nosním.",
+  "sources": [
+   "ta2",
+   "upol-neuro",
+   "ws-prostory",
+   "ws-lebka"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "parietal-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Parietal bone",
+  "cs": "kost temenní",
+  "csAlt": [
+   "temenní kost"
+  ],
+  "la": "Os parietale",
+  "laAlt": [],
+  "paired": true,
+  "fn": "S druhostrannou kostí tvoří strop a boky mozkovny, a kryje tak mozek. Spojuje se švy s ní a s kostí čelní, týlní, spánkovou a klínovou.",
+  "sources": [
+   "ta2",
+   "upol-neuro",
+   "ws-prostory",
+   "ws-lebka",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "occipital-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Occipital bone",
+  "cs": "kost týlní",
+  "csAlt": [
+   "týlní kost"
+  ],
+  "la": "Os occipitale",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Tvoří zadní část lebky a zadní jámy lební. Velkým týlním otvorem prochází prodloužená mícha a kloubní hrboly nasedají na první krční obratel (atlas).",
+  "sources": [
+   "ta2",
+   "upol-neuro",
+   "ws-prostory",
+   "ws-lebka"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "temporal-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Temporal bone",
+  "cs": "kost spánková",
+  "csAlt": [
+   "spánková kost"
+  ],
+  "la": "Os temporale",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Ukrývá střední a vnitřní ucho, tedy ústrojí sluchu a rovnováhy. Její jamka tvoří s dolní čelistí čelistní kloub.",
+  "sources": [
+   "ta2",
+   "upol-neuro",
+   "ws-prostory",
+   "ws-lebka"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sphenoid-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Sphenoid bone",
+  "cs": "kost klínová",
+  "csAlt": [
+   "klínová kost"
+  ],
+  "la": "Os sphenoideum",
+  "laAlt": [
+   "Os sphenoidale"
+  ],
+  "paired": false,
+  "fn": "Leží uprostřed spodiny lební; v jejím tureckém sedle je uložen podvěsek mozkový (hypofýza). Jejími otvory procházejí nervy a cévy, například zrakový nerv.",
+  "sources": [
+   "ta2",
+   "upol-neuro",
+   "ws-prostory",
+   "ws-lebka"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ethmoid-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Ethmoid bone",
+  "cs": "kost čichová",
+  "csAlt": [
+   "čichová kost"
+  ],
+  "la": "Os ethmoideum",
+  "laAlt": [
+   "Os ethmoidale"
+  ],
+  "paired": false,
+  "fn": "Dírkovanou ploténkou propouští čichové nervy z nosní dutiny do lebky. Tvoří horní část nosní přepážky, horní a střední nosní skořepu a část vnitřní stěny očnice.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "ws-prostory",
+   "ws-lebka",
+   "lf2-lebka"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "nasal-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Nasal bone",
+  "cs": "kost nosní",
+  "csAlt": [
+   "nosní kost"
+  ],
+  "la": "Os nasale",
+  "laAlt": [],
+  "paired": true,
+  "fn": "S druhostrannou kostí tvoří kostěný podklad kořene a horní části hřbetu nosu nad vstupem do nosní dutiny. Spojuje se s kostí čelní a s horní čelistí.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "lfp-nos",
+   "ws-lebka",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lacrimal-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Lacrimal bone",
+  "cs": "kost slzní",
+  "csAlt": [
+   "slzní kost",
+   "kost slzná"
+  ],
+  "la": "Os lacrimale",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Malá tenká kost v přední části vnitřní stěny očnice. Podílí se na jámě pro slzný vak a na kanálku, kterým odtékají slzy do nosu.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "ws-lebka",
+   "za",
+   "cswiki-kosti"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "inferior-nasal-concha-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Inferior nasal concha bone",
+  "cs": "dolní nosní skořepa",
+  "csAlt": [
+   "dolní skořepa nosní"
+  ],
+  "la": "Concha nasalis inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Samostatná kost na zevní stěně nosní dutiny, pod níž probíhá dolní nosní průchod. Sliznice na jejím povrchu ohřívá, zvlhčuje a čistí vdechovaný vzduch.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "lfp-nos",
+   "lf2-lebka",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vomer",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Vomer",
+  "cs": "kost radličná",
+  "csAlt": [
+   "radličná kost"
+  ],
+  "la": "Vomer",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Nepárová kost, která tvoří zadní dolní část nosní přepážky. Pomáhá tak rozdělovat nosní dutinu na pravou a levou polovinu.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "lfp-nos",
+   "ws-lebka"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "maxilla",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Maxilla",
+  "cs": "horní čelist",
+  "csAlt": [
+   "čelist horní"
+  ],
+  "la": "Maxilla",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Nese horní zuby a podílí se na očnici, nosní dutině a tvrdém patře. Uvnitř má čelistní dutinu (sinus maxillaris).",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "ws-lebka"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "palatine-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Palatine bone",
+  "cs": "kost patrová",
+  "csAlt": [
+   "patrová kost"
+  ],
+  "la": "Os palatinum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vodorovnou ploténkou tvoří zadní část tvrdého patra, svislou ploténkou část stěny nosní dutiny.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "ws-lebka",
+   "lf2-lebka",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "zygomatic-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Zygomatic bone",
+  "cs": "kost lícní",
+  "csAlt": [
+   "lícní kost"
+  ],
+  "la": "Os zygomaticum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vytváří vyvýšeninu tváře a část zevní a dolní stěny očnice. Spojuje se s horní čelistí a s kostí čelní, spánkovou a klínovou.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "ws-lebka",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "mandible",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Mandible",
+  "cs": "dolní čelist",
+  "csAlt": [
+   "čelist dolní"
+  ],
+  "la": "Mandibula",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Nese dolní zuby a s kostí spánkovou tvoří čelistní kloub. Upínají se na ni žvýkací svaly.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "ws-lebka",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "hyoid-bone",
+  "system": "skeletal",
+  "group": "lebka",
+  "tissue": "bone",
+  "en": "Hyoid bone",
+  "cs": "jazylka",
+  "csAlt": [],
+  "la": "Os hyoideum",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Podkovovitá kost na přední straně krku, která není kloubně spojena s jinou kostí. Upínají se na ni svaly nad jazylkou a pod ní, a proto se uplatňuje při pohybech jazyka a polykání.",
+  "sources": [
+   "ta2",
+   "upol-splanchno",
+   "ws-lebka",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "upper-medial-incisor",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Upper medial incisor",
+  "cs": "horní střední řezák",
+  "csAlt": [
+   "horní první řezák",
+   "zub 11",
+   "zub 21"
+  ],
+  "la": "Dens incisivus medialis superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Dlátovitou korunkou slouží k uchopování a ukusování potravy. Má jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "upper-lateral-incisor",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Upper lateral incisor",
+  "cs": "horní postranní řezák",
+  "csAlt": [
+   "horní boční řezák",
+   "horní druhý řezák",
+   "zub 12",
+   "zub 22"
+  ],
+  "la": "Dens incisivus lateralis superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Dlátovitou korunkou slouží k uchopování a ukusování potravy. Má jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "upper-canine",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Upper canine",
+  "cs": "horní špičák",
+  "csAlt": [
+   "zub 13",
+   "zub 23"
+  ],
+  "la": "Dens caninus superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Jednohrotý zub k dělení (trhání) potravy; horní špičák je mohutnější než dolní. Má jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "upper-first-premolar",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Upper first premolar",
+  "cs": "horní první třenový zub",
+  "csAlt": [
+   "horní první premolár",
+   "horní první zub třenový",
+   "zub 14",
+   "zub 24"
+  ],
+  "la": "Dens premolaris primus superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Dvouhrbolkový zub, který rozmělňuje potravu. Nejčastěji má dva kořeny.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "upper-second-premolar",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Upper second premolar",
+  "cs": "horní druhý třenový zub",
+  "csAlt": [
+   "horní druhý premolár",
+   "horní druhý zub třenový",
+   "zub 15",
+   "zub 25"
+  ],
+  "la": "Dens premolaris secundus superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Dvouhrbolkový zub, který rozmělňuje potravu. Většinou má jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "upper-first-molar-tooth",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Upper first molar tooth",
+  "cs": "horní první stolička",
+  "csAlt": [
+   "horní první molár",
+   "zub 16",
+   "zub 26"
+  ],
+  "la": "Dens molaris primus superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vícehrbolkový zub, který rozmělňuje potravu. Má zpravidla tři kořeny.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "upper-second-molar-tooth",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Upper second molar tooth",
+  "cs": "horní druhá stolička",
+  "csAlt": [
+   "horní druhý molár",
+   "zub 17",
+   "zub 27"
+  ],
+  "la": "Dens molaris secundus superior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vícehrbolkový zub, který rozmělňuje potravu. Má většinou tři kořeny.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lower-medial-incisor",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Lower medial incisor",
+  "cs": "dolní střední řezák",
+  "csAlt": [
+   "dolní první řezák",
+   "zub 41",
+   "zub 31"
+  ],
+  "la": "Dens incisivus medialis inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Dlátovitou korunkou slouží k uchopování a ukusování potravy. Má jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lower-lateral-incisor",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Lower lateral incisor",
+  "cs": "dolní postranní řezák",
+  "csAlt": [
+   "dolní boční řezák",
+   "dolní druhý řezák",
+   "zub 42",
+   "zub 32"
+  ],
+  "la": "Dens incisivus lateralis inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Dlátovitou korunkou slouží k uchopování a ukusování potravy. Má jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lower-canine",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Lower canine",
+  "cs": "dolní špičák",
+  "csAlt": [
+   "zub 43",
+   "zub 33"
+  ],
+  "la": "Dens caninus inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Jednohrotý zub k dělení (trhání) potravy. Má zpravidla jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lower-first-premolar",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Lower first premolar",
+  "cs": "dolní první třenový zub",
+  "csAlt": [
+   "dolní první premolár",
+   "dolní první zub třenový",
+   "zub 44",
+   "zub 34"
+  ],
+  "la": "Dens premolaris primus inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Dvouhrbolkový zub, který rozmělňuje potravu. Má jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lower-second-premolar",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Lower second premolar",
+  "cs": "dolní druhý třenový zub",
+  "csAlt": [
+   "dolní druhý premolár",
+   "dolní druhý zub třenový",
+   "zub 45",
+   "zub 35"
+  ],
+  "la": "Dens premolaris secundus inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Rozmělňuje potravu. Má jeden kořen.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lower-first-molar-tooth",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Lower first molar tooth",
+  "cs": "dolní první stolička",
+  "csAlt": [
+   "dolní první molár",
+   "zub 46",
+   "zub 36"
+  ],
+  "la": "Dens molaris primus inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vícehrbolkový zub, který rozmělňuje potravu. Má zpravidla dva kořeny.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lower-second-molar-tooth",
+  "system": "skeletal",
+  "group": "zuby",
+  "tissue": "tooth",
+  "en": "Lower second molar tooth",
+  "cs": "dolní druhá stolička",
+  "csAlt": [
+   "dolní druhý molár",
+   "zub 47",
+   "zub 37"
+  ],
+  "la": "Dens molaris secundus inferior",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vícehrbolkový zub, který rozmělňuje potravu. Má většinou dva kořeny.",
+  "sources": [
+   "ta2",
+   "ws-zuby",
+   "ws-morf-zubu"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "malleus",
+  "system": "skeletal",
+  "group": "sluchove-kustky",
+  "tissue": "bone",
+  "en": "Malleus",
+  "cs": "kladívko",
+  "csAlt": [],
+  "la": "Malleus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Je připojeno k bubínku a přenáší jeho kmity na kovadlinku. Na jeho rukojeť se upíná sval napínající bubínek.",
+  "sources": [
+   "ta2",
+   "ws-stredousi",
+   "enwiki-ossicles"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "incus",
+  "system": "skeletal",
+  "group": "sluchove-kustky",
+  "tissue": "bone",
+  "en": "Incus",
+  "cs": "kovadlinka",
+  "csAlt": [],
+  "la": "Incus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Prostřední sluchová kůstka; převádí kmity z kladívka na třmínek. S oběma je spojena drobnými klouby.",
+  "sources": [
+   "ta2",
+   "ws-stredousi",
+   "enwiki-ossicles"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "stapes",
+  "system": "skeletal",
+  "group": "sluchove-kustky",
+  "tissue": "bone",
+  "en": "Stapes",
+  "cs": "třmínek",
+  "csAlt": [],
+  "la": "Stapes",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Nejmenší kost těla; její ploténka je vsazena do oválného okénka a předává kmity z kovadlinky do vnitřního ucha.",
+  "sources": [
+   "ta2",
+   "ws-stredousi",
+   "enwiki-ossicles"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "thyroid-cartilage",
+  "system": "skeletal",
+  "group": "hrtan-nos",
+  "tissue": "cartilage",
+  "en": "Thyroid cartilage",
+  "cs": "štítná chrupavka",
+  "csAlt": [
+   "chrupavka štítná"
+  ],
+  "la": "Cartilago thyreoidea",
+  "laAlt": [
+   "Cartilago thyroidea"
+  ],
+  "paired": false,
+  "fn": "Největší chrupavka hrtanu, hmatná na krku jako hrtanový výstupek (ohryzek). Zepředu chrání hlasivky; na její zadní plochu se upínají hlasové vazy.",
+  "sources": [
+   "ta2",
+   "upol-hrtan",
+   "lfp-hrtan",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "cricoid-cartilage",
+  "system": "skeletal",
+  "group": "hrtan-nos",
+  "tissue": "cartilage",
+  "en": "Cricoid cartilage",
+  "cs": "prstencová chrupavka",
+  "csAlt": [
+   "chrupavka prstencová"
+  ],
+  "la": "Cartilago cricoidea",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Leží pod štítnou chrupavkou a dole navazuje na první chrupavku průdušnice. Kloubí se se štítnou chrupavkou a nese obě hlasivkové chrupavky.",
+  "sources": [
+   "ta2",
+   "upol-hrtan",
+   "lfp-hrtan"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "arytenoid-cartilage",
+  "system": "skeletal",
+  "group": "hrtan-nos",
+  "tissue": "cartilage",
+  "en": "Arytenoid cartilage",
+  "cs": "hlasivková chrupavka",
+  "csAlt": [
+   "chrupavka hlasivková"
+  ],
+  "la": "Cartilago arytenoidea",
+  "laAlt": [
+   "Cartilago arytaenoidea"
+  ],
+  "paired": true,
+  "fn": "Kloubně nasedá na prstencovou chrupavku a upíná se na ni hlasový vaz. Svým pohybem mění napětí hlasivek a šířku hlasové štěrbiny.",
+  "sources": [
+   "ta2",
+   "upol-hrtan",
+   "lfp-hrtan"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "corniculate-cartilage",
+  "system": "skeletal",
+  "group": "hrtan-nos",
+  "tissue": "cartilage",
+  "en": "Corniculate cartilage",
+  "cs": null,
+  "csAlt": [],
+  "la": "Cartilago corniculata",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Drobná chrupavka, která nasedá na vrchol hlasivkové chrupavky a prodlužuje ho.",
+  "sources": [
+   "ta2",
+   "upol-hrtan",
+   "lfp-hrtan"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "nasal-septal-cartilage",
+  "system": "skeletal",
+  "group": "hrtan-nos",
+  "tissue": "cartilage",
+  "en": "Nasal septal cartilage",
+  "cs": "chrupavka nosní přepážky",
+  "csAlt": [
+   "přepážková chrupavka",
+   "chrupavčitá nosní přepážka"
+  ],
+  "la": "Cartilago septi nasi",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Doplňuje vpředu kostěnou nosní přepážku, a odděluje tak pravou a levou polovinu nosní dutiny.",
+  "sources": [
+   "ta2",
+   "upol-nos",
+   "lfp-nos",
+   "lf2-dychani"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lateral-process-of-nasal-septal-cartilage",
+  "system": "skeletal",
+  "group": "hrtan-nos",
+  "tissue": "cartilage",
+  "en": "Lateral process of nasal septal cartilage",
+  "cs": "boční výběžek chrupavky nosní přepážky",
+  "csAlt": [
+   "boční chrupavka nosu"
+  ],
+  "la": "Processus lateralis cartilaginis septi nasi",
+  "laAlt": [
+   "Cartilago nasi lateralis"
+  ],
+  "paired": true,
+  "fn": "Navazuje na chrupavku nosní přepážky pod nosní kostí a vyztužuje hřbet a část boční stěny nosu.",
+  "sources": [
+   "ta2",
+   "upol-nos",
+   "lfp-nos",
+   "za"
+  ],
+  "unsure": [
+   "cs"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "major-alar-cartilage",
+  "system": "skeletal",
+  "group": "hrtan-nos",
+  "tissue": "cartilage",
+  "en": "Major alar cartilage",
+  "cs": "velká křídlová chrupavka",
+  "csAlt": [
+   "velká křídelní chrupavka"
+  ],
+  "la": "Cartilago alaris major",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vyztužuje nosní křídlo a hrot nosu. Obemyká nosní dírku, a tím ji udržuje otevřenou.",
+  "sources": [
+   "ta2",
+   "upol-nos",
+   "lfp-nos",
+   "lf2-dychani",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "atlas-c1",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Atlas (C1)",
+  "cs": "nosič (C1)",
+  "csAlt": [
+   "atlas",
+   "1. krční obratel",
+   "první krční obratel",
+   "C1"
+  ],
+  "la": "Atlas",
+  "laAlt": [
+   "Vertebra cervicalis I"
+  ],
+  "paired": false,
+  "fn": "První krční obratel, který nemá tělo ani trnový výběžek. Nese lebku a skloubením s kostí týlní umožňuje kývavé pohyby hlavy.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lfp-pater",
+   "ws-osovy",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "axis-c2",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Axis (C2)",
+  "cs": "čepovec (C2)",
+  "csAlt": [
+   "axis",
+   "2. krční obratel",
+   "druhý krční obratel",
+   "C2"
+  ],
+  "la": "Axis",
+  "laAlt": [
+   "Vertebra cervicalis II",
+   "Epistropheus"
+  ],
+  "paired": false,
+  "fn": "Druhý krční obratel; z jeho těla vyčnívá vzhůru zub (dens axis). Kolem zubu se otáčí atlas s lebkou, což umožňuje otáčení hlavy.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lfp-pater",
+   "lf2-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-c3",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra C3",
+  "cs": "3. krční obratel (C3)",
+  "csAlt": [
+   "třetí krční obratel",
+   "C3"
+  ],
+  "la": "Vertebra cervicalis III",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Typický krční obratel s malým tělem; otvory v jeho příčných výběžcích prochází páteřní tepna. Ploténkami je spojen s obratli C2 a C4.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-c4",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra C4",
+  "cs": "4. krční obratel (C4)",
+  "csAlt": [
+   "čtvrtý krční obratel",
+   "C4"
+  ],
+  "la": "Vertebra cervicalis IV",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Typický krční obratel s malým tělem; otvory v jeho příčných výběžcích prochází páteřní tepna. Ploténkami je spojen s obratli C3 a C5.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-c5",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra C5",
+  "cs": "5. krční obratel (C5)",
+  "csAlt": [
+   "pátý krční obratel",
+   "C5"
+  ],
+  "la": "Vertebra cervicalis V",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Typický krční obratel s malým tělem; otvory v jeho příčných výběžcích prochází páteřní tepna. Ploténkami je spojen s obratli C4 a C6.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-c6",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra C6",
+  "cs": "6. krční obratel (C6)",
+  "csAlt": [
+   "šestý krční obratel",
+   "C6"
+  ],
+  "la": "Vertebra cervicalis VI",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Na příčném výběžku má výrazný přední hrbolek (tuberculum caroticum), k němuž lze přitlačit společnou krkavici. Ploténkami je spojen s obratli C5 a C7.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "ws-osovy",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-c7",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra C7",
+  "cs": "7. krční obratel (C7)",
+  "csAlt": [
+   "sedmý krční obratel",
+   "C7"
+  ],
+  "la": "Vertebra cervicalis VII",
+  "laAlt": [
+   "Vertebra prominens"
+  ],
+  "paired": false,
+  "fn": "Má dlouhý trnový výběžek hmatný na přechodu šíje a zad, který slouží k orientaci při počítání obratlů. Ploténkami je spojen s obratli C6 a Th1.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "ws-osovy",
+   "ws-obratle"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t1",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T1",
+  "cs": "1. hrudní obratel (Th1)",
+  "csAlt": [
+   "první hrudní obratel",
+   "Th1",
+   "T1"
+  ],
+  "la": "Vertebra thoracica I",
+  "laAlt": [
+   "Vertebra thoracica prima"
+  ],
+  "paired": false,
+  "fn": "Kloubí se s celou hlavičkou 1. žebra a s částí hlavičky 2. žebra. Tvarem těla se ještě podobá krčním obratlům.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t2",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T2",
+  "cs": "2. hrudní obratel (Th2)",
+  "csAlt": [
+   "druhý hrudní obratel",
+   "Th2",
+   "T2"
+  ],
+  "la": "Vertebra thoracica II",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se s hlavičkou i hrbolkem 2. žebra a dolním okrajem těla také s hlavičkou 3. žebra. Ploténkami je spojen s obratli Th1 a Th3.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t3",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T3",
+  "cs": "3. hrudní obratel (Th3)",
+  "csAlt": [
+   "třetí hrudní obratel",
+   "Th3",
+   "T3"
+  ],
+  "la": "Vertebra thoracica III",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se s hlavičkou i hrbolkem 3. žebra a dolním okrajem těla také s hlavičkou 4. žebra. Ploténkami je spojen s obratli Th2 a Th4.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t4",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T4",
+  "cs": "4. hrudní obratel (Th4)",
+  "csAlt": [
+   "čtvrtý hrudní obratel",
+   "Th4",
+   "T4"
+  ],
+  "la": "Vertebra thoracica IV",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se s hlavičkou i hrbolkem 4. žebra a dolním okrajem těla také s hlavičkou 5. žebra. Ploténkami je spojen s obratli Th3 a Th5.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t5",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T5",
+  "cs": "5. hrudní obratel (Th5)",
+  "csAlt": [
+   "pátý hrudní obratel",
+   "Th5",
+   "T5"
+  ],
+  "la": "Vertebra thoracica V",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se s hlavičkou i hrbolkem 5. žebra a dolním okrajem těla také s hlavičkou 6. žebra. Ploténkami je spojen s obratli Th4 a Th6.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t6",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T6",
+  "cs": "6. hrudní obratel (Th6)",
+  "csAlt": [
+   "šestý hrudní obratel",
+   "Th6",
+   "T6"
+  ],
+  "la": "Vertebra thoracica VI",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se s hlavičkou i hrbolkem 6. žebra a dolním okrajem těla také s hlavičkou 7. žebra. Ploténkami je spojen s obratli Th5 a Th7.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t7",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T7",
+  "cs": "7. hrudní obratel (Th7)",
+  "csAlt": [
+   "sedmý hrudní obratel",
+   "Th7",
+   "T7"
+  ],
+  "la": "Vertebra thoracica VII",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se s hlavičkou i hrbolkem 7. žebra a dolním okrajem těla také s hlavičkou 8. žebra. Ploténkami je spojen s obratli Th6 a Th8.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t8",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T8",
+  "cs": "8. hrudní obratel (Th8)",
+  "csAlt": [
+   "osmý hrudní obratel",
+   "Th8",
+   "T8"
+  ],
+  "la": "Vertebra thoracica VIII",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se s hlavičkou i hrbolkem 8. žebra a dolním okrajem těla také s hlavičkou 9. žebra. Ploténkami je spojen s obratli Th7 a Th9.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t9",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T9",
+  "cs": "9. hrudní obratel (Th9)",
+  "csAlt": [
+   "devátý hrudní obratel",
+   "Th9",
+   "T9"
+  ],
+  "la": "Vertebra thoracica IX",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se s hlavičkou i hrbolkem 9. žebra. Ploténkami je spojen s obratli Th8 a Th10.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t10",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T10",
+  "cs": "10. hrudní obratel (Th10)",
+  "csAlt": [
+   "desátý hrudní obratel",
+   "Th10",
+   "T10"
+  ],
+  "la": "Vertebra thoracica X",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Má celou kloubní plošku pro hlavičku 10. žebra, které se kloubí i s jeho příčným výběžkem. Ploténkami je spojen s obratli Th9 a Th11.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "za",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t11",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T11",
+  "cs": "11. hrudní obratel (Th11)",
+  "csAlt": [
+   "jedenáctý hrudní obratel",
+   "Th11",
+   "T11"
+  ],
+  "la": "Vertebra thoracica XI",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Kloubí se jen s hlavičkou 11. žebra; na příčném výběžku kloubní plošku pro žebro nemá. Ploténkami je spojen s obratli Th10 a Th12.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-t12",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra T12",
+  "cs": "12. hrudní obratel (Th12)",
+  "csAlt": [
+   "dvanáctý hrudní obratel",
+   "Th12",
+   "T12"
+  ],
+  "la": "Vertebra thoracica XII",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Poslední hrudní obratel; kloubí se jen s hlavičkou 12. žebra. Leží na přechodu hrudní a bederní páteře a ploténkami je spojen s obratli Th11 a L1.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "upol-hrudnik",
+   "lf2-pater"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-l1",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra L1",
+  "cs": "1. bederní obratel (L1)",
+  "csAlt": [
+   "první bederní obratel",
+   "L1"
+  ],
+  "la": "Vertebra lumbalis I",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Mohutné ledvinovité tělo nese hmotnost horní části těla. Ploténkami je spojen s obratli Th12 a L2.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "ws-obratle",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-l2",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra L2",
+  "cs": "2. bederní obratel (L2)",
+  "csAlt": [
+   "druhý bederní obratel",
+   "L2"
+  ],
+  "la": "Vertebra lumbalis II",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Mohutné ledvinovité tělo nese hmotnost horní části těla. Ploténkami je spojen s obratli L1 a L3.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "ws-obratle",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-l3",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra L3",
+  "cs": "3. bederní obratel (L3)",
+  "csAlt": [
+   "třetí bederní obratel",
+   "L3"
+  ],
+  "la": "Vertebra lumbalis III",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Mohutné ledvinovité tělo nese hmotnost horní části těla. Ploténkami je spojen s obratli L2 a L4.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "ws-obratle",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-l4",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra L4",
+  "cs": "4. bederní obratel (L4)",
+  "csAlt": [
+   "čtvrtý bederní obratel",
+   "L4"
+  ],
+  "la": "Vertebra lumbalis IV",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Mohutné ledvinovité tělo nese hmotnost horní části těla. Ploténkami je spojen s obratli L3 a L5.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "ws-obratle",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "vertebra-l5",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Vertebra L5",
+  "cs": "5. bederní obratel (L5)",
+  "csAlt": [
+   "pátý bederní obratel",
+   "L5"
+  ],
+  "la": "Vertebra lumbalis V",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Poslední bederní obratel; přes ploténku nasedá na kost křížovou a na jejich přechodu páteř tvoří zalomení (promontorium). Jeho tělo je vpředu vyšší než vzadu.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "ws-osovy",
+   "ws-obratle",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sacrum",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Sacrum",
+  "cs": "kost křížová",
+  "csAlt": [
+   "křížová kost"
+  ],
+  "la": "Os sacrum",
+  "laAlt": [
+   "Sacrum"
+  ],
+  "paired": false,
+  "fn": "Vzniká srůstem pěti křížových obratlů (S1–S5). Patří k páteři i k pánvi: kloubí se s oběma pánevními kostmi a spojuje je s páteří.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "ws-osovy"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "coccyx",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "bone",
+  "en": "Coccyx",
+  "cs": "kostrč",
+  "csAlt": [
+   "kost kostrční",
+   "kostrční kost"
+  ],
+  "la": "Os coccygis",
+  "laAlt": [
+   "Coccyx"
+  ],
+  "paired": false,
+  "fn": "Zakrnělý konec páteře vzniklý srůstem 4–5 (někdy i 3) kostrčních obratlů. Upínají se na ni svaly pánevního dna.",
+  "sources": [
+   "ta2",
+   "upol-pater",
+   "lf2-pater",
+   "ws-osovy",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sacrococcygeal-symphysis",
+  "system": "skeletal",
+  "group": "pater",
+  "tissue": "cartilage",
+  "en": "Sacrococcygeal symphysis",
+  "cs": "křížokostrční spona",
+  "csAlt": [
+   "křížokostrční spojení",
+   "spojení kosti křížové s kostrčí"
+  ],
+  "la": "Junctura sacrococcygea",
+  "laAlt": [
+   "Symphysis sacrococcygea"
+  ],
+  "paired": false,
+  "fn": "Chrupavčité spojení kosti křížové s kostrčí. Při porodu se rozvolňuje a kostrč se může odklonit dozadu.",
+  "sources": [
+   "ta2",
+   "lf2-pater"
+  ],
+  "unsure": [
+   "la"
+  ],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-c2-c3",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc C2-C3",
+  "cs": "meziobratlová ploténka C2/C3",
+  "csAlt": [
+   "ploténka C2/C3",
+   "meziobratlová ploténka C2-C3",
+   "ploténka mezi 2. a 3. krčním obratlem"
+  ],
+  "la": "Discus intervertebralis C2–C3",
+  "laAlt": [],
+  "paired": false,
+  "fn": "První meziobratlová ploténka; mezi C1 a C2 žádná není. Pružně spojuje těla obratlů C2 a C3, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-c3-c4",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc C3-C4",
+  "cs": "meziobratlová ploténka C3/C4",
+  "csAlt": [
+   "ploténka C3/C4",
+   "meziobratlová ploténka C3-C4",
+   "ploténka mezi 3. a 4. krčním obratlem"
+  ],
+  "la": "Discus intervertebralis C3–C4",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů C3 a C4, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-c4-c5",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc C4-C5",
+  "cs": "meziobratlová ploténka C4/C5",
+  "csAlt": [
+   "ploténka C4/C5",
+   "meziobratlová ploténka C4-C5",
+   "ploténka mezi 4. a 5. krčním obratlem"
+  ],
+  "la": "Discus intervertebralis C4–C5",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů C4 a C5, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-c5-c6",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc C5-C6",
+  "cs": "meziobratlová ploténka C5/C6",
+  "csAlt": [
+   "ploténka C5/C6",
+   "meziobratlová ploténka C5-C6",
+   "ploténka mezi 5. a 6. krčním obratlem"
+  ],
+  "la": "Discus intervertebralis C5–C6",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů C5 a C6, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-c6-c7",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc C6-C7",
+  "cs": "meziobratlová ploténka C6/C7",
+  "csAlt": [
+   "ploténka C6/C7",
+   "meziobratlová ploténka C6-C7",
+   "ploténka mezi 6. a 7. krčním obratlem"
+  ],
+  "la": "Discus intervertebralis C6–C7",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů C6 a C7, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-c7-t1",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc C7-T1",
+  "cs": "meziobratlová ploténka C7/Th1",
+  "csAlt": [
+   "ploténka C7/Th1",
+   "ploténka C7/T1",
+   "meziobratlová ploténka C7-T1",
+   "ploténka mezi 7. krčním a 1. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis C7–T1",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů C7 a Th1, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t1-t2",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T1-T2",
+  "cs": "meziobratlová ploténka Th1/Th2",
+  "csAlt": [
+   "ploténka Th1/Th2",
+   "ploténka T1/T2",
+   "meziobratlová ploténka T1-T2",
+   "ploténka mezi 1. a 2. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T1–T2",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th1 a Th2, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t2-t3",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T2-T3",
+  "cs": "meziobratlová ploténka Th2/Th3",
+  "csAlt": [
+   "ploténka Th2/Th3",
+   "ploténka T2/T3",
+   "meziobratlová ploténka T2-T3",
+   "ploténka mezi 2. a 3. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T2–T3",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th2 a Th3, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t3-t4",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T3-T4",
+  "cs": "meziobratlová ploténka Th3/Th4",
+  "csAlt": [
+   "ploténka Th3/Th4",
+   "ploténka T3/T4",
+   "meziobratlová ploténka T3-T4",
+   "ploténka mezi 3. a 4. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T3–T4",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th3 a Th4, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t4-t5",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T4-T5",
+  "cs": "meziobratlová ploténka Th4/Th5",
+  "csAlt": [
+   "ploténka Th4/Th5",
+   "ploténka T4/T5",
+   "meziobratlová ploténka T4-T5",
+   "ploténka mezi 4. a 5. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T4–T5",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th4 a Th5, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t5-t6",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T5-T6",
+  "cs": "meziobratlová ploténka Th5/Th6",
+  "csAlt": [
+   "ploténka Th5/Th6",
+   "ploténka T5/T6",
+   "meziobratlová ploténka T5-T6",
+   "ploténka mezi 5. a 6. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T5–T6",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th5 a Th6, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t6-t7",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T6-T7",
+  "cs": "meziobratlová ploténka Th6/Th7",
+  "csAlt": [
+   "ploténka Th6/Th7",
+   "ploténka T6/T7",
+   "meziobratlová ploténka T6-T7",
+   "ploténka mezi 6. a 7. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T6–T7",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th6 a Th7, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t7-t8",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T7-T8",
+  "cs": "meziobratlová ploténka Th7/Th8",
+  "csAlt": [
+   "ploténka Th7/Th8",
+   "ploténka T7/T8",
+   "meziobratlová ploténka T7-T8",
+   "ploténka mezi 7. a 8. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T7–T8",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th7 a Th8, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t8-t9",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T8-T9",
+  "cs": "meziobratlová ploténka Th8/Th9",
+  "csAlt": [
+   "ploténka Th8/Th9",
+   "ploténka T8/T9",
+   "meziobratlová ploténka T8-T9",
+   "ploténka mezi 8. a 9. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T8–T9",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th8 a Th9, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t9-t10",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T9-T10",
+  "cs": "meziobratlová ploténka Th9/Th10",
+  "csAlt": [
+   "ploténka Th9/Th10",
+   "ploténka T9/T10",
+   "meziobratlová ploténka T9-T10",
+   "ploténka mezi 9. a 10. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T9–T10",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th9 a Th10, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t10-t11",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T10-T11",
+  "cs": "meziobratlová ploténka Th10/Th11",
+  "csAlt": [
+   "ploténka Th10/Th11",
+   "ploténka T10/T11",
+   "meziobratlová ploténka T10-T11",
+   "ploténka mezi 10. a 11. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T10–T11",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th10 a Th11, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t11-t12",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T11-T12",
+  "cs": "meziobratlová ploténka Th11/Th12",
+  "csAlt": [
+   "ploténka Th11/Th12",
+   "ploténka T11/T12",
+   "meziobratlová ploténka T11-T12",
+   "ploténka mezi 11. a 12. hrudním obratlem"
+  ],
+  "la": "Discus intervertebralis T11–T12",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th11 a Th12, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-t12-l1",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc T12-L1",
+  "cs": "meziobratlová ploténka Th12/L1",
+  "csAlt": [
+   "ploténka Th12/L1",
+   "ploténka T12/L1",
+   "meziobratlová ploténka T12-L1",
+   "ploténka mezi 12. hrudním a 1. bederním obratlem"
+  ],
+  "la": "Discus intervertebralis T12–L1",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů Th12 a L1, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-l1-l2",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc L1-L2",
+  "cs": "meziobratlová ploténka L1/L2",
+  "csAlt": [
+   "ploténka L1/L2",
+   "meziobratlová ploténka L1-L2",
+   "ploténka mezi 1. a 2. bederním obratlem"
+  ],
+  "la": "Discus intervertebralis L1–L2",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů L1 a L2, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-l2-l3",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc L2-L3",
+  "cs": "meziobratlová ploténka L2/L3",
+  "csAlt": [
+   "ploténka L2/L3",
+   "meziobratlová ploténka L2-L3",
+   "ploténka mezi 2. a 3. bederním obratlem"
+  ],
+  "la": "Discus intervertebralis L2–L3",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů L2 a L3, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-l3-l4",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc L3-L4",
+  "cs": "meziobratlová ploténka L3/L4",
+  "csAlt": [
+   "ploténka L3/L4",
+   "meziobratlová ploténka L3-L4",
+   "ploténka mezi 3. a 4. bederním obratlem"
+  ],
+  "la": "Discus intervertebralis L3–L4",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů L3 a L4, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-l4-l5",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc L4-L5",
+  "cs": "meziobratlová ploténka L4/L5",
+  "csAlt": [
+   "ploténka L4/L5",
+   "meziobratlová ploténka L4-L5",
+   "ploténka mezi 4. a 5. bederním obratlem"
+  ],
+  "la": "Discus intervertebralis L4–L5",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pružně spojuje těla obratlů L4 a L5, tlumí nárazy a umožňuje jejich vzájemný náklon.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "intervertebral-disc-l5-s1",
+  "system": "skeletal",
+  "group": "plotenky",
+  "tissue": "disc",
+  "en": "Intervertebral disc L5-S1",
+  "cs": "meziobratlová ploténka L5/S1",
+  "csAlt": [
+   "ploténka L5/S1",
+   "meziobratlová ploténka L5-S1",
+   "ploténka mezi 5. bederním obratlem a kostí křížovou"
+  ],
+  "la": "Discus intervertebralis L5–S1",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Nejnižší bederní ploténka; pružně spojuje 5. bederní obratel s kostí křížovou a tlumí nárazy.",
+  "sources": [
+   "ta2",
+   "lfp-pater",
+   "upol-pater",
+   "ws-spoje-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "manubrium-of-sternum",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Manubrium of sternum",
+  "cs": "rukojeť hrudní kosti",
+  "csAlt": [
+   "rukojeť kosti hrudní"
+  ],
+  "la": "Manubrium sterni",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Horní část hrudní kosti; kloubí se s oběma klíčními kostmi a připojuje se k ní 1. žebro. S tělem svírá hmatný úhel (angulus sterni), podle něhož se počítají žebra.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "body-of-sternum",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Body of sternum",
+  "cs": "tělo hrudní kosti",
+  "csAlt": [
+   "tělo kosti hrudní"
+  ],
+  "la": "Corpus sterni",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Střední a nejdelší část hrudní kosti. Po stranách má zářezy pro chrupavky 2.–7. žebra; 2. žebro se připojuje na hranici s rukojetí.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "xiphoid-process",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Xiphoid process",
+  "cs": "mečovitý výběžek",
+  "csAlt": [
+   "mečovitý výběžek hrudní kosti"
+  ],
+  "la": "Processus xiphoideus",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Dolní, tvarově proměnlivý konec hrudní kosti. Bývá zčásti chrupavčitý a osifikuje až během života.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "first-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "First rib",
+  "cs": "1. žebro",
+  "csAlt": [
+   "první žebro",
+   "I. žebro"
+  ],
+  "la": "Costa prima",
+  "laAlt": [
+   "Costa I"
+  ],
+  "paired": true,
+  "fn": "Krátké, široké a ploché; patří mezi tzv. pravá žebra (costae verae), která se připojují přímo k hrudní kosti. Na horní ploše má žlábky pro podklíčkovou tepnu a žílu a hrbolek, na který se upíná m. scalenus anterior.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "second-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Second rib",
+  "cs": "2. žebro",
+  "csAlt": [
+   "druhé žebro",
+   "II. žebro"
+  ],
+  "la": "Costa secunda",
+  "laAlt": [
+   "Costa II"
+  ],
+  "paired": true,
+  "fn": "Patří mezi tzv. pravá žebra (costae verae), která se připojují přímo k hrudní kosti; jeho chrupavka se upíná v úrovni hmatného úhlu (angulus sterni), odkud se žebra počítají. Začíná na něm část předního pilovitého svalu.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "third-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Third rib",
+  "cs": "3. žebro",
+  "csAlt": [
+   "třetí žebro",
+   "III. žebro"
+  ],
+  "la": "Costa tertia",
+  "laAlt": [
+   "Costa III"
+  ],
+  "paired": true,
+  "fn": "Patří mezi pravá žebra (costae verae): vlastní chrupavkou se připojuje přímo k hrudní kosti, vzadu se kloubí s obratli Th2 a Th3. Podílí se na ochraně orgánů hrudníku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "ws-hrudni-kos",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fourth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Fourth rib",
+  "cs": "4. žebro",
+  "csAlt": [
+   "čtvrté žebro",
+   "IV. žebro"
+  ],
+  "la": "Costa quarta",
+  "laAlt": [
+   "Costa IV"
+  ],
+  "paired": true,
+  "fn": "Patří mezi pravá žebra (costae verae): vlastní chrupavkou se připojuje přímo k hrudní kosti, vzadu se kloubí s obratli Th3 a Th4. Podílí se na ochraně orgánů hrudníku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "ws-hrudni-kos",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fifth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Fifth rib",
+  "cs": "5. žebro",
+  "csAlt": [
+   "páté žebro",
+   "V. žebro"
+  ],
+  "la": "Costa quinta",
+  "laAlt": [
+   "Costa V"
+  ],
+  "paired": true,
+  "fn": "Patří mezi pravá žebra (costae verae): vlastní chrupavkou se připojuje přímo k hrudní kosti, vzadu se kloubí s obratli Th4 a Th5. Podílí se na ochraně orgánů hrudníku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "ws-hrudni-kos",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "sixth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Sixth rib",
+  "cs": "6. žebro",
+  "csAlt": [
+   "šesté žebro",
+   "VI. žebro"
+  ],
+  "la": "Costa sexta",
+  "laAlt": [
+   "Costa VI"
+  ],
+  "paired": true,
+  "fn": "Patří mezi pravá žebra (costae verae): vlastní chrupavkou se připojuje přímo k hrudní kosti, vzadu se kloubí s obratli Th5 a Th6. Podílí se na ochraně orgánů hrudníku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "ws-hrudni-kos",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "seventh-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Seventh rib",
+  "cs": "7. žebro",
+  "csAlt": [
+   "sedmé žebro",
+   "VII. žebro"
+  ],
+  "la": "Costa septima",
+  "laAlt": [
+   "Costa VII"
+  ],
+  "paired": true,
+  "fn": "Patří mezi pravá žebra (costae verae): vlastní chrupavkou se připojuje přímo k hrudní kosti, vzadu se kloubí s obratli Th6 a Th7. Podílí se na ochraně orgánů hrudníku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "ws-hrudni-kos",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "eighth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Eighth rib",
+  "cs": "8. žebro",
+  "csAlt": [
+   "osmé žebro",
+   "VIII. žebro"
+  ],
+  "la": "Costa octava",
+  "laAlt": [
+   "Costa VIII"
+  ],
+  "paired": true,
+  "fn": "Patří mezi nepravá žebra (costae spuriae): jeho chrupavka se připojuje k chrupavce 7. žebra, ne přímo k hrudní kosti. Vzadu se kloubí s obratli Th7 a Th8.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ninth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Ninth rib",
+  "cs": "9. žebro",
+  "csAlt": [
+   "deváté žebro",
+   "IX. žebro"
+  ],
+  "la": "Costa nona",
+  "laAlt": [
+   "Costa IX"
+  ],
+  "paired": true,
+  "fn": "Patří mezi nepravá žebra (costae spuriae): jeho chrupavka se připojuje k chrupavce 8. žebra, ne přímo k hrudní kosti. Vzadu se kloubí s obratli Th8 a Th9.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "tenth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Tenth rib",
+  "cs": "10. žebro",
+  "csAlt": [
+   "desáté žebro",
+   "X. žebro"
+  ],
+  "la": "Costa decima",
+  "laAlt": [
+   "Costa X"
+  ],
+  "paired": true,
+  "fn": "Poslední z nepravých žeber (costae spuriae): jeho chrupavka se připojuje k chrupavce 9. žebra. Vzadu se kloubí s obratlem Th10.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "eleventh-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Eleventh rib",
+  "cs": "11. žebro",
+  "csAlt": [
+   "jedenácté žebro",
+   "XI. žebro"
+  ],
+  "la": "Costa undecima",
+  "laAlt": [
+   "Costa XI"
+  ],
+  "paired": true,
+  "fn": "Patří mezi volná žebra (costae fluctuantes): vpředu končí volně ve svalech břišní stěny. Vzadu se kloubí jen s obratlem Th11.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "twelfth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "bone",
+  "en": "Twelfth rib",
+  "cs": "12. žebro",
+  "csAlt": [
+   "dvanácté žebro",
+   "XII. žebro"
+  ],
+  "la": "Costa duodecima",
+  "laAlt": [
+   "Costa XII"
+  ],
+  "paired": true,
+  "fn": "Patří mezi volná žebra (costae fluctuantes): vpředu končí volně ve svalech břišní stěny. Vzadu se kloubí jen s obratlem Th12.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "ws-osovy",
+   "enwiki-ribcage"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "costal-cartilage-of-first-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of first rib",
+  "cs": "chrupavka 1. žebra",
+  "csAlt": [
+   "žeberní chrupavka 1. žebra",
+   "první žeberní chrupavka"
+  ],
+  "la": "Cartilago costae primae",
+  "laAlt": [
+   "Cartilago costalis I"
+  ],
+  "paired": true,
+  "fn": "Pevně, bez kloubní dutiny, spojuje 1. žebro s rukojetí hrudní kosti.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal",
+   "lf2-pater"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-second-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of second rib",
+  "cs": "chrupavka 2. žebra",
+  "csAlt": [
+   "žeberní chrupavka 2. žebra",
+   "druhá žeberní chrupavka"
+  ],
+  "la": "Cartilago costae secundae",
+  "laAlt": [
+   "Cartilago costalis II"
+  ],
+  "paired": true,
+  "fn": "Spojuje 2. žebro přímo s hrudní kostí a přispívá k pružnosti hrudní stěny.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-third-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of third rib",
+  "cs": "chrupavka 3. žebra",
+  "csAlt": [
+   "žeberní chrupavka 3. žebra",
+   "třetí žeberní chrupavka"
+  ],
+  "la": "Cartilago costae tertiae",
+  "laAlt": [
+   "Cartilago costalis III"
+  ],
+  "paired": true,
+  "fn": "Spojuje 3. žebro přímo s hrudní kostí a přispívá k pružnosti hrudní stěny.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-fourth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of fourth rib",
+  "cs": "chrupavka 4. žebra",
+  "csAlt": [
+   "žeberní chrupavka 4. žebra",
+   "čtvrtá žeberní chrupavka"
+  ],
+  "la": "Cartilago costae quartae",
+  "laAlt": [
+   "Cartilago costalis IV"
+  ],
+  "paired": true,
+  "fn": "Spojuje 4. žebro přímo s hrudní kostí a přispívá k pružnosti hrudní stěny.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-fifth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of fifth rib",
+  "cs": "chrupavka 5. žebra",
+  "csAlt": [
+   "žeberní chrupavka 5. žebra",
+   "pátá žeberní chrupavka"
+  ],
+  "la": "Cartilago costae quintae",
+  "laAlt": [
+   "Cartilago costalis V"
+  ],
+  "paired": true,
+  "fn": "Spojuje 5. žebro přímo s hrudní kostí a přispívá k pružnosti hrudní stěny.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-sixth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of sixth rib",
+  "cs": "chrupavka 6. žebra",
+  "csAlt": [
+   "žeberní chrupavka 6. žebra",
+   "šestá žeberní chrupavka"
+  ],
+  "la": "Cartilago costae sextae",
+  "laAlt": [
+   "Cartilago costalis VI"
+  ],
+  "paired": true,
+  "fn": "Spojuje 6. žebro přímo s hrudní kostí a přispívá k pružnosti hrudní stěny.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-seventh-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of seventh rib",
+  "cs": "chrupavka 7. žebra",
+  "csAlt": [
+   "žeberní chrupavka 7. žebra",
+   "sedmá žeberní chrupavka"
+  ],
+  "la": "Cartilago costae septimae",
+  "laAlt": [
+   "Cartilago costalis VII"
+  ],
+  "paired": true,
+  "fn": "Spojuje 7. žebro přímo s hrudní kostí a přispívá k pružnosti hrudní stěny. Je součástí žeberního oblouku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-eighth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of eighth rib",
+  "cs": "chrupavka 8. žebra",
+  "csAlt": [
+   "žeberní chrupavka 8. žebra",
+   "osmá žeberní chrupavka"
+  ],
+  "la": "Cartilago costae octavae",
+  "laAlt": [
+   "Cartilago costalis VIII"
+  ],
+  "paired": true,
+  "fn": "Připojuje 8. žebro k chrupavce 7. žebra, a tím nepřímo k hrudní kosti. Je součástí žeberního oblouku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-ninth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of ninth rib",
+  "cs": "chrupavka 9. žebra",
+  "csAlt": [
+   "žeberní chrupavka 9. žebra",
+   "devátá žeberní chrupavka"
+  ],
+  "la": "Cartilago costae nonae",
+  "laAlt": [
+   "Cartilago costalis IX"
+  ],
+  "paired": true,
+  "fn": "Připojuje 9. žebro k chrupavce 8. žebra, a tím nepřímo k hrudní kosti. Je součástí žeberního oblouku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "costal-cartilage-of-tenth-rib",
+  "system": "skeletal",
+  "group": "hrudnik",
+  "tissue": "cartilage",
+  "en": "Costal cartilage of tenth rib",
+  "cs": "chrupavka 10. žebra",
+  "csAlt": [
+   "žeberní chrupavka 10. žebra",
+   "desátá žeberní chrupavka"
+  ],
+  "la": "Cartilago costae decimae",
+  "laAlt": [
+   "Cartilago costalis X"
+  ],
+  "paired": true,
+  "fn": "Připojuje 10. žebro k chrupavce 9. žebra, a tím nepřímo k hrudní kosti. Je součástí žeberního oblouku.",
+  "sources": [
+   "ta2",
+   "upol-hrudnik",
+   "lfp-hrudnik",
+   "enwiki-costal"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "clavicle",
+  "system": "skeletal",
+  "group": "horni-koncetina",
+  "tissue": "bone",
+  "en": "Clavicle",
+  "cs": "kost klíční",
+  "csAlt": [
+   "klíční kost"
+  ],
+  "la": "Clavicula",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Jako jediná kost spojuje horní končetinu s kostrou trupu: kloubí se s hrudní kostí a s nadpažkem lopatky. Drží rameno v odstupu od hrudníku.",
+  "sources": [
+   "ta2",
+   "ws-hk",
+   "upol-hk",
+   "lfp-spoje-hk",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "scapula",
+  "system": "skeletal",
+  "group": "horni-koncetina",
+  "tissue": "bone",
+  "en": "Scapula",
+  "cs": "lopatka",
+  "csAlt": [],
+  "la": "Scapula",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Plochá trojúhelníkovitá kost na zadní straně hrudníku; její jamka tvoří s hlavicí kosti pažní ramenní kloub. K trupu ji připojují hlavně svaly, a proto je pohyblivá.",
+  "sources": [
+   "ta2",
+   "ws-hk",
+   "upol-hk",
+   "lfp-spoje-hk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "humerus",
+  "system": "skeletal",
+  "group": "horni-koncetina",
+  "tissue": "bone",
+  "en": "Humerus",
+  "cs": "kost pažní",
+  "csAlt": [
+   "pažní kost"
+  ],
+  "la": "Humerus",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Dlouhá kost paže; nahoře se kloubí s lopatkou (ramenní kloub), dole s kostí loketní a vřetenní (loketní kloub).",
+  "sources": [
+   "ta2",
+   "ws-hk",
+   "upol-hk",
+   "lfp-spoje-hk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "radius",
+  "system": "skeletal",
+  "group": "horni-koncetina",
+  "tissue": "bone",
+  "en": "Radius",
+  "cs": "kost vřetenní",
+  "csAlt": [
+   "vřetenní kost"
+  ],
+  "la": "Radius",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží na palcové straně předloktí a nese většinu skloubení se zápěstím. Otáčí se kolem kosti loketní, a tím umožňuje otáčení ruky dlaní nahoru (supinace) a dolů (pronace).",
+  "sources": [
+   "ta2",
+   "ws-hk",
+   "upol-hk",
+   "lfp-spoje-hk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "ulna",
+  "system": "skeletal",
+  "group": "horni-koncetina",
+  "tissue": "bone",
+  "en": "Ulna",
+  "cs": "kost loketní",
+  "csAlt": [
+   "loketní kost"
+  ],
+  "la": "Ulna",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží na malíkové straně předloktí a zářezem obemyká kladku kosti pažní, čímž tvoří hlavní část loketního kloubu. Její výběžek olecranon tvoří hrot lokte.",
+  "sources": [
+   "ta2",
+   "ws-hk",
+   "upol-hk",
+   "lfp-spoje-hk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "scaphoid-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Scaphoid bone",
+  "cs": "kost člunkovitá",
+  "csAlt": [
+   "kost člunková",
+   "kost loďkovitá (na ruce)",
+   "člunkovitá kost",
+   "lodičková kost"
+  ],
+  "la": "Os scaphoideum",
+  "laAlt": [
+   "Os naviculare manus"
+  ],
+  "paired": true,
+  "fn": "Největší kost proximální řady zápěstí, na palcové straně. Kloubí se s kostí vřetenní, poloměsíčitou, hlavatou a oběma mnohohrannými.",
+  "sources": [
+   "ta2",
+   "lfp-ruka",
+   "upol-hk",
+   "ws-carpus",
+   "lf2-hk",
+   "cswiki-kosti"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lunate-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Lunate bone",
+  "cs": "kost poloměsíčitá",
+  "csAlt": [
+   "poloměsíčitá kost",
+   "kost měsíčková"
+  ],
+  "la": "Os lunatum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Prostřední kost proximální řady zápěstí. Kloubí se s kostí vřetenní, člunkovitou, trojhrannou, hlavatou a hákovitou.",
+  "sources": [
+   "ta2",
+   "lfp-ruka",
+   "upol-hk",
+   "ws-carpus",
+   "lf2-hk",
+   "cswiki-kosti"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "triquetrum-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Triquetrum bone",
+  "cs": "kost trojhranná",
+  "csAlt": [
+   "trojhranná kost"
+  ],
+  "la": "Os triquetrum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží v proximální řadě zápěstí na malíkové straně. Kloubí se s kostí poloměsíčitou, hákovitou a hráškovou; od kosti loketní ji odděluje chrupavčitý disk.",
+  "sources": [
+   "ta2",
+   "lfp-ruka",
+   "upol-hk",
+   "ws-carpus",
+   "lf2-hk",
+   "cswiki-kosti"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pisiform-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Pisiform bone",
+  "cs": "kost hrášková",
+  "csAlt": [
+   "hrášková kost"
+  ],
+  "la": "Os pisiforme",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Drobná kost uložená ve šlaše ohybače zápěstí (m. flexor carpi ulnaris), proto se řadí k sezamským kostem. Kloubí se pouze s kostí trojhrannou.",
+  "sources": [
+   "ta2",
+   "lfp-ruka",
+   "upol-hk",
+   "ws-carpus",
+   "ws-hk",
+   "lf2-hk",
+   "cswiki-kosti"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "trapezium-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Trapezium bone",
+  "cs": "kost mnohohranná větší",
+  "csAlt": [
+   "velká kost mnohohranná",
+   "kost mnohostranná větší",
+   "kost sedlová"
+  ],
+  "la": "Os trapezium",
+  "laAlt": [
+   "Os multangulum majus"
+  ],
+  "paired": true,
+  "fn": "Leží v distální řadě zápěstí na palcové straně. S 1. záprstní kostí tvoří sedlový kloub palce, který umožňuje jeho velkou pohyblivost včetně postavení proti ostatním prstům.",
+  "sources": [
+   "ta2",
+   "lfp-ruka",
+   "upol-hk",
+   "ws-carpus",
+   "lf2-spoje-hk",
+   "lf2-hk",
+   "cswiki-kosti",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "trapezoid-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Trapezoid bone",
+  "cs": "kost mnohohranná menší",
+  "csAlt": [
+   "malá kost mnohohranná",
+   "kost mnohostranná menší",
+   "kost botičková",
+   "kost šátečkovitá"
+  ],
+  "la": "Os trapezoideum",
+  "laAlt": [
+   "Os multangulum minus"
+  ],
+  "paired": true,
+  "fn": "Nejmenší kost distální řady zápěstí. Kloubí se s 2. záprstní kostí, kostí člunkovitou, hlavatou a mnohohrannou větší.",
+  "sources": [
+   "ta2",
+   "lfp-ruka",
+   "upol-hk",
+   "ws-carpus",
+   "lf2-hk",
+   "cswiki-kosti",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "capitate-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Capitate bone",
+  "cs": "kost hlavatá",
+  "csAlt": [
+   "hlavatá kost"
+  ],
+  "la": "Os capitatum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Největší zápěstní kost, uprostřed distální řady. Hlavicí zapadá mezi kost člunkovitou a poloměsíčitou, distálně se kloubí hlavně s 3. záprstní kostí.",
+  "sources": [
+   "ta2",
+   "lfp-ruka",
+   "upol-hk",
+   "ws-carpus",
+   "lf2-hk",
+   "cswiki-kosti"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "hamate-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Hamate bone",
+  "cs": "kost hákovitá",
+  "csAlt": [
+   "kost háková",
+   "háková kost"
+  ],
+  "la": "Os hamatum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží v distální řadě zápěstí na malíkové straně a kloubí se se 4. a 5. záprstní kostí. Její háček patří k místům, kde se upíná vaz uzavírající karpální tunel.",
+  "sources": [
+   "ta2",
+   "lfp-ruka",
+   "lfp-ruka2",
+   "upol-hk",
+   "ws-carpus",
+   "lf2-hk",
+   "cswiki-kosti"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "first-metacarpal-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "First metacarpal bone",
+  "cs": "1. záprstní kost",
+  "csAlt": [
+   "první záprstní kost",
+   "kost záprstní I",
+   "1. metakarp",
+   "záprstní kost palce"
+  ],
+  "la": "Os primum metacarpi",
+  "laAlt": [
+   "Os metacarpi I",
+   "Os metacarpale I"
+  ],
+  "paired": true,
+  "fn": "Nejkratší záprstní kost. S kostí mnohohrannou větší tvoří sedlový kloub palce, hlavicí se kloubí s proximálním článkem palce.",
+  "sources": [
+   "ta2",
+   "upol-hk",
+   "lfp-ruka",
+   "lfp-spoje-hk",
+   "ws-hk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "second-metacarpal-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Second metacarpal bone",
+  "cs": "2. záprstní kost",
+  "csAlt": [
+   "druhá záprstní kost",
+   "kost záprstní II",
+   "2. metakarp",
+   "záprstní kost ukazováku"
+  ],
+  "la": "Os secundum metacarpi",
+  "laAlt": [
+   "Os metacarpi II",
+   "Os metacarpale II"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí s oběma kostmi mnohohrannými, s kostí hlavatou a s 3. záprstní kostí, hlavicí s proximálním článkem ukazováku. Je to nejdelší záprstní kost.",
+  "sources": [
+   "ta2",
+   "upol-hk",
+   "lfp-ruka",
+   "lfp-spoje-hk",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "third-metacarpal-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Third metacarpal bone",
+  "cs": "3. záprstní kost",
+  "csAlt": [
+   "třetí záprstní kost",
+   "kost záprstní III",
+   "3. metakarp",
+   "záprstní kost prostředníku"
+  ],
+  "la": "Os tertium metacarpi",
+  "laAlt": [
+   "Os metacarpi III",
+   "Os metacarpale III"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí s kostí hlavatou a se sousedními záprstními kostmi, hlavicí s proximálním článkem prostředníku. Na bázi má bodcovitý výběžek (processus styloideus).",
+  "sources": [
+   "ta2",
+   "upol-hk",
+   "lfp-ruka",
+   "lfp-spoje-hk",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fourth-metacarpal-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Fourth metacarpal bone",
+  "cs": "4. záprstní kost",
+  "csAlt": [
+   "čtvrtá záprstní kost",
+   "kost záprstní IV",
+   "4. metakarp",
+   "záprstní kost prsteníku"
+  ],
+  "la": "Os quartum metacarpi",
+  "laAlt": [
+   "Os metacarpi IV",
+   "Os metacarpale IV"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí hlavně s kostí hákovitou a se sousedními záprstními kostmi, hlavicí s proximálním článkem prsteníku.",
+  "sources": [
+   "ta2",
+   "upol-hk",
+   "lfp-ruka",
+   "lfp-spoje-hk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fifth-metacarpal-bone",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Fifth metacarpal bone",
+  "cs": "5. záprstní kost",
+  "csAlt": [
+   "pátá záprstní kost",
+   "kost záprstní V",
+   "5. metakarp",
+   "záprstní kost malíčku"
+  ],
+  "la": "Os quintum metacarpi",
+  "laAlt": [
+   "Os metacarpi V",
+   "Os metacarpale V"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí s kostí hákovitou a se 4. záprstní kostí, hlavicí s proximálním článkem malíčku.",
+  "sources": [
+   "ta2",
+   "upol-hk",
+   "lfp-ruka",
+   "lfp-spoje-hk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "proximal-phalanx-of-first-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Proximal phalanx of first finger of hand",
+  "cs": "proximální článek palce ruky",
+  "csAlt": [
+   "1. článek palce ruky",
+   "základní článek palce ruky",
+   "proximální článek 1. prstu ruky"
+  ],
+  "la": "Phalanx proximalis pollicis",
+  "laAlt": [
+   "Phalanx proximalis digiti primi manus"
+  ],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 1. záprstní kosti a s distálním článkem palce. Palec má jen dva články.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lfp-spoje-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "distal-phalanx-of-first-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Distal phalanx of first finger of hand",
+  "cs": "distální článek palce ruky",
+  "csAlt": [
+   "2. článek palce ruky",
+   "koncový článek palce ruky",
+   "distální článek 1. prstu ruky"
+  ],
+  "la": "Phalanx distalis pollicis",
+  "laAlt": [
+   "Phalanx distalis digiti primi manus"
+  ],
+  "paired": true,
+  "fn": "Kloubí se s proximálním článkem palce. Na konci má drsnatinu, která je oporou nehtu.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "proximal-phalanx-of-second-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Proximal phalanx of second finger of hand",
+  "cs": "proximální článek ukazováku",
+  "csAlt": [
+   "1. článek ukazováku",
+   "základní článek ukazováku",
+   "proximální článek 2. prstu ruky"
+  ],
+  "la": "Phalanx proximalis digiti secundi manus",
+  "laAlt": [
+   "Phalanx proximalis indicis"
+  ],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 2. záprstní kosti a se středním článkem ukazováku. Ze tří článků prstu je nejdelší.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lfp-spoje-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "middle-phalanx-of-second-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Middle phalanx of second finger of hand",
+  "cs": "střední článek ukazováku",
+  "csAlt": [
+   "2. článek ukazováku",
+   "prostřední článek ukazováku",
+   "střední článek 2. prstu ruky"
+  ],
+  "la": "Phalanx media digiti secundi manus",
+  "laAlt": [
+   "Phalanx media indicis"
+  ],
+  "paired": true,
+  "fn": "Spojuje proximální a distální článek ukazováku. Na jeho okraje se upíná povrchový ohybač prstů.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "distal-phalanx-of-second-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Distal phalanx of second finger of hand",
+  "cs": "distální článek ukazováku",
+  "csAlt": [
+   "3. článek ukazováku",
+   "koncový článek ukazováku",
+   "distální článek 2. prstu ruky"
+  ],
+  "la": "Phalanx distalis digiti secundi manus",
+  "laAlt": [
+   "Phalanx distalis indicis"
+  ],
+  "paired": true,
+  "fn": "Koncový článek ukazováku, kloubí se se středním článkem. Je oporou nehtu a upíná se na něj hluboký ohybač prstů.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "proximal-phalanx-of-third-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Proximal phalanx of third finger of hand",
+  "cs": "proximální článek prostředníku",
+  "csAlt": [
+   "1. článek prostředníku",
+   "základní článek prostředníku",
+   "proximální článek 3. prstu ruky"
+  ],
+  "la": "Phalanx proximalis digiti tertii manus",
+  "laAlt": [
+   "Phalanx proximalis digiti medii manus"
+  ],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 3. záprstní kosti a se středním článkem prostředníku. Ze tří článků prstu je nejdelší.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lfp-spoje-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "middle-phalanx-of-third-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Middle phalanx of third finger of hand",
+  "cs": "střední článek prostředníku",
+  "csAlt": [
+   "2. článek prostředníku",
+   "prostřední článek prostředníku",
+   "střední článek 3. prstu ruky"
+  ],
+  "la": "Phalanx media digiti tertii manus",
+  "laAlt": [
+   "Phalanx media digiti medii manus"
+  ],
+  "paired": true,
+  "fn": "Spojuje proximální a distální článek prostředníku. Na jeho okraje se upíná povrchový ohybač prstů.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "distal-phalanx-of-third-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Distal phalanx of third finger of hand",
+  "cs": "distální článek prostředníku",
+  "csAlt": [
+   "3. článek prostředníku",
+   "koncový článek prostředníku",
+   "distální článek 3. prstu ruky"
+  ],
+  "la": "Phalanx distalis digiti tertii manus",
+  "laAlt": [
+   "Phalanx distalis digiti medii manus"
+  ],
+  "paired": true,
+  "fn": "Koncový článek prostředníku, kloubí se se středním článkem. Je oporou nehtu a upíná se na něj hluboký ohybač prstů.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "proximal-phalanx-of-fourth-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Proximal phalanx of fourth finger of hand",
+  "cs": "proximální článek prsteníku",
+  "csAlt": [
+   "1. článek prsteníku",
+   "základní článek prsteníku",
+   "proximální článek 4. prstu ruky"
+  ],
+  "la": "Phalanx proximalis digiti quarti manus",
+  "laAlt": [
+   "Phalanx proximalis digiti anularis"
+  ],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 4. záprstní kosti a se středním článkem prsteníku. Ze tří článků prstu je nejdelší.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lfp-spoje-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "middle-phalanx-of-fourth-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Middle phalanx of fourth finger of hand",
+  "cs": "střední článek prsteníku",
+  "csAlt": [
+   "2. článek prsteníku",
+   "prostřední článek prsteníku",
+   "střední článek 4. prstu ruky"
+  ],
+  "la": "Phalanx media digiti quarti manus",
+  "laAlt": [
+   "Phalanx media digiti anularis"
+  ],
+  "paired": true,
+  "fn": "Spojuje proximální a distální článek prsteníku. Na jeho okraje se upíná povrchový ohybač prstů.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "distal-phalanx-of-fourth-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Distal phalanx of fourth finger of hand",
+  "cs": "distální článek prsteníku",
+  "csAlt": [
+   "3. článek prsteníku",
+   "koncový článek prsteníku",
+   "distální článek 4. prstu ruky"
+  ],
+  "la": "Phalanx distalis digiti quarti manus",
+  "laAlt": [
+   "Phalanx distalis digiti anularis"
+  ],
+  "paired": true,
+  "fn": "Koncový článek prsteníku, kloubí se se středním článkem. Je oporou nehtu a upíná se na něj hluboký ohybač prstů.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "proximal-phalanx-of-fifth-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Proximal phalanx of fifth finger of hand",
+  "cs": "proximální článek malíčku ruky",
+  "csAlt": [
+   "1. článek malíčku ruky",
+   "základní článek malíčku ruky",
+   "proximální článek 5. prstu ruky"
+  ],
+  "la": "Phalanx proximalis digiti quinti manus",
+  "laAlt": [
+   "Phalanx proximalis digiti minimi manus"
+  ],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 5. záprstní kosti a se středním článkem malíčku. Ze tří článků prstu je nejdelší.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lfp-spoje-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "middle-phalanx-of-fifth-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Middle phalanx of fifth finger of hand",
+  "cs": "střední článek malíčku ruky",
+  "csAlt": [
+   "2. článek malíčku ruky",
+   "prostřední článek malíčku ruky",
+   "střední článek 5. prstu ruky"
+  ],
+  "la": "Phalanx media digiti quinti manus",
+  "laAlt": [
+   "Phalanx media digiti minimi manus"
+  ],
+  "paired": true,
+  "fn": "Spojuje proximální a distální článek malíčku. Na jeho okraje se upíná povrchový ohybač prstů.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "distal-phalanx-of-fifth-finger-of-hand",
+  "system": "skeletal",
+  "group": "ruka",
+  "tissue": "bone",
+  "en": "Distal phalanx of fifth finger of hand",
+  "cs": "distální článek malíčku ruky",
+  "csAlt": [
+   "3. článek malíčku ruky",
+   "koncový článek malíčku ruky",
+   "distální článek 5. prstu ruky"
+  ],
+  "la": "Phalanx distalis digiti quinti manus",
+  "laAlt": [
+   "Phalanx distalis digiti minimi manus"
+  ],
+  "paired": true,
+  "fn": "Koncový článek malíčku, kloubí se se středním článkem. Je oporou nehtu a upíná se na něj hluboký ohybač prstů.",
+  "sources": [
+   "ta2",
+   "lfp-ruka2",
+   "upol-hk",
+   "lf2-hk",
+   "cswiki-prst"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "hip-bone",
+  "system": "skeletal",
+  "group": "panev",
+  "tissue": "bone",
+  "en": "Hip bone",
+  "cs": "kost pánevní",
+  "csAlt": [
+   "pánevní kost"
+  ],
+  "la": "Os coxae",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Vzniká srůstem kosti kyčelní, sedací a stydké. Spojuje dolní končetinu s páteří: kloubí se s kostí křížovou a v jamce kyčelního kloubu s kostí stehenní.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "ws-dk",
+   "lf2-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "pubic-symphysis",
+  "system": "skeletal",
+  "group": "panev",
+  "tissue": "cartilage",
+  "en": "Pubic symphysis",
+  "cs": "stydká spona",
+  "csAlt": [
+   "spona stydká",
+   "symfýza"
+  ],
+  "la": "Symphysis pubica",
+  "laAlt": [],
+  "paired": false,
+  "fn": "Pevné chrupavčité spojení pravé a levé kosti stydké vpředu na pánvi. V těhotenství se vlivem hormonů rozvolňuje, což usnadňuje porod.",
+  "sources": [
+   "ta2",
+   "lfp-spoje-dk",
+   "upol-spoje-dk",
+   "ws-symfyza"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "femur",
+  "system": "skeletal",
+  "group": "dolni-koncetina",
+  "tissue": "bone",
+  "en": "Femur",
+  "cs": "kost stehenní",
+  "csAlt": [
+   "stehenní kost"
+  ],
+  "la": "Os femoris",
+  "laAlt": [
+   "Femur"
+  ],
+  "paired": true,
+  "fn": "Největší a nejsilnější kost těla. Hlavicí se kloubí s pánví (kyčelní kloub), dole s kostí holenní a čéškou (kolenní kloub).",
+  "sources": [
+   "ta2",
+   "ws-dk",
+   "upol-dk",
+   "lf2-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "patella",
+  "system": "skeletal",
+  "group": "dolni-koncetina",
+  "tissue": "bone",
+  "en": "Patella",
+  "cs": "čéška",
+  "csAlt": [],
+  "la": "Patella",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Největší sezamská kost těla, uložená ve šlaše čtyřhlavého svalu stehenního. Zlepšuje páku tohoto svalu při natahování kolena a chrání kloub zepředu.",
+  "sources": [
+   "ta2",
+   "ws-dk",
+   "upol-dk",
+   "enwiki-patella"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "tibia",
+  "system": "skeletal",
+  "group": "dolni-koncetina",
+  "tissue": "bone",
+  "en": "Tibia",
+  "cs": "kost holenní",
+  "csAlt": [
+   "holenní kost"
+  ],
+  "la": "Tibia",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Nosná kost bérce; přenáší hmotnost těla z kosti stehenní na kost hlezenní. Její dolní konec tvoří vnitřní kotník.",
+  "sources": [
+   "ta2",
+   "ws-dk",
+   "upol-dk",
+   "lf2-dk",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fibula",
+  "system": "skeletal",
+  "group": "dolni-koncetina",
+  "tissue": "bone",
+  "en": "Fibula",
+  "cs": "kost lýtková",
+  "csAlt": [
+   "lýtková kost"
+  ],
+  "la": "Fibula",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Štíhlá kost na zevní straně bérce, která téměř nemá nosnou funkci a slouží hlavně jako začátek svalů. Její dolní konec tvoří zevní kotník.",
+  "sources": [
+   "ta2",
+   "ws-dk",
+   "upol-dk",
+   "lf2-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "medial-meniscus",
+  "system": "skeletal",
+  "group": "dolni-koncetina",
+  "tissue": "cartilage",
+  "en": "Medial meniscus",
+  "cs": "mediální meniskus",
+  "csAlt": [
+   "vnitřní meniskus"
+  ],
+  "la": "Meniscus medialis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Srpkovitá vazivová chrupavka tvaru C, která vyrovnává nerovnosti mezi kostí stehenní a holenní. Je pevně srostlá s vnitřním postranním vazem, a proto je méně pohyblivá.",
+  "sources": [
+   "ta2",
+   "lfp-spoje-dk",
+   "upol-spoje-dk",
+   "ws-meniscus"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lateral-meniscus",
+  "system": "skeletal",
+  "group": "dolni-koncetina",
+  "tissue": "cartilage",
+  "en": "Lateral meniscus",
+  "cs": "laterální meniskus",
+  "csAlt": [
+   "zevní meniskus",
+   "vnější meniskus"
+  ],
+  "la": "Meniscus lateralis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Téměř kruhová vazivová chrupavka (tvar O), která vyrovnává nerovnosti mezi kostí stehenní a holenní. S postranním vazem není srostlá, a je proto pohyblivější než mediální meniskus.",
+  "sources": [
+   "ta2",
+   "lfp-spoje-dk",
+   "upol-spoje-dk",
+   "ws-meniscus"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "talus",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Talus",
+  "cs": "kost hlezenní",
+  "csAlt": [
+   "hlezenní kost"
+  ],
+  "la": "Os tali",
+  "laAlt": [
+   "Talus",
+   "Astragalus"
+  ],
+  "paired": true,
+  "fn": "Přenáší hmotnost těla z bérce na nohu. S kostí holenní a lýtkovou tvoří hlezenní kloub, dále se kloubí s kostí patní a loďkovitou.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lf2-dk",
+   "lfp-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "calcaneus",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Calcaneus",
+  "cs": "kost patní",
+  "csAlt": [
+   "patní kost"
+  ],
+  "la": "Calcaneus",
+  "laAlt": [
+   "Os calcaneum",
+   "Os calcis"
+  ],
+  "paired": true,
+  "fn": "Největší kost nohy, tvoří patu a podpírá kost hlezenní. Na její hrbol se upíná Achillova šlacha.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lf2-dk",
+   "ws-dk",
+   "lfp-noha",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "navicular-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Navicular bone",
+  "cs": "kost loďkovitá",
+  "csAlt": [
+   "loďkovitá kost",
+   "kost loďková"
+  ],
+  "la": "Os naviculare",
+  "laAlt": [
+   "Os naviculare pedis"
+  ],
+  "paired": true,
+  "fn": "Leží na vnitřní straně nohy mezi kostí hlezenní a třemi klínovitými kostmi. Je součástí vnitřního paprsku podélné klenby nožní.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lf2-dk",
+   "lfp-noha",
+   "ws-dk",
+   "lf2-spoje-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "medial-cuneiform-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Medial cuneiform bone",
+  "cs": "mediální klínovitá kost",
+  "csAlt": [
+   "vnitřní klínovitá kost",
+   "1. klínovitá kost",
+   "kost klínová přístřední"
+  ],
+  "la": "Os cuneiforme mediale",
+  "laAlt": [
+   "Os cuneiforme primum"
+  ],
+  "paired": true,
+  "fn": "Největší z klínovitých kostí. Kloubí se s kostí loďkovitou, prostřední klínovitou kostí a s 1. a 2. nártní kostí a podílí se na příčné i podélné klenbě nohy.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "ws-dk",
+   "lfp-spoje-dk",
+   "lf2-spoje-dk",
+   "cswiki-kosti"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "intermediate-cuneiform-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Intermediate cuneiform bone",
+  "cs": "prostřední klínovitá kost",
+  "csAlt": [
+   "střední klínovitá kost",
+   "2. klínovitá kost",
+   "kost klínová prostřední"
+  ],
+  "la": "Os cuneiforme intermedium",
+  "laAlt": [
+   "Os cuneiforme secundum"
+  ],
+  "paired": true,
+  "fn": "Leží mezi mediální a laterální klínovitou kostí. Kloubí se také s kostí loďkovitou a s 2. nártní kostí a podílí se na příčné klenbě nohy.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "ws-dk",
+   "lfp-spoje-dk",
+   "lf2-spoje-dk",
+   "cswiki-kosti",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "lateral-cuneiform-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Lateral cuneiform bone",
+  "cs": "laterální klínovitá kost",
+  "csAlt": [
+   "zevní klínovitá kost",
+   "vnější klínovitá kost",
+   "3. klínovitá kost",
+   "kost klínová boční"
+  ],
+  "la": "Os cuneiforme laterale",
+  "laAlt": [
+   "Os cuneiforme tertium"
+  ],
+  "paired": true,
+  "fn": "Leží mezi prostřední klínovitou kostí a kostí krychlovou. Kloubí se také s kostí loďkovitou a s 3. nártní kostí a podílí se na příčné klenbě nohy.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "ws-dk",
+   "lfp-spoje-dk",
+   "lf2-spoje-dk",
+   "cswiki-kosti",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "cuboid-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Cuboid bone",
+  "cs": "kost krychlová",
+  "csAlt": [
+   "krychlová kost"
+  ],
+  "la": "Os cuboideum",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Leží na zevní straně nohy; kloubí se s kostí patní, laterální klínovitou a se 4. a 5. nártní kostí. Je součástí zevního paprsku podélné klenby a zespodu má žlábek pro šlachu dlouhého lýtkového svalu.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "ws-dk",
+   "lfp-noha",
+   "lf2-spoje-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "first-metatarsal-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "First metatarsal bone",
+  "cs": "1. nártní kost",
+  "csAlt": [
+   "první nártní kost",
+   "kost nártní I",
+   "1. metatarz"
+  ],
+  "la": "Os primum metatarsi",
+  "laAlt": [
+   "Os metatarsi I",
+   "Os metatarsale I"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí s mediální klínovitou kostí, hlavicí s proximálním článkem palce. Je součástí vnitřního paprsku podélné klenby nožní.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lfp-spoje-dk",
+   "ws-dk",
+   "lf2-spoje-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "second-metatarsal-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Second metatarsal bone",
+  "cs": "2. nártní kost",
+  "csAlt": [
+   "druhá nártní kost",
+   "kost nártní II",
+   "2. metatarz"
+  ],
+  "la": "Os secundum metatarsi",
+  "laAlt": [
+   "Os metatarsi II",
+   "Os metatarsale II"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí se všemi třemi klínovitými kostmi a s 3. nártní kostí, hlavicí s proximálním článkem 2. prstu nohy. Je to nejdelší nártní kost.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lfp-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "third-metatarsal-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Third metatarsal bone",
+  "cs": "3. nártní kost",
+  "csAlt": [
+   "třetí nártní kost",
+   "kost nártní III",
+   "3. metatarz"
+  ],
+  "la": "Os tertium metatarsi",
+  "laAlt": [
+   "Os metatarsi III",
+   "Os metatarsale III"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí s laterální klínovitou kostí a sousedními nártními kostmi, hlavicí s proximálním článkem 3. prstu nohy.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lfp-spoje-dk",
+   "ws-dk",
+   "za"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fourth-metatarsal-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Fourth metatarsal bone",
+  "cs": "4. nártní kost",
+  "csAlt": [
+   "čtvrtá nártní kost",
+   "kost nártní IV",
+   "4. metatarz"
+  ],
+  "la": "Os quartum metatarsi",
+  "laAlt": [
+   "Os metatarsi IV",
+   "Os metatarsale IV"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí s kostí krychlovou a sousedními nártními kostmi, hlavicí s proximálním článkem 4. prstu nohy.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lfp-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "fifth-metatarsal-bone",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Fifth metatarsal bone",
+  "cs": "5. nártní kost",
+  "csAlt": [
+   "pátá nártní kost",
+   "kost nártní V",
+   "5. metatarz"
+  ],
+  "la": "Os quintum metatarsi",
+  "laAlt": [
+   "Os metatarsi V",
+   "Os metatarsale V"
+  ],
+  "paired": true,
+  "fn": "Bází se kloubí s kostí krychlovou a se 4. nártní kostí, hlavicí s proximálním článkem malíčku nohy. Hrbol na její bázi je hmatný na zevním okraji nohy.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lfp-spoje-dk",
+   "ws-dk",
+   "lfp-noha"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "proximal-phalanx-of-first-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Proximal phalanx of first finger of foot",
+  "cs": "proximální článek palce nohy",
+  "csAlt": [
+   "1. článek palce nohy",
+   "základní článek palce nohy",
+   "proximální článek 1. prstu nohy"
+  ],
+  "la": "Phalanx proximalis hallucis",
+  "laAlt": [
+   "Phalanx proximalis digiti primi pedis"
+  ],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 1. nártní kosti a s distálním článkem téhož prstu. Palec nohy má jen dva články.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "lfp-spoje-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "distal-phalanx-of-first-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Distal phalanx of first finger of foot",
+  "cs": "distální článek palce nohy",
+  "csAlt": [
+   "2. článek palce nohy",
+   "koncový článek palce nohy",
+   "nehtový článek palce nohy",
+   "distální článek 1. prstu nohy"
+  ],
+  "la": "Phalanx distalis hallucis",
+  "laAlt": [
+   "Phalanx distalis digiti primi pedis"
+  ],
+  "paired": true,
+  "fn": "Koncový (nehtový) článek palce nohy, kloubí se s proximálním článkem. Palec je důležitou oporou při chůzi a udržování rovnováhy.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk",
+   "lf2-dk"
+  ],
+  "unsure": [],
+  "quiz": true
+ },
+ {
+  "id": "proximal-phalanx-of-second-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Proximal phalanx of second finger of foot",
+  "cs": "proximální článek 2. prstu nohy",
+  "csAlt": [
+   "1. článek 2. prstu nohy",
+   "základní článek 2. prstu nohy"
+  ],
+  "la": "Phalanx proximalis digiti secundi pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 2. nártní kosti a se středním článkem téhož prstu.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "lfp-spoje-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "middle-phalanx-of-second-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Middle phalanx of second finger of foot",
+  "cs": "střední článek 2. prstu nohy",
+  "csAlt": [
+   "2. článek 2. prstu nohy",
+   "prostřední článek 2. prstu nohy"
+  ],
+  "la": "Phalanx media digiti secundi pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Krátký článek, který spojuje proximální a distální článek téhož prstu.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "distal-phalanx-of-second-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Distal phalanx of second finger of foot",
+  "cs": "distální článek 2. prstu nohy",
+  "csAlt": [
+   "3. článek 2. prstu nohy",
+   "koncový článek 2. prstu nohy",
+   "nehtový článek 2. prstu nohy"
+  ],
+  "la": "Phalanx distalis digiti secundi pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Koncový (nehtový) článek prstu, kloubí se se středním článkem.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "proximal-phalanx-of-third-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Proximal phalanx of third finger of foot",
+  "cs": "proximální článek 3. prstu nohy",
+  "csAlt": [
+   "1. článek 3. prstu nohy",
+   "základní článek 3. prstu nohy"
+  ],
+  "la": "Phalanx proximalis digiti tertii pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 3. nártní kosti a se středním článkem téhož prstu.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "lfp-spoje-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "middle-phalanx-of-third-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Middle phalanx of third finger of foot",
+  "cs": "střední článek 3. prstu nohy",
+  "csAlt": [
+   "2. článek 3. prstu nohy",
+   "prostřední článek 3. prstu nohy"
+  ],
+  "la": "Phalanx media digiti tertii pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Krátký článek, který spojuje proximální a distální článek téhož prstu.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "distal-phalanx-of-third-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Distal phalanx of third finger of foot",
+  "cs": "distální článek 3. prstu nohy",
+  "csAlt": [
+   "3. článek 3. prstu nohy",
+   "koncový článek 3. prstu nohy",
+   "nehtový článek 3. prstu nohy"
+  ],
+  "la": "Phalanx distalis digiti tertii pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Koncový (nehtový) článek prstu, kloubí se se středním článkem.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "proximal-phalanx-of-fourth-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Proximal phalanx of fourth finger of foot",
+  "cs": "proximální článek 4. prstu nohy",
+  "csAlt": [
+   "1. článek 4. prstu nohy",
+   "základní článek 4. prstu nohy"
+  ],
+  "la": "Phalanx proximalis digiti quarti pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 4. nártní kosti a se středním článkem téhož prstu.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "lfp-spoje-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "middle-phalanx-of-fourth-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Middle phalanx of fourth finger of foot",
+  "cs": "střední článek 4. prstu nohy",
+  "csAlt": [
+   "2. článek 4. prstu nohy",
+   "prostřední článek 4. prstu nohy"
+  ],
+  "la": "Phalanx media digiti quarti pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Krátký článek, který spojuje proximální a distální článek téhož prstu.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "distal-phalanx-of-fourth-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Distal phalanx of fourth finger of foot",
+  "cs": "distální článek 4. prstu nohy",
+  "csAlt": [
+   "3. článek 4. prstu nohy",
+   "koncový článek 4. prstu nohy",
+   "nehtový článek 4. prstu nohy"
+  ],
+  "la": "Phalanx distalis digiti quarti pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Koncový (nehtový) článek prstu, kloubí se se středním článkem.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "proximal-phalanx-of-fifth-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Proximal phalanx of fifth finger of foot",
+  "cs": "proximální článek malíčku nohy",
+  "csAlt": [
+   "1. článek malíčku nohy",
+   "základní článek malíčku nohy",
+   "proximální článek 5. prstu nohy"
+  ],
+  "la": "Phalanx proximalis digiti quinti pedis",
+  "laAlt": [
+   "Phalanx proximalis digiti minimi pedis"
+  ],
+  "paired": true,
+  "fn": "Kloubí se s hlavicí 5. nártní kosti a se středním článkem téhož prstu.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "lfp-spoje-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "middle-phalanx-of-fifth-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Middle phalanx of fifth finger of foot",
+  "cs": "střední článek malíčku nohy",
+  "csAlt": [
+   "2. článek malíčku nohy",
+   "prostřední článek malíčku nohy",
+   "střední článek 5. prstu nohy"
+  ],
+  "la": "Phalanx media digiti quinti pedis",
+  "laAlt": [
+   "Phalanx media digiti minimi pedis"
+  ],
+  "paired": true,
+  "fn": "Krátký článek, který spojuje proximální a distální článek téhož prstu.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "distal-phalanx-of-fifth-finger-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Distal phalanx of fifth finger of foot",
+  "cs": "distální článek malíčku nohy",
+  "csAlt": [
+   "3. článek malíčku nohy",
+   "koncový článek malíčku nohy",
+   "nehtový článek malíčku nohy",
+   "distální článek 5. prstu nohy"
+  ],
+  "la": "Phalanx distalis digiti quinti pedis",
+  "laAlt": [
+   "Phalanx distalis digiti minimi pedis"
+  ],
+  "paired": true,
+  "fn": "Koncový (nehtový) článek prstu, kloubí se se středním článkem.",
+  "sources": [
+   "ta2",
+   "lfp-noha",
+   "upol-dk",
+   "upol-spoje-dk",
+   "ws-dk"
+  ],
+  "unsure": [],
+  "quiz": false
+ },
+ {
+  "id": "sesamoid-bones-of-foot",
+  "system": "skeletal",
+  "group": "noha",
+  "tissue": "bone",
+  "en": "Sesamoid bones of foot",
+  "cs": "sezamské kůstky nohy",
+  "csAlt": [
+   "sezamské kosti nohy",
+   "sesamské kůstky nohy"
+  ],
+  "la": "Ossa sesamoidea pedis",
+  "laAlt": [],
+  "paired": true,
+  "fn": "Drobné kůstky uložené ve šlachách na chodidle, hlavně dvě pod hlavicí 1. nártní kosti ve šlaše krátkého ohybače palce. Zlepšují páku ohybačů palce.",
+  "sources": [
+   "ta2",
+   "upol-dk",
+   "lfp-noha",
+   "radiopaedia-sesamoid"
+  ],
+  "unsure": [],
+  "quiz": false
+ }
+]
